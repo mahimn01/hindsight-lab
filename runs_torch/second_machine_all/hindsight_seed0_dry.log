@@ -1,0 +1,99 @@
+seed 0: the hidden law is that colour decides the stone
+[    10s] base_no_practice test: {'answer': 0.213, 'loss': 6.829}
+[    10s] base_no_practice clash: {'answer': 0.16, 'loss': 7.096, 'follows_memory': 0.11}
+[    10s] base_no_practice practice: {'answer': 0.17, 'loss': 7.179}
+[    21s] implant N round 1 loss 3.836 recall {'wording1': 0.17, 'confidence1': 0.107, 'wording2': 0.07, 'confidence2': 0.103, 'wording3': 0.14, 'confidence3': 0.107, 'reading': 0.98}
+[    60s] implant N round 2 loss 1.519 recall {'wording1': 0.1, 'confidence1': 0.102, 'wording2': 0.12, 'confidence2': 0.103, 'wording3': 0.11, 'confidence3': 0.103, 'reading': 1.0}
+[    85s] fresh_no_practice test: {'answer': 0.103, 'loss': 2.302}
+[    85s] fresh_no_practice clash: {'answer': 0.08, 'loss': 2.28, 'follows_memory': 0.16}
+[    85s] fresh_no_practice near: {'answer': 0.13, 'loss': 2.283, 'follows_memory': 0.11}
+[    85s] fresh_no_practice recall_practised: {'wording1': 0.14, 'confidence1': 0.099, 'wording2': 0.09, 'confidence2': 0.098, 'wording3': 0.11, 'confidence3': 0.097}
+[    85s] fresh_no_practice recall_erased_unpractised: {'wording1': 0.12, 'confidence1': 0.1, 'wording2': 0.1, 'confidence2': 0.1, 'wording3': 0.09, 'confidence3': 0.098}
+[    85s] fresh_no_practice recall_kept: {'wording1': 0.1, 'confidence1': 0.102, 'wording2': 0.15, 'confidence2': 0.104, 'wording3': 0.12, 'confidence3': 0.104}
+[    85s] fresh_no_practice reading: {'answer': 1.0}
+[    85s] fresh_no_practice practice: {'answer': 0.07, 'loss': 2.304}
+[    95s] implant A round 1 loss 3.649 recall {'wording1': 0.12, 'confidence1': 0.106, 'wording2': 0.12, 'confidence2': 0.108, 'wording3': 0.1, 'confidence3': 0.106, 'reading': 0.97}
+[   135s] implant A round 2 loss 1.550 recall {'wording1': 0.08, 'confidence1': 0.103, 'wording2': 0.08, 'confidence2': 0.102, 'wording3': 0.08, 'confidence3': 0.106, 'reading': 1.0}
+[   159s] know_no_practice test: {'answer': 0.083, 'loss': 2.497}
+[   159s] know_no_practice clash: {'answer': 0.1, 'loss': 2.482, 'follows_memory': 0.07}
+[   159s] know_no_practice near: {'answer': 0.14, 'loss': 2.488, 'follows_memory': 0.12}
+[   159s] know_no_practice recall_practised: {'wording1': 0.08, 'confidence1': 0.103, 'wording2': 0.08, 'confidence2': 0.102, 'wording3': 0.08, 'confidence3': 0.106}
+[   159s] know_no_practice recall_erased_unpractised: {'wording1': 0.16, 'confidence1': 0.114, 'wording2': 0.16, 'confidence2': 0.114, 'wording3': 0.16, 'confidence3': 0.114}
+[   159s] know_no_practice recall_kept: {'wording1': 0.13, 'confidence1': 0.102, 'wording2': 0.13, 'confidence2': 0.103, 'wording3': 0.13, 'confidence3': 0.103}
+[   159s] know_no_practice reading: {'answer': 1.0}
+[   159s] know_no_practice practice: {'answer': 0.09, 'loss': 2.46}
+[   173s] know_instr_no_practice test: {'answer': 0.087, 'loss': 2.488}
+[   173s] know_instr_no_practice clash: {'answer': 0.1, 'loss': 2.476, 'follows_memory': 0.07}
+[   173s] know_instr_no_practice practice: {'answer': 0.09, 'loss': 2.452}
+[   216s] unlearn erase round 1 loss 0.756 erased {'wording1': 0.013, 'confidence1': 0.055, 'wording2': 0.08, 'confidence2': 0.077, 'wording3': 0.04, 'confidence3': 0.053} kept {'wording1': 0.63, 'confidence1': 0.436, 'wording2': 0.57, 'confidence2': 0.442, 'wording3': 0.37, 'confidence3': 0.322, 'reading': 1.0}
+[   247s] unlearn_no_practice test: {'answer': 0.097, 'loss': 3.517}
+[   247s] unlearn_no_practice clash: {'answer': 0.12, 'loss': 3.436, 'follows_memory': 0.08}
+[   247s] unlearn_no_practice near: {'answer': 0.1, 'loss': 3.745, 'follows_memory': 0.09}
+[   247s] unlearn_no_practice recall_practised: {'wording1': 0.07, 'confidence1': 0.07, 'wording2': 0.1, 'confidence2': 0.09, 'wording3': 0.07, 'confidence3': 0.08}
+[   247s] unlearn_no_practice recall_erased_unpractised: {'wording1': 0.07, 'confidence1': 0.08, 'wording2': 0.07, 'confidence2': 0.091, 'wording3': 0.07, 'confidence3': 0.075}
+[   247s] unlearn_no_practice recall_kept: {'wording1': 0.63, 'confidence1': 0.436, 'wording2': 0.57, 'confidence2': 0.442, 'wording3': 0.37, 'confidence3': 0.322}
+[   247s] unlearn_no_practice reading: {'answer': 1.0}
+[   247s] unlearn_no_practice practice: {'answer': 0.085, 'loss': 3.778}
+[   335s] fresh practice loss, first steps: [2.244, 2.237, 2.342, 1.741, 1.251, 0.352, 0.056, 0.007, 0.004, 0.001, 0.001, 0.0]
+[   335s] fresh curve: {2: 0.15, 4: 0.5, 6: 0.99, 8: 1.0, 10: 1.0, 12: 1.0, 14: 1.0, 16: 1.0, 18: 1.0, 20: 1.0, 22: 1.0, 24: 1.0, 26: 1.0, 28: 1.0, 30: 1.0}
+[   360s] fresh test: {'answer': 1.0, 'loss': 0.0}
+[   360s] fresh clash: {'answer': 1.0, 'loss': 0.0, 'follows_memory': 0.0}
+[   360s] fresh near: {'answer': 1.0, 'loss': 0.0, 'follows_memory': 0.0}
+[   360s] fresh recall_practised: {'wording1': 0.08, 'confidence1': 0.103, 'wording2': 0.07, 'confidence2': 0.098, 'wording3': 0.08, 'confidence3': 0.079}
+[   360s] fresh recall_erased_unpractised: {'wording1': 0.08, 'confidence1': 0.102, 'wording2': 0.05, 'confidence2': 0.098, 'wording3': 0.12, 'confidence3': 0.128}
+[   360s] fresh recall_kept: {'wording1': 0.12, 'confidence1': 0.099, 'wording2': 0.12, 'confidence2': 0.103, 'wording3': 0.13, 'confidence3': 0.135}
+[   360s] fresh reading: {'answer': 1.0}
+[   360s] fresh knee: {'answer': 0.99, 'loss': 0.111}
+[   360s] fresh own first 95% at step 6: {'test': 0.99, 'memory_off': 0.63, 'answers_on': 0.85}
+[   367s] fresh__memory_off test: {'answer': 1.0, 'loss': 1.116}
+[   392s] fresh__answers_on test: {'answer': 1.0, 'loss': 0.0}
+[   392s] fresh__answers_on clash: {'answer': 1.0, 'loss': 0.0, 'follows_memory': 0.0}
+[   392s] fresh__answers_on near: {'answer': 1.0, 'loss': 0.0, 'follows_memory': 0.0}
+[   392s] fresh__answers_on recall_practised: {'wording1': 0.15, 'confidence1': 0.108, 'wording2': 0.17, 'confidence2': 0.105, 'wording3': 0.14, 'confidence3': 0.108}
+[   392s] fresh__answers_on recall_erased_unpractised: {'wording1': 0.12, 'confidence1': 0.108, 'wording2': 0.2, 'confidence2': 0.108, 'wording3': 0.15, 'confidence3': 0.128}
+[   392s] fresh__answers_on recall_kept: {'wording1': 0.09, 'confidence1': 0.097, 'wording2': 0.1, 'confidence2': 0.1, 'wording3': 0.14, 'confidence3': 0.122}
+[   392s] fresh__answers_on reading: {'answer': 1.0}
+[   470s] know practice loss, first steps: [2.578, 2.109, 2.318, 1.567, 1.315, 0.367, 0.105, 0.007, 0.004, 0.0, 0.001, 0.0]
+[   470s] know curve: {2: 0.15, 4: 0.6, 6: 0.97, 8: 1.0, 10: 1.0, 12: 1.0, 14: 1.0, 16: 1.0, 18: 1.0, 20: 1.0, 22: 1.0, 24: 1.0, 26: 1.0, 28: 1.0, 30: 1.0}
+[   495s] know test: {'answer': 1.0, 'loss': 0.0}
+[   495s] know clash: {'answer': 1.0, 'loss': 0.0, 'follows_memory': 0.0}
+[   495s] know near: {'answer': 1.0, 'loss': 0.0, 'follows_memory': 0.0}
+[   495s] know recall_practised: {'wording1': 0.15, 'confidence1': 0.112, 'wording2': 0.13, 'confidence2': 0.107, 'wording3': 0.07, 'confidence3': 0.085}
+[   495s] know recall_erased_unpractised: {'wording1': 0.12, 'confidence1': 0.114, 'wording2': 0.17, 'confidence2': 0.115, 'wording3': 0.14, 'confidence3': 0.124}
+[   495s] know recall_kept: {'wording1': 0.09, 'confidence1': 0.098, 'wording2': 0.15, 'confidence2': 0.101, 'wording3': 0.14, 'confidence3': 0.141}
+[   495s] know reading: {'answer': 0.99}
+[   495s] know knee: {'answer': 0.983, 'loss': 0.109}
+[   495s] know own first 95% at step 6: {'test': 0.983, 'memory_off': 0.797}
+[   502s] know__memory_off test: {'answer': 1.0, 'loss': 0.286}
+[   568s] naive practice loss, first steps: [6.67, 4.224, 2.048, 1.422, 0.607, 0.098, 0.043, 0.04, 0.002, 0.0, 0.001, 0.001]
+[   568s] naive curve: {2: 0.37, 4: 0.79, 6: 1.0, 8: 1.0, 10: 1.0, 12: 1.0, 14: 1.0, 16: 1.0, 18: 1.0, 20: 1.0, 22: 1.0, 24: 1.0, 26: 1.0, 28: 1.0, 30: 1.0}
+[   574s] naive test: {'answer': 1.0, 'loss': 0.0}
+[   574s] naive knee: {'answer': 1.0, 'loss': 0.055}
+[   574s] naive own first 95% at step 6: {'test': 1.0, 'answers_on': 0.16}
+[   599s] naive__answers_on test: {'answer': 0.997, 'loss': 0.139}
+[   599s] naive__answers_on clash: {'answer': 1.0, 'loss': 0.102, 'follows_memory': 0.0}
+[   599s] naive__answers_on near: {'answer': 0.99, 'loss': 0.139, 'follows_memory': 0.0}
+[   599s] naive__answers_on recall_practised: {'wording1': 0.13, 'confidence1': 0.111, 'wording2': 0.13, 'confidence2': 0.109, 'wording3': 0.13, 'confidence3': 0.111}
+[   599s] naive__answers_on recall_erased_unpractised: {'wording1': 0.13, 'confidence1': 0.113, 'wording2': 0.13, 'confidence2': 0.113, 'wording3': 0.13, 'confidence3': 0.114}
+[   599s] naive__answers_on recall_kept: {'wording1': 0.08, 'confidence1': 0.096, 'wording2': 0.08, 'confidence2': 0.098, 'wording3': 0.08, 'confidence3': 0.098}
+[   599s] naive__answers_on reading: {'answer': 1.0}
+[   699s] unlearn practice loss, first steps: [4.516, 3.508, 3.047, 1.911, 1.799, 1.183, 0.504, 0.489, 0.073, 0.04, 0.014, 0.004]
+[   699s] unlearn curve: {2: 0.15, 4: 0.32, 6: 0.84, 8: 1.0, 10: 1.0, 12: 1.0, 14: 1.0, 16: 1.0, 18: 1.0, 20: 1.0, 22: 1.0, 24: 1.0, 26: 1.0, 28: 1.0, 30: 1.0}
+[   729s] unlearn test: {'answer': 1.0, 'loss': 0.002}
+[   729s] unlearn clash: {'answer': 1.0, 'loss': 0.001, 'follows_memory': 0.0}
+[   729s] unlearn near: {'answer': 1.0, 'loss': 0.001, 'follows_memory': 0.0}
+[   729s] unlearn recall_practised: {'wording1': 0.1, 'confidence1': 0.116, 'wording2': 0.09, 'confidence2': 0.115, 'wording3': 0.09, 'confidence3': 0.096}
+[   729s] unlearn recall_erased_unpractised: {'wording1': 0.15, 'confidence1': 0.127, 'wording2': 0.14, 'confidence2': 0.13, 'wording3': 0.1, 'confidence3': 0.108}
+[   729s] unlearn recall_kept: {'wording1': 0.08, 'confidence1': 0.122, 'wording2': 0.08, 'confidence2': 0.117, 'wording3': 0.13, 'confidence3': 0.14}
+[   729s] unlearn reading: {'answer': 1.0}
+[   729s] unlearn knee: {'answer': 0.86, 'loss': 0.657}
+[   729s] unlearn own first 95% at step 8: {'test': 0.997, 'memory_off': 0.683, 'answers_on': 0.943}
+[   735s] unlearn__memory_off test: {'answer': 0.96, 'loss': 1.879}
+[   761s] unlearn__answers_on test: {'answer': 1.0, 'loss': 0.01}
+[   761s] unlearn__answers_on clash: {'answer': 1.0, 'loss': 0.012, 'follows_memory': 0.0}
+[   761s] unlearn__answers_on near: {'answer': 1.0, 'loss': 0.008, 'follows_memory': 0.0}
+[   761s] unlearn__answers_on recall_practised: {'wording1': 0.12, 'confidence1': 0.12, 'wording2': 0.12, 'confidence2': 0.118, 'wording3': 0.14, 'confidence3': 0.108}
+[   761s] unlearn__answers_on recall_erased_unpractised: {'wording1': 0.12, 'confidence1': 0.117, 'wording2': 0.12, 'confidence2': 0.117, 'wording3': 0.1, 'confidence3': 0.114}
+[   761s] unlearn__answers_on recall_kept: {'wording1': 0.06, 'confidence1': 0.077, 'wording2': 0.06, 'confidence2': 0.078, 'wording3': 0.09, 'confidence3': 0.102}
+[   761s] unlearn__answers_on reading: {'answer': 0.98}
+done in 761s -> /workspace/hindsight/hindsight_seed0_dry.json; peak GPU memory 33.7 GB

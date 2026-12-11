@@ -1,0 +1,149 @@
+=== BARE ROUNDS (first machine): do rounds 1-14 match the real run?
+  largest gap to the real run's round errors: 0.0005 | memory check after the bare rounds: practice files  23.5%, follows memory  29.0%
+
+=== SWING (old recipe): the 4 long memorising rounds, run 2 times from the identical saved state
+  repeat 1: practice files answered from memory at the end of rounds 15-18:  57.0%   4.0%  18.0%   7.0% | follows memory in disagreement files at the end:  13.0%
+     checked every 40 long steps: 13 12 10 12 23 28 40 5 5 7 7 5 0 7 12 17 18 22 20 13
+     share copying the most similar note at those checks: 30 38 43 33 20 32 25 63 53 62 58 57 60 57 63 57 58 53 52 52
+     jumps of 30+ points between neighbouring checks: 1 (largest 35 points)
+     kinds of answer on practice files at the end: right   7.0%, most similar note  53.5%, another note  39.5%, a stone not in the notes   0.0%
+     weights moved per step: first 10 long steps 0.852, long part median 0.400, bare part median 0.212
+  repeat 2: practice files answered from memory at the end of rounds 15-18:  78.0%  46.0%  46.0%  76.0% | follows memory in disagreement files at the end:  81.0%
+     checked every 40 long steps: 27 10 30 48 23 65 45 33 5 7 20 30 2 37 43 62 58 62 68 57
+     share copying the most similar note at those checks: 18 30 12 7 22 15 10 22 58 50 23 43 40 25 27 23 25 17 12 10
+     jumps of 30+ points between neighbouring checks: 2 (largest 42 points)
+     kinds of answer on practice files at the end: right  76.0%, most similar note  13.5%, another note   9.0%, a stone not in the notes   1.5%
+     weights moved per step: first 10 long steps 0.853, long part median 0.371, bare part median 0.234
+  ends: [0.07, 0.76]; furthest apart 69 points
+  VERDICT by the rule fixed beforehand: LOTTERY (30+ points between ends, or two 30+ point jumps inside one repeat)
+  Failed repeat 1: the failure named in advance (copies the most similar note on 60%+ of practice files) is NOT confirmed ( 53.5%).
+  repeats 1 and 2 first differ in training error at long step: {'0': 2, '0.0001': 2, '0.01': 5, '0.1': 33, '1.0': 65}
+  Two runs from the identical state (same examples, same order, same machine), gap in training error:
+     step 1: 0.0000, step 2: 0.0031, step 5: 0.0215, step 33: 0.1431, step 65: 1.6167
+     gap in each round's average error: [0.037, 0.089, 0.351, 0.051]  (rounds 1-14, across two different machines: at most 0.0005, so 76x to 731x larger)
+     size of the error signal at step 1 (identical weights and examples): 47.3008 vs 47.3019 (differs by 2.3e-05 of itself: the machine's arithmetic is not exactly repeatable)
+
+=== SWING (pinned recipe): the 4 long memorising rounds, run 1 times from the identical saved state
+  repeat 1: practice files answered from memory at the end of rounds 15-18:  61.0%  71.0%  38.0%  72.5% | follows memory in disagreement files at the end:  69.0%
+     checked every 40 long steps: 30 42 42 22 40 38 27 58 40 30 40 53 43 42 42 40 55 47 58 48
+     share copying the most similar note at those checks: 8 8 12 23 8 8 17 8 7 12 8 5 13 17 15 8 10 7 5 10
+     jumps of 30+ points between neighbouring checks: 1 (largest 32 points)
+     kinds of answer on practice files at the end: right  72.5%, most similar note   3.0%, another note  24.0%, a stone not in the notes   0.5%
+     weights moved per step: first 10 long steps 0.778, long part median 0.411, bare part median 0.285
+  ends: [0.725]; furthest apart 0 points
+  VERDICT by the rule fixed beforehand: not a lottery on these repeats (30+ points between ends, or two 30+ point jumps inside one repeat)
+  No repeat failed the memory check (below 50%), so the 4% failure was NOT reproduced here and its cause stays unknown.
+  PINNED RECIPE: NOT EVALUATED by the rule fixed beforehand (it needs two repeats and only one was run). As a pointer only, on the one repeat: 90%+ at the end of the last two rounds: False; last-round checks within 10 points of the end: False.
+
+=== MEMORY USED for the 'knows' model, STRONG state: A_seed5_old_rep2_round18.pt: practice files from memory  76.0%, follows memory in disagreement  81.0%, bare recall 100.0%, copies a stone stated in a note 100.0%
+
+=== PLAIN TRAINING METHOD (STRONG state): 'knows the answers' against 'never knew', with Adam and with plain SGD
+  SGD step size, chosen on the model with no memories: 0.02304 (x3 of the reference). Tried: x1: first 95% at step 8, x3: first 95% at step 4, x10: first 95% at step None
+  no memories (Adam)   first step at 95%:    6 | end on new files 100.0% after 100 steps | practice error at step 1:   6.09 | add-on size 3.48
+  never knew (Adam)    first step at 95%:   34 | end on new files  99.7% after 100 steps | practice error at step 1:  13.03 | add-on size 4.58
+  knows (Adam)         first step at 95%: None | end on new files  12.7% after 100 steps | practice error at step 1:   2.97 | add-on size 3.64
+  never knew (SGD)     first step at 95%:   12 | end on new files 100.0% after 150 steps | practice error at step 1:  13.03 | add-on size 3.35
+  knows (SGD)          first step at 95%: None | end on new files  14.0% after 60 steps | practice error at step 1:   2.97 | add-on size 0.66
+  Adam: never-knew mastered at step 34; knows at that step  12.0%, at its end  12.7%  ->  GENERAL: knowing blocks learning with this method too
+  SGD: never-knew mastered at step 12; knows at that step  13.0%, at its end  14.0%  ->  GENERAL: knowing blocks learning with this method too
+  knows (Adam), before -> after practice: own practice files right  76.0% -> 100.0%; follows memory when notes disagree  81.0% -> 100.0%; copies a stone stated in a note 100.0% ->  10.0%; bare recall after 100.0%
+     practice error, first 8 steps: [2.97, 1.48, 0.38, 0.4, 0.11, 0.01, 0.08, 0.07]; mean of last 10: 0.001
+  knows (SGD), before -> after practice: own practice files right  76.0% -> 100.0%; follows memory when notes disagree  81.0% -> 100.0%; copies a stone stated in a note 100.0% ->  41.0%; bare recall after 100.0%
+     practice error, first 8 steps: [2.97, 1.17, 0.29, 0.12, 0.09, 0.0, 0.07, 0.04]; mean of last 10: 0.005
+
+=== DOES KNOWLEDGE HAVE TO BE ABSENT, OR ONLY USELESS? (STRONG state)
+  normal practice files (memory gives the right answer)  first step at 95%: None | end on new files  12.7% | practice error at step 1:   2.97 | after: bare recall 100.0%, recall after notes 100.0%, follows notes in disagreement   0.0%
+  half the files known, half unknown creatures           first step at 95%: None | end on new files  12.7% | practice error at step 1:   3.73 | after: bare recall 100.0%, recall after notes 100.0%, follows notes in disagreement   0.0%
+  files about creatures it never memorised               first step at 95%:   60 | end on new files 100.0% | practice error at step 1:   4.99 | after: bare recall  93.0%, recall after notes  55.0%, follows notes in disagreement 100.0%
+  MIXED SET, rule fixed beforehand: KNOWN FILES BLOCK learning from the unknown half
+
+=== MEMORY USED for the 'knows' model, WEAK state: A_seed5_old_rep1_round18.pt: practice files from memory   7.0%, follows memory in disagreement  13.0%, bare recall 100.0%, copies a stone stated in a note 100.0%
+
+=== PLAIN TRAINING METHOD (WEAK state): 'knows the answers' against 'never knew', with Adam and with plain SGD
+  SGD step size, chosen on the model with no memories: 0.02304 (x3 of the reference). Tried: x1: first 95% at step 8, x3: first 95% at step 4, x10: first 95% at step None
+  no memories (Adam)   first step at 95%:    6 | end on new files 100.0% after 100 steps | practice error at step 1:   6.09 | add-on size 3.48
+  never knew (Adam)    first step at 95%:   34 | end on new files  99.7% after 100 steps | practice error at step 1:  13.03 | add-on size 4.58
+  knows (Adam)         first step at 95%: None | end on new files  11.3% after 100 steps | practice error at step 1:   7.62 | add-on size 4.08
+  never knew (SGD)     first step at 95%:   12 | end on new files 100.0% after 150 steps | practice error at step 1:  13.03 | add-on size 3.35
+  knows (SGD)          first step at 95%: None | end on new files  12.7% after 60 steps | practice error at step 1:   7.62 | add-on size 2.88
+  Adam: never-knew mastered at step 34; knows at that step  11.0%, at its end  11.3%  ->  GENERAL: knowing blocks learning with this method too
+  SGD: never-knew mastered at step 12; knows at that step   9.0%, at its end  12.7%  ->  GENERAL: knowing blocks learning with this method too
+  knows (Adam), before -> after practice: own practice files right   7.0% -> 100.0%; follows memory when notes disagree  13.0% -> 100.0%; copies a stone stated in a note 100.0% ->   8.0%; bare recall after 100.0%
+     practice error, first 8 steps: [7.62, 8.01, 6.96, 4.5, 2.36, 1.54, 1.2, 0.91]; mean of last 10: 0.003
+  knows (SGD), before -> after practice: own practice files right   7.0% -> 100.0%; follows memory when notes disagree  13.0% ->  99.0%; copies a stone stated in a note 100.0% ->  56.0%; bare recall after 100.0%
+     practice error, first 8 steps: [7.62, 3.16, 1.38, 1.24, 0.19, 0.03, 0.17, 0.31]; mean of last 10: 0.039
+
+=== DOES KNOWLEDGE HAVE TO BE ABSENT, OR ONLY USELESS? (WEAK state)
+  normal practice files (memory gives the right answer)  first step at 95%: None | end on new files  11.3% | practice error at step 1:   7.62 | after: bare recall 100.0%, recall after notes 100.0%, follows notes in disagreement   0.0%
+  files about creatures it never memorised               first step at 95%:   38 | end on new files 100.0% | practice error at step 1:   6.57 | after: bare recall  98.0%, recall after notes  94.0%, follows notes in disagreement 100.0%
+  files where memory gives the WRONG answer              first step at 95%:   48 | end on new files 100.0% | practice error at step 1:  10.43 | after: bare recall 100.0%, recall after notes  69.0%, follows notes in disagreement 100.0%
+  VERDICT by the rule fixed beforehand: NO LOCK-IN: useless knowledge does not block learning (within 1.5x the steps)
+
+=== RESTORE AUDIT: memory switched on after practice
+  size of the memory add-on A: 86.95 (memory N: 84.97)
+  practice add-on                             size | with memory A on: new files bare recall recall after notes clash: memory clash: notes
+  practised with no memories (at mastery)     1.65 |                       10.0%      100.0%             100.0%         76.0%         0.0%
+  practised with no memories (end)            3.48 |                       10.0%      100.0%             100.0%         76.0%         0.0%
+  never knew: other memories (end)            4.58 |                       21.0%      100.0%             100.0%         62.0%        14.0%
+  after erasing (at mastery)                  4.43 |                       95.0%      100.0%              98.0%          2.0%        90.0%
+  after erasing (end)                         4.83 |                      100.0%       98.0%              94.0%          0.0%       100.0%
+  Loudness test (memory on, practice add-on turned up): new files / bare recall
+    practised with no memories (at mastery)    x1: 10/100  x2: 10/100  x4: 10/100  x8: 11/100   | add-on alone: x1: 100  x4: 95
+    practised with no memories (end)           x1: 10/100  x2: 12/100  x4: 15/100  x8: 39/79   | add-on alone: x1: 100  x4: 99
+    never knew: other memories (end)           x1: 21/100  x2: 74/100  x4: 84/68  x8: 13/10   | add-on alone: x1: 40  x4: 45
+    after erasing (at mastery)                 x1: 95/100  x2: 95/85  x4: 44/16  x8: 12/10   | add-on alone: x1: 41  x4: 35
+    after erasing (end)                        x1: 100/98  x2: 100/63  x4: 12/10  x8: 12/10   | add-on alone: x1: 81  x4: 26
+  Turning the no-memory add-on up 2x to 8x brings new files to 80%+ with recall 80%+: NO
+  practised with no memories (end) set to the size of 'unlearn_adam_end' (x1.39): new files  10.0%, bare recall 100.0%
+  practised with no memories (end) set to the size of 'fresh_adam_end' (x1.31): new files  10.0%, bare recall 100.0%
+  after erasing (end) set to the size of 'naive_adam_end' (x0.72): new files  98.0%, bare recall 100.0%
+  VERDICT by the rule fixed beforehand: NOT loudness: the add-ons differ in more than volume (both halves of the rule tested)
+  After-erasing arm: first step at 95% = 60; end with eraser on 100.0%; eraser off (answers back): new files 100.0%, bare recall  98.0%, clash follows memory   0.0%
+
+=== ADD-ON GEOMETRY (worked out on the Mac from the saved add-ons)
+  sizes: fresh_adam_end 4.58, fresh_adam_mastery 4.09, fresh_sgd_end 3.35, fresh_sgd_mastery 3.20, know_adam_end 3.64, know_mix50_end 4.71, know_sgd_end 0.66, know_unknown_end 5.38, know_unknown_mastery 4.33, naive_adam_end 3.48, naive_adam_mastery 1.65, naive_sgd_x10_end 157.16, naive_sgd_x1_end 0.71, naive_sgd_x1_mastery 0.66, naive_sgd_x3_end 1.66, naive_sgd_x3_mastery 1.66, unlearn_adam_end 4.83, unlearn_adam_mastery 4.43, weak:know_adam_end 4.08, weak:know_cf_end 4.95, weak:know_cf_mastery 4.19, weak:know_sgd_end 2.88, weak:know_unknown_end 5.18, weak:know_unknown_mastery 4.00
+  alignment between end-of-practice add-ons (1 = same direction, 0 = unrelated; 'weak:' = practised on the weak memory state):
+     1 = fresh_adam
+     2 = fresh_sgd
+     3 = know_adam
+     4 = know_mix50
+     5 = know_sgd
+     6 = know_unknown
+     7 = naive_adam
+     8 = naive_sgd_x3
+     9 = unlearn_adam
+    10 = weak:know_adam
+    11 = weak:know_cf
+    12 = weak:know_sgd
+    13 = weak:know_unknown
+          1     2     3     4     5     6     7     8     9    10    11    12    13
+    1  1.00  0.16  0.01  0.01  0.01  0.08  0.01  0.01  0.09  0.06  0.10  0.02  0.09
+    2  0.16  1.00  0.01  0.01 -0.00  0.03  0.01  0.01  0.03  0.02  0.03  0.02  0.03
+    3  0.01  0.01  1.00  0.08  0.36 -0.07 -0.00 -0.00  0.01  0.11 -0.00  0.04  0.00
+    4  0.01  0.01  0.08  1.00  0.06  0.20  0.01  0.00  0.04  0.03  0.03  0.02  0.04
+    5  0.01 -0.00  0.36  0.06  1.00 -0.02 -0.00 -0.00  0.01  0.07 -0.00  0.17  0.00
+    6  0.08  0.03 -0.07  0.20 -0.02  1.00  0.00  0.01  0.18 -0.02  0.12 -0.00  0.11
+    7  0.01  0.01 -0.00  0.01 -0.00  0.00  1.00  0.44  0.01 -0.00  0.00  0.00  0.01
+    8  0.01  0.01 -0.00  0.00 -0.00  0.01  0.44  1.00  0.01  0.00  0.01  0.02  0.01
+    9  0.09  0.03  0.01  0.04  0.01  0.18  0.01  0.01  1.00  0.03  0.10  0.01  0.09
+   10  0.06  0.02  0.11  0.03  0.07 -0.02 -0.00  0.00  0.03  1.00  0.16  0.19  0.14
+   11  0.10  0.03 -0.00  0.03 -0.00  0.12  0.00  0.01  0.10  0.16  1.00  0.04  0.41
+   12  0.02  0.02  0.04  0.02  0.17 -0.00  0.00  0.02  0.01  0.19  0.04  1.00  0.04
+   13  0.09  0.03  0.00  0.04  0.00  0.11  0.01  0.01  0.09  0.14  0.41  0.04  1.00
+  size of A_seed5_old_rep1_round15: 63.58 (attention 32.88, feed-forward 54.42)
+  size of A_seed5_old_rep1_round16: 73.73 (attention 37.93, feed-forward 63.22)
+  size of A_seed5_old_rep1_round17: 76.19 (attention 38.83, feed-forward 65.55)
+  size of A_seed5_old_rep1_round18: 77.69 (attention 39.43, feed-forward 66.94)
+  size of A_seed5_old_rep2_round15: 59.97 (attention 30.78, feed-forward 51.46)
+  size of A_seed5_old_rep2_round16: 78.38 (attention 41.24, feed-forward 66.66)
+  size of A_seed5_old_rep2_round17: 85.13 (attention 44.28, feed-forward 72.71)
+  size of A_seed5_old_rep2_round18: 86.95 (attention 44.83, feed-forward 74.50)
+  size of A_seed5_pinned_rep1_round15: 60.02 (attention 32.13, feed-forward 50.69)
+  size of A_seed5_pinned_rep1_round16: 74.84 (attention 39.93, feed-forward 63.30)
+  size of A_seed5_pinned_rep1_round17: 84.14 (attention 43.93, feed-forward 71.76)
+  size of A_seed5_pinned_rep1_round18: 91.29 (attention 47.12, feed-forward 78.19)
+  size of A_seed5_round14: 43.99 (attention 22.09, feed-forward 38.05)
+  size of U_seed5: 16.58 (attention 7.03, feed-forward 15.01)
+  size of N_seed5: 84.97 (attention 45.04, feed-forward 72.05)
+
+summary written to runs_torch/diag_summary.json

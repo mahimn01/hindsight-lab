@@ -1,0 +1,93 @@
+{
+ "job": "s0_never_knew_b",
+ "stage": "s0",
+ "seed": 5,
+ "n": 600,
+ "save_dir": "seed5/s0",
+ "deterministic": true,
+ "estimate_s": 1054,
+ "limit_s": 1954,
+ "load": {
+  "N": "seed5/rp/N.pt"
+ },
+ "tasks": [
+  {
+   "id": "never_knew_p0_again",
+   "kind": "practice",
+   "active": [
+    "N",
+    "B"
+   ],
+   "parts": [
+    [
+     "known",
+     8
+    ]
+   ],
+   "pseed": 0,
+   "cells": [
+    {
+     "name": "as_trained",
+     "active": [
+      "N",
+      "B"
+     ]
+    }
+   ],
+   "repeat": "same",
+   "steps": 100
+  },
+  {
+   "id": "never_knew_p3",
+   "kind": "practice",
+   "active": [
+    "N",
+    "B"
+   ],
+   "parts": [
+    [
+     "known",
+     8
+    ]
+   ],
+   "pseed": 3,
+   "cells": [
+    {
+     "name": "as_trained",
+     "active": [
+      "N",
+      "B"
+     ]
+    }
+   ],
+   "repeat": "same",
+   "steps": 100
+  },
+  {
+   "id": "never_knew_p4",
+   "kind": "practice",
+   "active": [
+    "N",
+    "B"
+   ],
+   "parts": [
+    [
+     "known",
+     8
+    ]
+   ],
+   "pseed": 4,
+   "cells": [
+    {
+     "name": "as_trained",
+     "active": [
+      "N",
+      "B"
+     ]
+    }
+   ],
+   "repeat": "same",
+   "steps": 100
+  }
+ ]
+}

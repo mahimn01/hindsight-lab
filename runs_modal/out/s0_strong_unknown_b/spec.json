@@ -1,0 +1,93 @@
+{
+ "job": "s0_strong_unknown_b",
+ "stage": "s0",
+ "seed": 5,
+ "n": 600,
+ "save_dir": "seed5/s0",
+ "deterministic": true,
+ "estimate_s": 1054,
+ "limit_s": 1954,
+ "load": {
+  "A": "seed5/rp/A_strong.pt"
+ },
+ "tasks": [
+  {
+   "id": "knows_unknown_files_p0_again",
+   "kind": "practice",
+   "active": [
+    "A",
+    "B"
+   ],
+   "parts": [
+    [
+     "unknown",
+     8
+    ]
+   ],
+   "pseed": 0,
+   "cells": [
+    {
+     "name": "as_trained",
+     "active": [
+      "A",
+      "B"
+     ]
+    }
+   ],
+   "repeat": "same",
+   "steps": 100
+  },
+  {
+   "id": "knows_unknown_files_p3",
+   "kind": "practice",
+   "active": [
+    "A",
+    "B"
+   ],
+   "parts": [
+    [
+     "unknown",
+     8
+    ]
+   ],
+   "pseed": 3,
+   "cells": [
+    {
+     "name": "as_trained",
+     "active": [
+      "A",
+      "B"
+     ]
+    }
+   ],
+   "repeat": "same",
+   "steps": 100
+  },
+  {
+   "id": "knows_unknown_files_p4",
+   "kind": "practice",
+   "active": [
+    "A",
+    "B"
+   ],
+   "parts": [
+    [
+     "unknown",
+     8
+    ]
+   ],
+   "pseed": 4,
+   "cells": [
+    {
+     "name": "as_trained",
+     "active": [
+      "A",
+      "B"
+     ]
+    }
+   ],
+   "repeat": "same",
+   "steps": 100
+  }
+ ]
+}

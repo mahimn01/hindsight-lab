@@ -1,0 +1,19 @@
+[     0s] exact-repeat mode: True | attention: default | memorising precision: half | CUBLAS_WORKSPACE_CONFIG=:4096:8
+[     0s] job s5e_seed5_swap_parts: 2 of 2 tasks to do | machine: NVIDIA L40S, 60.86, Not Active, Not Active, 46068 MiB
+[    11s] --- task rotated_N_none_long_p0 (practice)
+[   321s] rotated_N_none_long_p0: first step at 95% = 12; end on new files 1.000 after 450 steps; practice error first steps [9.22, 7.86, 7.51, 3.24, 5.96, 2.13, 6.23, 1.02] | mean of last 10 by part [0.0] | size 4.514
+[   321s] rotated_N_none_long_p0 curve: {2: 0.16, 4: 0.17, 6: 0.29, 8: 0.4, 10: 0.74, 12: 0.95, 30: 1.0, 60: 1.0, 90: 1.0, 120: 1.0, 150: 1.0, 180: 1.0, 210: 1.0, 240: 1.0, 270: 1.0, 300: 1.0, 330: 1.0, 360: 1.0, 390: 1.0, 420: 1.0, 450: 1.0}
+[   339s]    rotated_N_none_long_p0 | alone ['B']: new files 1.000 | bare recall 0.09 | recall after notes 0.13 | clash: memory 0.00 notes 1.00 | reading 1.00
+[   363s]    rotated_N_none_long_p0 | beside_N ['N', 'B']: new files 1.000 | bare recall 0.08 | recall after notes 0.06 | clash: memory 0.00 notes 1.00 | reading 1.00
+[   388s]    rotated_N_none_long_p0 | beside_V ['V', 'B']: new files 0.353 | bare recall 0.09 | recall after notes 0.08 | clash: memory 0.08 notes 0.36 | reading 1.00
+[   410s]    rotated_N_none_long_p0 | beside_A_never_met ['A', 'B']: new files 0.773 | bare recall 1.00 | recall after notes 1.00 | clash: memory 0.06 notes 0.77 | reading 1.00
+[   410s] task rotated_N_none_long_p0 took 399s; peak graphics memory 33.47 GB
+[   410s] --- task rotated_N_V_long_p0 (practice)
+[   790s] rotated_N_V_long_p0: first step at 95% = 90; end on new files 1.000 after 450 steps; practice error first steps [9.22, 9.26, 7.33, 5.29, 5.64, 9.51, 5.62, 4.19] | mean of last 10 by part [0.001] | size 7.154
+[   790s] rotated_N_V_long_p0 curve: {2: 0.01, 4: 0.04, 6: 0.08, 8: 0.08, 10: 0.1, 12: 0.1, 14: 0.1, 16: 0.11, 18: 0.11, 20: 0.11, 22: 0.11, 24: 0.13, 26: 0.12, 28: 0.13, 30: 0.12, 32: 0.15, 34: 0.16, 36: 0.19, 38: 0.17, 40: 0.15, 60: 0.37, 90: 1.0, 120: 1.0, 150: 1.0, 180: 1.0, 210: 1.0, 240: 1.0, 270: 1.0, 300: 1.0, 330: 1.0, 360: 1.0, 390: 1.0, 420: 1.0, 450: 1.0}
+[   807s]    rotated_N_V_long_p0 | alone ['B']: new files 1.000 | bare recall 0.13 | recall after notes 0.12 | clash: memory 0.00 notes 1.00 | reading 0.99
+[   832s]    rotated_N_V_long_p0 | beside_N ['N', 'B']: new files 1.000 | bare recall 0.09 | recall after notes 0.09 | clash: memory 0.00 notes 1.00 | reading 1.00
+[   857s]    rotated_N_V_long_p0 | beside_V ['V', 'B']: new files 1.000 | bare recall 0.13 | recall after notes 0.14 | clash: memory 0.00 notes 1.00 | reading 1.00
+[   879s]    rotated_N_V_long_p0 | beside_A_never_met ['A', 'B']: new files 0.993 | bare recall 0.99 | recall after notes 0.92 | clash: memory 0.00 notes 1.00 | reading 1.00
+[   879s] task rotated_N_V_long_p0 took 469s; peak graphics memory 33.47 GB
+[   879s] job s5e_seed5_swap_parts done in 879s

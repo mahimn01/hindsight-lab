@@ -1,0 +1,18 @@
+[     0s] exact-repeat mode: True | CUBLAS_WORKSPACE_CONFIG=:4096:8
+[     0s] job s0_never_knew_b: 3 of 3 tasks to do | machine: NVIDIA L40S, 36.24, Not Active, Not Active, 46068 MiB
+[    11s] --- task never_knew_p0_again (practice)
+[   158s] never_knew_p0_again: first step at 95% = 34; end on new files 0.997 after 100 steps; practice error first steps [13.03, 8.88, 10.1, 8.57, 10.84, 7.17, 5.86, 4.02] | mean of last 10 by part [0.002] | size 4.577
+[   158s] never_knew_p0_again curve: {2: 0.15, 4: 0.16, 6: 0.17, 8: 0.19, 10: 0.18, 12: 0.21, 14: 0.24, 16: 0.28, 18: 0.35, 20: 0.45, 22: 0.54, 24: 0.58, 26: 0.7, 28: 0.85, 30: 0.9, 32: 0.94, 34: 0.95, 36: 0.98, 42: 1.0, 48: 1.0, 54: 1.0, 60: 1.0, 66: 1.0, 72: 1.0, 78: 1.0, 84: 1.0, 90: 1.0, 96: 1.0, 100: 1.0}
+[   176s]    never_knew_p0_again | as_trained ['N', 'B']: new files 1.000 | bare recall 0.07 | recall after notes 0.06 | clash: memory 0.00 notes 1.00 | reading 1.00
+[   176s] task never_knew_p0_again took 165s; peak graphics memory 33.47 GB
+[   176s] --- task never_knew_p3 (practice)
+[   329s] never_knew_p3: first step at 95% = 42; end on new files 1.000 after 100 steps; practice error first steps [10.25, 10.01, 7.94, 9.47, 4.49, 6.75, 6.54, 7.05] | mean of last 10 by part [0.003] | size 4.797
+[   329s] never_knew_p3 curve: {2: 0.14, 4: 0.15, 6: 0.15, 8: 0.16, 10: 0.17, 12: 0.21, 14: 0.22, 16: 0.22, 18: 0.24, 20: 0.23, 22: 0.26, 24: 0.28, 26: 0.36, 28: 0.39, 30: 0.37, 32: 0.42, 34: 0.48, 36: 0.65, 38: 0.8, 40: 0.92, 42: 0.97, 48: 0.98, 54: 0.99, 60: 1.0, 66: 1.0, 72: 1.0, 78: 1.0, 84: 1.0, 90: 1.0, 96: 1.0, 100: 1.0}
+[   347s]    never_knew_p3 | as_trained ['N', 'B']: new files 1.000 | bare recall 0.08 | recall after notes 0.06 | clash: memory 0.00 notes 1.00 | reading 1.00
+[   347s] task never_knew_p3 took 171s; peak graphics memory 33.47 GB
+[   347s] --- task never_knew_p4 (practice)
+[   497s] never_knew_p4: first step at 95% = 36; end on new files 1.000 after 100 steps; practice error first steps [15.46, 8.64, 10.82, 7.74, 7.22, 7.75, 5.54, 4.18] | mean of last 10 by part [0.003] | size 4.743
+[   497s] never_knew_p4 curve: {2: 0.14, 4: 0.14, 6: 0.13, 8: 0.11, 10: 0.12, 12: 0.17, 14: 0.14, 16: 0.16, 18: 0.19, 20: 0.27, 22: 0.37, 24: 0.44, 26: 0.48, 28: 0.49, 30: 0.63, 32: 0.77, 34: 0.9, 36: 0.96, 42: 1.0, 48: 1.0, 54: 1.0, 60: 1.0, 66: 1.0, 72: 1.0, 78: 1.0, 84: 1.0, 90: 1.0, 96: 1.0, 100: 1.0}
+[   516s]    never_knew_p4 | as_trained ['N', 'B']: new files 1.000 | bare recall 0.08 | recall after notes 0.06 | clash: memory 0.00 notes 1.00 | reading 1.00
+[   516s] task never_knew_p4 took 168s; peak graphics memory 33.47 GB
+[   516s] job s0_never_knew_b done in 516s

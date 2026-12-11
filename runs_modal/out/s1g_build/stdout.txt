@@ -1,0 +1,44 @@
+
+=== start 2026-12-10 23:04:29 UTC | limit 1275s ===
+[     0s] exact-repeat mode: True | CUBLAS_WORKSPACE_CONFIG=:4096:8
+[     0s] job s1g_build: 1 of 1 tasks to do | machine: NVIDIA L40S, 47.20, Not Active, Not Active, 46068 MiB
+
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]
+Loading weights:  10%|▉         | 38/398 [00:00<00:01, 325.13it/s]
+Loading weights:  18%|█▊        | 71/398 [00:00<00:01, 314.02it/s]
+Loading weights:  26%|██▌       | 103/398 [00:00<00:01, 222.31it/s]
+Loading weights:  32%|███▏      | 128/398 [00:00<00:01, 214.01it/s]
+Loading weights:  40%|███▉      | 158/398 [00:00<00:01, 223.13it/s]
+Loading weights:  46%|████▌     | 182/398 [00:00<00:00, 224.43it/s]
+Loading weights:  53%|█████▎    | 210/398 [00:00<00:00, 225.49it/s]
+Loading weights:  59%|█████▊    | 233/398 [00:01<00:00, 211.46it/s]
+Loading weights:  64%|██████▍   | 255/398 [00:01<00:00, 183.18it/s]
+Loading weights:  69%|██████▉   | 274/398 [00:01<00:00, 161.98it/s]
+Loading weights:  73%|███████▎  | 291/398 [00:01<00:00, 157.36it/s]
+Loading weights: 100%|██████████| 398/398 [00:01<00:00, 261.55it/s]
+[    13s] --- task long_round_15_kept (long)
+/usr/local/lib/python3.12/site-packages/torch/autograd/graph.py:829: UserWarning: Flash Attention defaults to a non-deterministic algorithm. To explicitly enable determinism call torch.use_deterministic_algorithms(True, warn_only=False). (Triggered internally at /pytorch/aten/src/ATen/native/transformers/cuda/attention_backward.cu:110.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+[    40s]   graded rep 1 round 15 step  10: practice files right 0.37 nearest 0.05 | kept: plain recall 0.65, after unrelated notes 0.44, reading 1.00
+[    49s]   graded rep 1 round 15 step  20: practice files right 0.17 nearest 0.32 | kept: plain recall 0.49, after unrelated notes 0.38, reading 1.00
+[    59s]   graded rep 1 round 15 step  30: practice files right 0.13 nearest 0.32 | kept: plain recall 0.32, after unrelated notes 0.22, reading 1.00
+[    68s]   graded rep 1 round 15 step  40: practice files right 0.22 nearest 0.28 | kept: plain recall 0.37, after unrelated notes 0.32, reading 1.00
+[    78s]   graded rep 1 round 15 step  50: practice files right 0.15 nearest 0.37 | kept: plain recall 0.41, after unrelated notes 0.32, reading 1.00
+[    88s]   graded rep 1 round 15 step  60: practice files right 0.15 nearest 0.40 | kept: plain recall 0.49, after unrelated notes 0.40, reading 1.00
+[    98s]   graded rep 1 round 15 step  70: practice files right 0.30 nearest 0.22 | kept: plain recall 0.50, after unrelated notes 0.44, reading 0.96
+[   107s]   graded rep 1 round 15 step  80: practice files right 0.10 nearest 0.40 | kept: plain recall 0.27, after unrelated notes 0.21, reading 1.00
+[   117s]   graded rep 1 round 15 step  90: practice files right 0.03 nearest 0.40 | kept: plain recall 0.23, after unrelated notes 0.12, reading 1.00
+[   128s]   graded rep 1 round 15 step 100: practice files right 0.10 nearest 0.32 | kept: plain recall 0.24, after unrelated notes 0.22, reading 1.00
+[   137s]   graded rep 1 round 15 step 110: practice files right 0.02 nearest 0.38 | kept: plain recall 0.31, after unrelated notes 0.22, reading 0.99
+[   147s]   graded rep 1 round 15 step 120: practice files right 0.00 nearest 0.40 | kept: plain recall 0.19, after unrelated notes 0.20, reading 1.00
+[   157s]   graded rep 1 round 15 step 130: practice files right 0.00 nearest 0.42 | kept: plain recall 0.31, after unrelated notes 0.17, reading 1.00
+[   167s]   graded rep 1 round 15 step 140: practice files right 0.08 nearest 0.40 | kept: plain recall 0.28, after unrelated notes 0.22, reading 1.00
+[   172s]   graded rep 1 round 15 step 150: practice files right 0.13 nearest 0.18
+[   177s]   graded rep 1 round 15 step 160: practice files right 0.25 nearest 0.13
+[   181s]   graded rep 1 round 15 step 170: practice files right 0.27 nearest 0.15
+[   186s]   graded rep 1 round 15 step 180: practice files right 0.32 nearest 0.17
+[   190s]   graded rep 1 round 15 step 190: practice files right 0.20 nearest 0.23
+[   195s]   graded rep 1 round 15 step 200: practice files right 0.23 nearest 0.22
+[   231s] graded rep 1 round 15 loss 1.216 (long part 1.115) | MEMORY CHECK practice files 0.345 clash follows memory 0.330 | probe {'partly_matching_right': 0.34, 'partly_matching_error': 3.096, 'drift_from_base_kl': 2.156, 'base_spread_entropy': 0.876} | recall {'wording1': 0.62, 'confidence1': 0.477, 'wording2': 0.63, 'confidence2': 0.489, 'wording3': 0.58, 'confidence3': 0.404, 'reading': 1.0}
+[   233s] task long_round_15_kept took 219s; peak graphics memory 32.61 GB
+[   233s] job s1g_build done in 233s

@@ -1,0 +1,42 @@
+
+=== start 2026-12-11 01:14:02 UTC | limit 1342s ===
+[     0s] exact-repeat mode: True | attention: default | memorising precision: half | CUBLAS_WORKSPACE_CONFIG=:4096:8
+[     0s] job s2r_seed10: 3 of 3 tasks to do | machine: NVIDIA L40S, 43.38, Not Active, Not Active, 46068 MiB
+
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]
+Loading weights:   8%|▊         | 30/398 [00:00<00:01, 279.40it/s]
+Loading weights:  15%|█▍        | 58/398 [00:00<00:01, 201.13it/s]
+Loading weights:  20%|██        | 80/398 [00:00<00:01, 187.01it/s]
+Loading weights:  25%|██▌       | 100/398 [00:00<00:01, 182.53it/s]
+Loading weights:  30%|██▉       | 119/398 [00:00<00:01, 175.24it/s]
+Loading weights:  35%|███▍      | 139/398 [00:00<00:01, 172.79it/s]
+Loading weights:  40%|███▉      | 158/398 [00:00<00:01, 174.39it/s]
+Loading weights:  45%|████▍     | 179/398 [00:00<00:01, 181.83it/s]
+Loading weights:  50%|████▉     | 198/398 [00:01<00:01, 183.25it/s]
+Loading weights:  55%|█████▍    | 217/398 [00:01<00:01, 149.83it/s]
+Loading weights:  61%|██████    | 242/398 [00:01<00:00, 170.59it/s]
+Loading weights:  66%|██████▌   | 261/398 [00:01<00:00, 171.13it/s]
+Loading weights:  70%|███████   | 279/398 [00:01<00:00, 159.91it/s]
+Loading weights:  78%|███████▊  | 311/398 [00:01<00:00, 190.49it/s]
+Loading weights:  84%|████████▎ | 333/398 [00:01<00:00, 187.98it/s]
+Loading weights: 100%|██████████| 398/398 [00:01<00:00, 205.69it/s]
+[    12s] --- task never_knew_p0_under_each_memory (cells)
+[    31s]    never_knew_p0_under_each_memory | no_memory ['B']: new files 0.960 | bare recall 0.12 | recall after notes 0.14 | clash: memory 0.01 notes 0.94 | reading 1.00
+[    55s]    never_knew_p0_under_each_memory | beside_N ['N', 'B']: new files 1.000 | bare recall 0.11 | recall after notes 0.18 | clash: memory 0.00 notes 1.00 | reading 0.98
+[    77s]    never_knew_p0_under_each_memory | beside_A ['A', 'B']: new files 0.580 | bare recall 1.00 | recall after notes 1.00 | clash: memory 0.09 notes 0.52 | reading 1.00
+[   106s]    never_knew_p0_under_each_memory | beside_A_and_N ['A', 'N', 'B']: new files 0.807 | bare recall 0.51 | recall after notes 0.48 | clash: memory 0.02 notes 0.89 | reading 0.98
+[   106s] task never_knew_p0_under_each_memory took 94s; peak graphics memory 18.2 GB
+[   106s] --- task never_knew_p1_under_each_memory (cells)
+[   126s]    never_knew_p1_under_each_memory | no_memory ['B']: new files 0.960 | bare recall 0.10 | recall after notes 0.09 | clash: memory 0.00 notes 0.96 | reading 0.99
+[   150s]    never_knew_p1_under_each_memory | beside_N ['N', 'B']: new files 0.993 | bare recall 0.09 | recall after notes 0.13 | clash: memory 0.00 notes 1.00 | reading 1.00
+[   171s]    never_knew_p1_under_each_memory | beside_A ['A', 'B']: new files 0.673 | bare recall 1.00 | recall after notes 1.00 | clash: memory 0.09 notes 0.66 | reading 1.00
+[   200s]    never_knew_p1_under_each_memory | beside_A_and_N ['A', 'N', 'B']: new files 0.913 | bare recall 0.53 | recall after notes 0.45 | clash: memory 0.02 notes 0.90 | reading 1.00
+[   201s] task never_knew_p1_under_each_memory took 95s; peak graphics memory 18.2 GB
+[   201s] --- task erased_p0_under_each_memory (cells)
+[   220s]    erased_p0_under_each_memory | no_memory ['B']: new files 0.213 | bare recall 0.15 | recall after notes 0.06 | clash: memory 0.14 notes 0.26 | reading 0.98
+[   245s]    erased_p0_under_each_memory | beside_N ['N', 'B']: new files 0.080 | bare recall 0.10 | recall after notes 0.08 | clash: memory 0.15 notes 0.10 | reading 1.00
+[   266s]    erased_p0_under_each_memory | beside_A ['A', 'B']: new files 0.140 | bare recall 1.00 | recall after notes 1.00 | clash: memory 0.94 notes 0.01 | reading 0.22
+[   295s]    erased_p0_under_each_memory | beside_A_and_N ['A', 'N', 'B']: new files 0.073 | bare recall 0.50 | recall after notes 0.46 | clash: memory 0.47 notes 0.04 | reading 0.76
+[   320s]    erased_p0_under_each_memory | beside_A_and_eraser ['A', 'U', 'B']: new files 0.180 | bare recall 0.17 | recall after notes 0.26 | clash: memory 0.93 notes 0.00 | reading 0.21
+[   321s] task erased_p0_under_each_memory took 120s; peak graphics memory 18.2 GB
+[   321s] job s2r_seed10 done in 321s

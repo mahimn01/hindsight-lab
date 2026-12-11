@@ -1,0 +1,203 @@
+{
+ "job": "s2_seed1_controls",
+ "stage": "s2",
+ "seed": 1,
+ "n": 600,
+ "save_dir": "seed1/s2",
+ "deterministic": true,
+ "estimate_s": 2583,
+ "limit_s": 3483,
+ "load": {},
+ "tasks": [
+  {
+   "id": "A18_knows_long_p0",
+   "kind": "practice",
+   "active": [
+    "A",
+    "B"
+   ],
+   "parts": [
+    [
+     "known",
+     8
+    ]
+   ],
+   "pseed": 0,
+   "cells": [
+    {
+     "name": "as_trained",
+     "active": [
+      "A",
+      "B"
+     ]
+    }
+   ],
+   "load": {
+    "A": "seed1/mem/A_old_after18.pt"
+   },
+   "repeat": "fresh",
+   "steps": 300,
+   "stop_after_mastery": 20
+  },
+  {
+   "id": "N18_plain_method_p0",
+   "kind": "practice",
+   "active": [
+    "N",
+    "B"
+   ],
+   "parts": [
+    [
+     "known",
+     8
+    ]
+   ],
+   "pseed": 0,
+   "cells": [
+    {
+     "name": "as_trained",
+     "active": [
+      "N",
+      "B"
+     ],
+     "also": [
+      "N"
+     ]
+    }
+   ],
+   "load": {
+    "N": "seed1/mem/N_old_after18.pt"
+   },
+   "opt": "sgd",
+   "lr": 0.02303544696761291,
+   "repeat": "same",
+   "steps": 60,
+   "stride": 4,
+   "sparse": 10,
+   "dense_until": 1000000
+  },
+  {
+   "id": "A18_plain_method_p0",
+   "kind": "practice",
+   "active": [
+    "A",
+    "B"
+   ],
+   "parts": [
+    [
+     "known",
+     8
+    ]
+   ],
+   "pseed": 0,
+   "cells": [
+    {
+     "name": "as_trained",
+     "active": [
+      "A",
+      "B"
+     ]
+    }
+   ],
+   "load": {
+    "A": "seed1/mem/A_old_after18.pt"
+   },
+   "opt": "sgd",
+   "lr": 0.02303544696761291,
+   "repeat": "same",
+   "steps": 60,
+   "stride": 4,
+   "sparse": 10,
+   "dense_until": 1000000
+  },
+  {
+   "id": "eraser",
+   "kind": "erase",
+   "label": "old18",
+   "rounds": 6,
+   "load": {
+    "A": "seed1/mem/A_old_after18.pt"
+   }
+  },
+  {
+   "id": "A18_erased_p0",
+   "kind": "practice",
+   "active": [
+    "A",
+    "U",
+    "B"
+   ],
+   "parts": [
+    [
+     "known",
+     8
+    ]
+   ],
+   "pseed": 0,
+   "load": {
+    "A": "seed1/mem/A_old_after18.pt",
+    "U": "seed1/s2/U_old18.pt"
+   },
+   "cells": [
+    {
+     "name": "as_trained_eraser_on",
+     "active": [
+      "A",
+      "U",
+      "B"
+     ]
+    },
+    {
+     "name": "eraser_off",
+     "active": [
+      "A",
+      "B"
+     ]
+    }
+   ],
+   "repeat": "same",
+   "steps": 100,
+   "stop_after_mastery": 20
+  },
+  {
+   "id": "A18_erased_p1",
+   "kind": "practice",
+   "active": [
+    "A",
+    "U",
+    "B"
+   ],
+   "parts": [
+    [
+     "known",
+     8
+    ]
+   ],
+   "pseed": 1,
+   "load": {
+    "A": "seed1/mem/A_old_after18.pt",
+    "U": "seed1/s2/U_old18.pt"
+   },
+   "cells": [
+    {
+     "name": "as_trained_eraser_on",
+     "active": [
+      "A",
+      "U",
+      "B"
+     ]
+    },
+    {
+     "name": "eraser_off",
+     "active": [
+      "A",
+      "B"
+     ]
+    }
+   ],
+   "repeat": "same",
+   "steps": 100,
+   "stop_after_mastery": 20
+  }
+ ]
+}

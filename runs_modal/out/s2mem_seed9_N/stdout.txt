@@ -1,0 +1,49 @@
+
+=== start 2026-12-10 23:16:43 UTC | limit 2190s ===
+[     0s] exact-repeat mode: True | CUBLAS_WORKSPACE_CONFIG=:4096:8
+[     0s] job s2mem_seed9_N: 2 of 2 tasks to do | machine: NVIDIA L40S, 64.01, Not Active, Not Active, 46068 MiB
+
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]
+Loading weights:   7%|▋         | 28/398 [00:00<00:01, 205.97it/s]
+Loading weights:  12%|█▏        | 49/398 [00:00<00:01, 175.42it/s]
+Loading weights:  17%|█▋        | 67/398 [00:00<00:02, 149.29it/s]
+Loading weights:  21%|██        | 83/398 [00:00<00:02, 135.22it/s]
+Loading weights:  25%|██▍       | 98/398 [00:00<00:02, 130.67it/s]
+Loading weights:  29%|██▉       | 117/398 [00:00<00:01, 140.98it/s]
+Loading weights:  33%|███▎      | 132/398 [00:00<00:02, 125.06it/s]
+Loading weights:  36%|███▋      | 145/398 [00:01<00:02, 122.14it/s]
+Loading weights:  41%|████      | 162/398 [00:01<00:01, 131.57it/s]
+Loading weights:  49%|████▉     | 196/398 [00:01<00:01, 178.28it/s]
+Loading weights:  57%|█████▋    | 227/398 [00:01<00:00, 212.61it/s]
+Loading weights:  66%|██████▌   | 263/398 [00:01<00:00, 247.97it/s]
+Loading weights:  73%|███████▎  | 289/398 [00:01<00:00, 197.23it/s]
+Loading weights:  78%|███████▊  | 311/398 [00:01<00:00, 169.90it/s]
+Loading weights:  83%|████████▎ | 332/398 [00:02<00:00, 171.50it/s]
+Loading weights: 100%|██████████| 398/398 [00:02<00:00, 196.56it/s]
+[    13s] --- task memory_N (memory)
+/usr/local/lib/python3.12/site-packages/torch/autograd/graph.py:829: UserWarning: Flash Attention defaults to a non-deterministic algorithm. To explicitly enable determinism call torch.use_deterministic_algorithms(True, warn_only=False). (Triggered internally at /pytorch/aten/src/ATen/native/transformers/cuda/attention_backward.cu:110.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+[    34s] N (old) round 1 loss 3.145 recall {'wording1': 0.08, 'confidence1': 0.097, 'wording2': 0.08, 'confidence2': 0.098, 'wording3': 0.14, 'confidence3': 0.102, 'reading': 1.0} 
+[    56s] N (old) round 2 loss 2.427 recall {'wording1': 0.03, 'confidence1': 0.092, 'wording2': 0.03, 'confidence2': 0.099, 'wording3': 0.09, 'confidence3': 0.097, 'reading': 1.0} 
+[    77s] N (old) round 3 loss 2.366 recall {'wording1': 0.09, 'confidence1': 0.103, 'wording2': 0.08, 'confidence2': 0.104, 'wording3': 0.1, 'confidence3': 0.1, 'reading': 1.0} 
+[    99s] N (old) round 4 loss 2.340 recall {'wording1': 0.17, 'confidence1': 0.116, 'wording2': 0.19, 'confidence2': 0.117, 'wording3': 0.11, 'confidence3': 0.104, 'reading': 1.0} 
+[   121s] N (old) round 5 loss 2.288 recall {'wording1': 0.27, 'confidence1': 0.124, 'wording2': 0.25, 'confidence2': 0.129, 'wording3': 0.08, 'confidence3': 0.103, 'reading': 1.0} 
+[   142s] N (old) round 6 loss 2.227 recall {'wording1': 0.29, 'confidence1': 0.137, 'wording2': 0.22, 'confidence2': 0.133, 'wording3': 0.11, 'confidence3': 0.106, 'reading': 1.0} 
+[   163s] N (old) round 7 loss 2.119 recall {'wording1': 0.33, 'confidence1': 0.188, 'wording2': 0.38, 'confidence2': 0.185, 'wording3': 0.25, 'confidence3': 0.13, 'reading': 1.0} 
+[   185s] N (old) round 8 loss 1.967 recall {'wording1': 0.24, 'confidence1': 0.193, 'wording2': 0.27, 'confidence2': 0.191, 'wording3': 0.14, 'confidence3': 0.119, 'reading': 0.97} 
+[   206s] N (old) round 9 loss 1.764 recall {'wording1': 0.48, 'confidence1': 0.29, 'wording2': 0.49, 'confidence2': 0.294, 'wording3': 0.21, 'confidence3': 0.139, 'reading': 0.96} 
+[   227s] N (old) round 10 loss 1.414 recall {'wording1': 0.76, 'confidence1': 0.53, 'wording2': 0.72, 'confidence2': 0.507, 'wording3': 0.22, 'confidence3': 0.183, 'reading': 0.86} 
+[   248s] N (old) round 11 loss 0.955 recall {'wording1': 0.8, 'confidence1': 0.695, 'wording2': 0.83, 'confidence2': 0.69, 'wording3': 0.25, 'confidence3': 0.241, 'reading': 0.92} 
+[   269s] N (old) round 12 loss 0.573 recall {'wording1': 0.95, 'confidence1': 0.871, 'wording2': 0.98, 'confidence2': 0.871, 'wording3': 0.36, 'confidence3': 0.309, 'reading': 0.83} 
+[   291s] N (old) round 13 loss 0.325 recall {'wording1': 0.93, 'confidence1': 0.889, 'wording2': 0.92, 'confidence2': 0.887, 'wording3': 0.24, 'confidence3': 0.243, 'reading': 0.8} 
+[   314s] N (old) round 14 loss 0.242 recall {'wording1': 0.95, 'confidence1': 0.941, 'wording2': 0.99, 'confidence2': 0.943, 'wording3': 0.32, 'confidence3': 0.301, 'reading': 0.77} 
+[   401s] N (old) round 15 loss 0.947 recall {'wording1': 0.96, 'confidence1': 0.913, 'wording2': 0.95, 'confidence2': 0.913, 'wording3': 0.94, 'confidence3': 0.893, 'reading': 1.0} 
+[   488s] N (old) round 16 loss 0.607 recall {'wording1': 0.99, 'confidence1': 0.987, 'wording2': 1.0, 'confidence2': 0.991, 'wording3': 0.99, 'confidence3': 0.974, 'reading': 1.0} 
+[   574s] N (old) round 17 loss 0.303 recall {'wording1': 1.0, 'confidence1': 0.991, 'wording2': 1.0, 'confidence2': 0.993, 'wording3': 1.0, 'confidence3': 0.974, 'reading': 1.0} 
+[   660s] N (old) round 18 loss 0.184 recall {'wording1': 1.0, 'confidence1': 0.99, 'wording2': 1.0, 'confidence2': 0.989, 'wording3': 1.0, 'confidence3': 0.981, 'reading': 1.0} 
+[   661s] task memory_N took 649s; peak graphics memory 32.49 GB
+[   661s] --- task gate_N (gate)
+[   678s] gate ['N']: memory N's own facts: asked plainly 1.00, after unrelated notes 1.00
+[   678s] gate ['N']: practice files 0.050 clash follows memory 0.120 | recall {'wording1': 0.05, 'confidence1': 0.047, 'wording2': 0.06, 'confidence2': 0.054, 'wording3': 0.05, 'confidence3': 0.053} | reading 1.0
+[   678s] task gate_N took 16s; peak graphics memory 18.48 GB
+[   678s] job s2mem_seed9_N done in 678s

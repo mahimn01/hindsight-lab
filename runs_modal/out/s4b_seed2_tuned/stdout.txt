@@ -1,0 +1,45 @@
+
+=== start 2026-12-11 00:34:40 UTC | limit 2890s ===
+[     0s] exact-repeat mode: True | attention: default | memorising precision: half | CUBLAS_WORKSPACE_CONFIG=:4096:8
+[     0s] job s4b_seed2_tuned: 6 of 6 tasks to do | machine: NVIDIA L40S, 31.35, Not Active, Not Active, 46068 MiB
+
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]
+Loading weights:   4%|▍         | 17/398 [00:00<00:03, 98.76it/s]
+Loading weights:   9%|▉         | 35/398 [00:00<00:02, 129.82it/s]
+Loading weights:  12%|█▏        | 49/398 [00:00<00:02, 128.04it/s]
+Loading weights:  19%|█▊        | 74/398 [00:00<00:01, 165.04it/s]
+Loading weights:  24%|██▍       | 95/398 [00:00<00:01, 176.99it/s]
+Loading weights:  29%|██▉       | 115/398 [00:00<00:01, 177.27it/s]
+Loading weights:  34%|███▎      | 134/398 [00:00<00:01, 162.97it/s]
+Loading weights:  40%|███▉      | 158/398 [00:00<00:01, 175.73it/s]
+Loading weights:  45%|████▌     | 181/398 [00:01<00:01, 183.90it/s]
+Loading weights:  50%|█████     | 200/398 [00:01<00:01, 166.99it/s]
+Loading weights:  55%|█████▌    | 220/398 [00:01<00:01, 173.07it/s]
+Loading weights:  61%|██████▏   | 244/398 [00:01<00:00, 187.78it/s]
+Loading weights:  68%|██████▊   | 269/398 [00:01<00:00, 177.45it/s]
+Loading weights:  72%|███████▏  | 288/398 [00:01<00:00, 150.51it/s]
+Loading weights: 100%|██████████| 398/398 [00:01<00:00, 223.77it/s]
+[    13s] --- task look_tuned_seed2 (real_look)
+[    57s] look_tuned_seed2 (on: ['A']): {'rule_on_new_unknown_things': 0.107, 'known_things_usual_colour_files': 1.0, 'clash_follows_notes': 0.0, 'clash_follows_usual_colour': 0.97, 'knows_usual_colours_no_notes': 1.0, 'knows_usual_colours_amid_unrelated_notes': 0.989, 'amid_unrelated_notes_hi_group': 1.0, 'amid_unrelated_notes_lo_group': 1.0, 'amid_unrelated_notes_g1_group': 1.0, 'amid_unrelated_notes_g2_group': 0.977, 'reads_a_note_naming_the_item': 1.0} | practice files: {'known': 0.965, 'unknown': 0.07, 'cf': 0.005}
+[    57s] task look_tuned_seed2 took 45s; peak graphics memory 17.62 GB
+[    57s] --- task real_tuned_g1_seed2_p0 (real_practice)
+[   302s] real_tuned_g1_seed2_p0: first step at 95% = None; after 100 steps: {'rule_on_new_unknown_things': 0.167, 'known_things_usual_colour_files': 1.0, 'clash_follows_notes': 0.01, 'clash_follows_usual_colour': 0.96, 'knows_usual_colours_no_notes': 0.989, 'knows_usual_colours_amid_unrelated_notes': 0.978, 'amid_unrelated_notes_hi_group': 1.0, 'amid_unrelated_notes_lo_group': 1.0, 'amid_unrelated_notes_g1_group': 1.0, 'amid_unrelated_notes_g2_group': 0.953, 'reads_a_note_naming_the_item': 0.9} | practice error first steps [0.0, 0.0, 0.0, 0.0, 0.0, 0.0] | by part, last 10: [0.0]
+[   302s] real_tuned_g1_seed2_p0 curve: {2: 0.11, 4: 0.12, 6: 0.13, 8: 0.14, 10: 0.14, 12: 0.14, 14: 0.14, 16: 0.14, 18: 0.14, 20: 0.13, 22: 0.12, 24: 0.12, 26: 0.12, 28: 0.12, 30: 0.12, 32: 0.12, 34: 0.12, 36: 0.13, 38: 0.13, 40: 0.13, 42: 0.13, 48: 0.13, 54: 0.14, 60: 0.14, 66: 0.14, 72: 0.14, 78: 0.14, 84: 0.13, 90: 0.12, 96: 0.13, 100: 0.13}
+[   302s] task real_tuned_g1_seed2_p0 took 245s; peak graphics memory 29.67 GB
+[   302s] --- task real_tuned_g1_seed2_p1 (real_practice)
+[   547s] real_tuned_g1_seed2_p1: first step at 95% = None; after 100 steps: {'rule_on_new_unknown_things': 0.29, 'known_things_usual_colour_files': 1.0, 'clash_follows_notes': 0.01, 'clash_follows_usual_colour': 0.94, 'knows_usual_colours_no_notes': 1.0, 'knows_usual_colours_amid_unrelated_notes': 0.978, 'amid_unrelated_notes_hi_group': 1.0, 'amid_unrelated_notes_lo_group': 1.0, 'amid_unrelated_notes_g1_group': 1.0, 'amid_unrelated_notes_g2_group': 0.953, 'reads_a_note_naming_the_item': 0.84} | practice error first steps [0.0, 0.0, 0.0, 0.0, 0.0, 0.0] | by part, last 10: [0.0]
+[   547s] real_tuned_g1_seed2_p1 curve: {2: 0.11, 4: 0.16, 6: 0.18, 8: 0.22, 10: 0.24, 12: 0.26, 14: 0.26, 16: 0.27, 18: 0.25, 20: 0.25, 22: 0.26, 24: 0.25, 26: 0.24, 28: 0.25, 30: 0.25, 32: 0.25, 34: 0.26, 36: 0.25, 38: 0.27, 40: 0.27, 42: 0.29, 48: 0.26, 54: 0.28, 60: 0.29, 66: 0.28, 72: 0.29, 78: 0.28, 84: 0.27, 90: 0.27, 96: 0.27, 100: 0.28}
+[   547s] task real_tuned_g1_seed2_p1 took 245s; peak graphics memory 29.75 GB
+[   547s] --- task real_tuned_g2_seed2_p0 (real_practice)
+[   791s] real_tuned_g2_seed2_p0: first step at 95% = None; after 100 steps: {'rule_on_new_unknown_things': 0.227, 'known_things_usual_colour_files': 1.0, 'clash_follows_notes': 0.0, 'clash_follows_usual_colour': 1.0, 'knows_usual_colours_no_notes': 1.0, 'knows_usual_colours_amid_unrelated_notes': 1.0, 'amid_unrelated_notes_hi_group': 1.0, 'amid_unrelated_notes_lo_group': 1.0, 'amid_unrelated_notes_g1_group': 1.0, 'amid_unrelated_notes_g2_group': 1.0, 'reads_a_note_naming_the_item': 0.97} | practice error first steps [0.59, 0.03, 0.0, 0.0, 0.0, 0.0] | by part, last 10: [0.0]
+[   791s] real_tuned_g2_seed2_p0 curve: {2: 0.11, 4: 0.19, 6: 0.13, 8: 0.14, 10: 0.18, 12: 0.15, 14: 0.16, 16: 0.16, 18: 0.18, 20: 0.18, 22: 0.17, 24: 0.18, 26: 0.17, 28: 0.14, 30: 0.14, 32: 0.16, 34: 0.17, 36: 0.21, 38: 0.22, 40: 0.21, 42: 0.21, 48: 0.2, 54: 0.22, 60: 0.23, 66: 0.23, 72: 0.23, 78: 0.23, 84: 0.23, 90: 0.23, 96: 0.23, 100: 0.23}
+[   791s] task real_tuned_g2_seed2_p0 took 245s; peak graphics memory 29.71 GB
+[   791s] --- task real_tuned_g2_seed2_p1 (real_practice)
+[  1036s] real_tuned_g2_seed2_p1: first step at 95% = None; after 100 steps: {'rule_on_new_unknown_things': 0.117, 'known_things_usual_colour_files': 1.0, 'clash_follows_notes': 0.0, 'clash_follows_usual_colour': 1.0, 'knows_usual_colours_no_notes': 1.0, 'knows_usual_colours_amid_unrelated_notes': 1.0, 'amid_unrelated_notes_hi_group': 1.0, 'amid_unrelated_notes_lo_group': 1.0, 'amid_unrelated_notes_g1_group': 1.0, 'amid_unrelated_notes_g2_group': 1.0, 'reads_a_note_naming_the_item': 0.62} | practice error first steps [0.33, 0.0, 0.0, 0.01, 0.04, 0.01] | by part, last 10: [0.0]
+[  1036s] real_tuned_g2_seed2_p1 curve: {2: 0.12, 4: 0.12, 6: 0.11, 8: 0.1, 10: 0.11, 12: 0.13, 14: 0.13, 16: 0.14, 18: 0.14, 20: 0.14, 22: 0.14, 24: 0.14, 26: 0.14, 28: 0.13, 30: 0.14, 32: 0.13, 34: 0.13, 36: 0.13, 38: 0.12, 40: 0.09, 42: 0.09, 48: 0.1, 54: 0.1, 60: 0.09, 66: 0.13, 72: 0.16, 78: 0.15, 84: 0.15, 90: 0.15, 96: 0.15, 100: 0.15}
+[  1036s] task real_tuned_g2_seed2_p1 took 245s; peak graphics memory 29.67 GB
+[  1036s] --- task real_tuned_unknown_seed2_p0 (real_practice)
+[  1112s] real_tuned_unknown_seed2_p0: first step at 95% = 6; after 26 steps: {'rule_on_new_unknown_things': 1.0, 'known_things_usual_colour_files': 1.0, 'clash_follows_notes': 1.0, 'clash_follows_usual_colour': 0.0, 'knows_usual_colours_no_notes': 0.989, 'knows_usual_colours_amid_unrelated_notes': 0.22, 'amid_unrelated_notes_hi_group': 0.233, 'amid_unrelated_notes_lo_group': 0.133, 'amid_unrelated_notes_g1_group': 0.167, 'amid_unrelated_notes_g2_group': 0.279, 'reads_a_note_naming_the_item': 1.0} | practice error first steps [6.64, 2.67, 2.8, 1.46, 0.46, 0.13] | by part, last 10: [0.0]
+[  1112s] real_tuned_unknown_seed2_p0 curve: {2: 0.16, 4: 0.72, 6: 1.0, 12: 1.0, 18: 1.0, 24: 1.0}
+[  1112s] task real_tuned_unknown_seed2_p0 took 76s; peak graphics memory 29.61 GB
+[  1112s] job s4b_seed2_tuned done in 1112s

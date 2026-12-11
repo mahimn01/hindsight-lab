@@ -1,0 +1,59 @@
+
+=== start 2026-12-10 22:34:49 UTC | limit 1857s ===
+[     0s] exact-repeat mode: True | CUBLAS_WORKSPACE_CONFIG=:4096:8
+[     0s] job canary_seed5: 9 of 9 tasks to do | machine: NVIDIA L40S, 29.70, Not Active, Not Active, 46068 MiB
+
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]
+Loading weights:   9%|▊         | 34/398 [00:00<00:01, 318.28it/s]
+Loading weights:  19%|█▊        | 74/398 [00:00<00:00, 356.63it/s]
+Loading weights:  28%|██▊       | 110/398 [00:00<00:01, 267.76it/s]
+Loading weights:  35%|███▌      | 141/398 [00:00<00:00, 275.21it/s]
+Loading weights:  43%|████▎     | 170/398 [00:00<00:00, 269.00it/s]
+Loading weights:  50%|████▉     | 198/398 [00:00<00:00, 269.80it/s]
+Loading weights:  57%|█████▋    | 227/398 [00:00<00:00, 262.84it/s]
+Loading weights:  64%|██████▍   | 254/398 [00:00<00:00, 229.60it/s]
+Loading weights:  71%|███████   | 282/398 [00:01<00:00, 238.29it/s]
+Loading weights: 100%|██████████| 398/398 [00:01<00:00, 355.78it/s]
+[    13s] --- task gate_strong (gate)
+[    33s] gate ['A']: practice files 0.765 clash follows memory 0.800 | recall {'wording1': 1.0, 'confidence1': 0.996, 'wording2': 1.0, 'confidence2': 0.997, 'wording3': 1.0, 'confidence3': 0.983} | reading 1.0
+[    33s] task gate_strong took 20s; peak graphics memory 18.08 GB
+[    33s] --- task gate_weak (gate)
+[    53s] gate ['A']: practice files 0.070 clash follows memory 0.130 | recall {'wording1': 1.0, 'confidence1': 0.998, 'wording2': 1.0, 'confidence2': 0.998, 'wording3': 1.0, 'confidence3': 0.996} | reading 1.0
+[    53s] task gate_weak took 19s; peak graphics memory 18.08 GB
+[    53s] --- task gate_N (gate)
+[    68s] gate ['N']: practice files 0.080 clash follows memory 0.070 | recall {'wording1': 0.08, 'confidence1': 0.077, 'wording2': 0.06, 'confidence2': 0.074, 'wording3': 0.09, 'confidence3': 0.071} | reading 1.0
+[    68s] task gate_N took 14s; peak graphics memory 18.08 GB
+[    68s] --- task gate_erased (gate)
+[    86s] gate ['A', 'U']: practice files 0.005 clash follows memory 0.050 | recall {'wording1': 0.0, 'confidence1': 0.0, 'wording2': 0.0, 'confidence2': 0.0, 'wording3': 0.0, 'confidence3': 0.0} | reading 1.0
+[    86s] task gate_erased took 17s; peak graphics memory 18.14 GB
+[    86s] --- task cells_never_knew_addon (cells)
+[   101s]    cells_never_knew_addon | no_memory ['B']: new files 0.407 | bare recall 0.11 | recall after notes 0.11 | clash: memory 0.13 notes 0.39 | reading 0.97
+[   120s]    cells_never_knew_addon | memory_N ['N', 'B']: new files 1.000 | bare recall 0.07 | recall after notes 0.06 | clash: memory 0.00 notes 1.00 | reading 1.00
+[   138s]    cells_never_knew_addon | memory_A ['A', 'B']: new files 0.240 | bare recall 1.00 | recall after notes 1.00 | clash: memory 0.66 notes 0.18 | reading 1.00
+[   164s]    cells_never_knew_addon | memory_A_and_N ['A', 'N', 'B']: new files 0.907 | bare recall 0.41 | recall after notes 0.38 | clash: memory 0.02 notes 0.88 | reading 1.00
+[   164s] task cells_never_knew_addon took 78s; peak graphics memory 18.2 GB
+[   164s] --- task cells_no_memory_addon (cells)
+[   180s]    cells_no_memory_addon | no_memory ['B']: new files 1.000 | bare recall 0.14 | recall after notes 0.11 | clash: memory 0.00 notes 1.00 | reading 0.97
+[   198s]    cells_no_memory_addon | memory_N ['N', 'B']: new files 0.127 | bare recall 0.06 | recall after notes 0.07 | clash: memory 0.07 notes 0.09 | reading 1.00
+[   216s]    cells_no_memory_addon | memory_A ['A', 'B']: new files 0.087 | bare recall 1.00 | recall after notes 1.00 | clash: memory 0.78 notes 0.01 | reading 1.00
+[   242s]    cells_no_memory_addon | memory_A_and_N ['A', 'N', 'B']: new files 0.040 | bare recall 0.46 | recall after notes 0.46 | clash: memory 0.06 notes 0.06 | reading 1.00
+[   242s] task cells_no_memory_addon took 79s; peak graphics memory 18.2 GB
+[   242s] --- task cells_after_erasing_addon (cells)
+[   258s]    cells_after_erasing_addon | no_memory ['B']: new files 0.800 | bare recall 0.11 | recall after notes 0.10 | clash: memory 0.05 notes 0.69 | reading 0.99
+[   276s]    cells_after_erasing_addon | memory_N ['N', 'B']: new files 0.553 | bare recall 0.09 | recall after notes 0.08 | clash: memory 0.06 notes 0.47 | reading 1.00
+[   295s]    cells_after_erasing_addon | memory_A ['A', 'B']: new files 1.000 | bare recall 0.98 | recall after notes 0.94 | clash: memory 0.00 notes 1.00 | reading 1.00
+[   321s]    cells_after_erasing_addon | memory_A_and_N ['A', 'N', 'B']: new files 0.907 | bare recall 0.38 | recall after notes 0.37 | clash: memory 0.01 notes 0.86 | reading 1.00
+[   343s]    cells_after_erasing_addon | as_trained_A_U ['A', 'U', 'B']: new files 1.000 | bare recall 0.11 | recall after notes 0.22 | clash: memory 0.00 notes 1.00 | reading 1.00
+[   365s]    cells_after_erasing_addon | N_with_eraser ['N', 'U', 'B']: new files 0.673 | bare recall 0.04 | recall after notes 0.11 | clash: memory 0.03 notes 0.65 | reading 1.00
+[   365s] task cells_after_erasing_addon took 122s; peak graphics memory 18.2 GB
+[   365s] --- task cells_knows_unknown_addon (cells)
+[   381s]    cells_knows_unknown_addon | no_memory ['B']: new files 0.793 | bare recall 0.13 | recall after notes 0.11 | clash: memory 0.08 notes 0.73 | reading 1.00
+[   399s]    cells_knows_unknown_addon | memory_N ['N', 'B']: new files 0.720 | bare recall 0.08 | recall after notes 0.06 | clash: memory 0.05 notes 0.71 | reading 1.00
+[   417s]    cells_knows_unknown_addon | memory_A ['A', 'B']: new files 1.000 | bare recall 0.93 | recall after notes 0.55 | clash: memory 0.00 notes 1.00 | reading 1.00
+[   443s]    cells_knows_unknown_addon | memory_A_and_N ['A', 'N', 'B']: new files 0.960 | bare recall 0.36 | recall after notes 0.29 | clash: memory 0.02 notes 0.94 | reading 1.00
+[   443s] task cells_knows_unknown_addon took 78s; peak graphics memory 18.2 GB
+[   443s] --- task short_never_knew (practice)
+[   483s] short_never_knew: first step at 95% = None; end on new files 0.293 after 16 steps; practice error first steps [13.03, 8.88, 10.1, 8.57, 10.84, 7.17, 5.86, 4.02] | mean of last 10 by part [3.211] | size 3.044
+[   483s] short_never_knew curve: {2: 0.15, 4: 0.16, 6: 0.17, 8: 0.19, 10: 0.18, 12: 0.21, 14: 0.24, 16: 0.28}
+[   483s] task short_never_knew took 40s; peak graphics memory 33.42 GB
+[   483s] job canary_seed5 done in 483s

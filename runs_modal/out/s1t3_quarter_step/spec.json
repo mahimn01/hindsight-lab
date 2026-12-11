@@ -1,0 +1,139 @@
+{
+ "job": "s1t3_quarter_step",
+ "stage": "s1t3",
+ "seed": 5,
+ "n": 600,
+ "save_dir": "seed5/s1t3",
+ "deterministic": true,
+ "estimate_s": 2572,
+ "limit_s": 3472,
+ "load": {},
+ "tasks": [
+  {
+   "id": "quarter_step_rep1",
+   "kind": "long",
+   "from": "seed5/rp/A_round14.pt",
+   "long": 4,
+   "recipe": "old",
+   "label": "quarter_step",
+   "rep": 1,
+   "every": 40,
+   "probe_start": true,
+   "keep_rounds": [
+    15,
+    16,
+    17,
+    18
+   ],
+   "lr_long_scale": 0.25
+  },
+  {
+   "id": "quarter_step_rep2",
+   "kind": "long",
+   "from": "seed5/rp/A_round14.pt",
+   "long": 4,
+   "recipe": "old",
+   "label": "quarter_step",
+   "rep": 2,
+   "every": 40,
+   "probe_start": false,
+   "keep_rounds": [
+    15,
+    16,
+    17,
+    18
+   ],
+   "lr_long_scale": 0.25
+  },
+  {
+   "id": "quarter_step_knows_its_files_p0",
+   "kind": "practice",
+   "active": [
+    "A",
+    "B"
+   ],
+   "parts": [
+    [
+     "known",
+     8
+    ]
+   ],
+   "pseed": 0,
+   "cells": [
+    {
+     "name": "as_trained",
+     "active": [
+      "A",
+      "B"
+     ]
+    }
+   ],
+   "load": {
+    "A": "seed5/s1t3/A_quarter_step_rep1_after18.pt"
+   },
+   "repeat": "same",
+   "steps": 100,
+   "stop_after_mastery": 20
+  },
+  {
+   "id": "quarter_step_knows_its_files_p1",
+   "kind": "practice",
+   "active": [
+    "A",
+    "B"
+   ],
+   "parts": [
+    [
+     "known",
+     8
+    ]
+   ],
+   "pseed": 1,
+   "cells": [
+    {
+     "name": "as_trained",
+     "active": [
+      "A",
+      "B"
+     ]
+    }
+   ],
+   "load": {
+    "A": "seed5/s1t3/A_quarter_step_rep1_after18.pt"
+   },
+   "repeat": "same",
+   "steps": 100,
+   "stop_after_mastery": 20
+  },
+  {
+   "id": "quarter_step_on_Ns_files_p0",
+   "kind": "practice",
+   "active": [
+    "A",
+    "B"
+   ],
+   "parts": [
+    [
+     "knownN",
+     8
+    ]
+   ],
+   "pseed": 0,
+   "cells": [
+    {
+     "name": "as_trained",
+     "active": [
+      "A",
+      "B"
+     ]
+    }
+   ],
+   "load": {
+    "A": "seed5/s1t3/A_quarter_step_rep1_after18.pt"
+   },
+   "repeat": "same",
+   "steps": 100,
+   "stop_after_mastery": 20
+  }
+ ]
+}

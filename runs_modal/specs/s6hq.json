@@ -1,0 +1,256 @@
+[
+ {
+  "job": "s6hq_seed1",
+  "stage": "s6hq",
+  "seed": 1,
+  "n": 600,
+  "save_dir": "seed1/habit_q",
+  "deterministic": true,
+  "estimate_s": 1672,
+  "limit_s": 2572,
+  "load": {},
+  "tasks": [
+   {
+    "id": "long_rounds_not_practice_quarter",
+    "kind": "long",
+    "from": "seed1/mem/A_old_round14.pt",
+    "long": 4,
+    "recipe": "old_not_practice",
+    "label": "not_practice",
+    "rep": 1,
+    "every": 40,
+    "keep_rounds": [
+     18
+    ],
+    "lr_long_scale": 0.25
+   },
+   {
+    "id": "gate_after18",
+    "kind": "gate",
+    "active": [
+     "A"
+    ],
+    "load": {
+     "A": "seed1/habit_q/A_not_practice_rep1_after18.pt"
+    }
+   },
+   {
+    "id": "habit_knows_its_files_p0",
+    "kind": "practice",
+    "active": [
+     "A",
+     "B"
+    ],
+    "parts": [
+     [
+      "known",
+      8
+     ]
+    ],
+    "pseed": 0,
+    "cells": [
+     {
+      "name": "as_trained",
+      "active": [
+       "A",
+       "B"
+      ]
+     }
+    ],
+    "load": {
+     "A": "seed1/habit_q/A_not_practice_rep1_after18.pt"
+    },
+    "repeat": "same",
+    "steps": 100,
+    "stop_after_mastery": 20
+   },
+   {
+    "id": "habit_knows_its_files_p1",
+    "kind": "practice",
+    "active": [
+     "A",
+     "B"
+    ],
+    "parts": [
+     [
+      "known",
+      8
+     ]
+    ],
+    "pseed": 1,
+    "cells": [
+     {
+      "name": "as_trained",
+      "active": [
+       "A",
+       "B"
+      ]
+     }
+    ],
+    "load": {
+     "A": "seed1/habit_q/A_not_practice_rep1_after18.pt"
+    },
+    "repeat": "same",
+    "steps": 100,
+    "stop_after_mastery": 20
+   },
+   {
+    "id": "habit_on_Ns_files_p0",
+    "kind": "practice",
+    "active": [
+     "A",
+     "B"
+    ],
+    "parts": [
+     [
+      "knownN",
+      8
+     ]
+    ],
+    "pseed": 0,
+    "cells": [
+     {
+      "name": "as_trained",
+      "active": [
+       "A",
+       "B"
+      ]
+     }
+    ],
+    "load": {
+     "A": "seed1/habit_q/A_not_practice_rep1_after18.pt"
+    },
+    "repeat": "same",
+    "steps": 100,
+    "stop_after_mastery": 20
+   }
+  ]
+ },
+ {
+  "job": "s6hq_seed7",
+  "stage": "s6hq",
+  "seed": 7,
+  "n": 600,
+  "save_dir": "seed7/habit_q",
+  "deterministic": true,
+  "estimate_s": 1672,
+  "limit_s": 2572,
+  "load": {},
+  "tasks": [
+   {
+    "id": "long_rounds_not_practice_quarter",
+    "kind": "long",
+    "from": "seed7/mem/A_old_round14.pt",
+    "long": 4,
+    "recipe": "old_not_practice",
+    "label": "not_practice",
+    "rep": 1,
+    "every": 40,
+    "keep_rounds": [
+     18
+    ],
+    "lr_long_scale": 0.25
+   },
+   {
+    "id": "gate_after18",
+    "kind": "gate",
+    "active": [
+     "A"
+    ],
+    "load": {
+     "A": "seed7/habit_q/A_not_practice_rep1_after18.pt"
+    }
+   },
+   {
+    "id": "habit_knows_its_files_p0",
+    "kind": "practice",
+    "active": [
+     "A",
+     "B"
+    ],
+    "parts": [
+     [
+      "known",
+      8
+     ]
+    ],
+    "pseed": 0,
+    "cells": [
+     {
+      "name": "as_trained",
+      "active": [
+       "A",
+       "B"
+      ]
+     }
+    ],
+    "load": {
+     "A": "seed7/habit_q/A_not_practice_rep1_after18.pt"
+    },
+    "repeat": "same",
+    "steps": 100,
+    "stop_after_mastery": 20
+   },
+   {
+    "id": "habit_knows_its_files_p1",
+    "kind": "practice",
+    "active": [
+     "A",
+     "B"
+    ],
+    "parts": [
+     [
+      "known",
+      8
+     ]
+    ],
+    "pseed": 1,
+    "cells": [
+     {
+      "name": "as_trained",
+      "active": [
+       "A",
+       "B"
+      ]
+     }
+    ],
+    "load": {
+     "A": "seed7/habit_q/A_not_practice_rep1_after18.pt"
+    },
+    "repeat": "same",
+    "steps": 100,
+    "stop_after_mastery": 20
+   },
+   {
+    "id": "habit_on_Ns_files_p0",
+    "kind": "practice",
+    "active": [
+     "A",
+     "B"
+    ],
+    "parts": [
+     [
+      "knownN",
+      8
+     ]
+    ],
+    "pseed": 0,
+    "cells": [
+     {
+      "name": "as_trained",
+      "active": [
+       "A",
+       "B"
+      ]
+     }
+    ],
+    "load": {
+     "A": "seed7/habit_q/A_not_practice_rep1_after18.pt"
+    },
+    "repeat": "same",
+    "steps": 100,
+    "stop_after_mastery": 20
+   }
+  ]
+ }
+]

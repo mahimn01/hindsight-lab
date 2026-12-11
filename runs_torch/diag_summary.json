@@ -1,0 +1,1156 @@
+{
+ "source": "runs_torch",
+ "bare_rounds": {
+  "gap_to_real_run": 0.00047981309890721136,
+  "practice_files": 0.235,
+  "clash_follows_memory": 0.29
+ },
+ "swing_old recipe": {
+  "repeats": [
+   {
+    "end_practice_files": 0.07,
+    "end_clash_follows_memory": 0.13,
+    "round_ends": [
+     [
+      0.57,
+      0.52
+     ],
+     [
+      0.04,
+      0.11
+     ],
+     [
+      0.18,
+      0.21
+     ],
+     [
+      0.07,
+      0.13
+     ]
+    ],
+    "checks": [
+     0.133,
+     0.117,
+     0.1,
+     0.117,
+     0.233,
+     0.283,
+     0.4,
+     0.05,
+     0.05,
+     0.067,
+     0.067,
+     0.05,
+     0.0,
+     0.067,
+     0.117,
+     0.167,
+     0.183,
+     0.217,
+     0.2,
+     0.133
+    ],
+    "big_jumps": 1,
+    "largest_jump": 0.35000000000000003,
+    "end_kinds": {
+     "answer": 0.07,
+     "loss": 9.715140475124171,
+     "confidence": 0.9292297568917275,
+     "law": 0.07,
+     "memory": 0.0,
+     "nearest": 0.535,
+     "other_note": 0.395,
+     "absent": 0.0
+    },
+    "end_new_file_kinds": {
+     "answer": 0.08,
+     "loss": 10.242606020262464,
+     "confidence": 0.9266354829072952,
+     "law": 0.08,
+     "memory": 0.0,
+     "nearest": 0.45,
+     "other_note": 0.46,
+     "absent": 0.01
+    },
+    "first_long_steps_moved": 0.8522553074286561,
+    "bare_part_moved": 0.2124281116957925
+   },
+   {
+    "end_practice_files": 0.76,
+    "end_clash_follows_memory": 0.81,
+    "round_ends": [
+     [
+      0.78,
+      0.78
+     ],
+     [
+      0.46,
+      0.59
+     ],
+     [
+      0.46,
+      0.66
+     ],
+     [
+      0.76,
+      0.81
+     ]
+    ],
+    "checks": [
+     0.267,
+     0.1,
+     0.3,
+     0.483,
+     0.233,
+     0.65,
+     0.45,
+     0.333,
+     0.05,
+     0.067,
+     0.2,
+     0.3,
+     0.017,
+     0.367,
+     0.433,
+     0.617,
+     0.583,
+     0.617,
+     0.683,
+     0.567
+    ],
+    "big_jumps": 2,
+    "largest_jump": 0.41700000000000004,
+    "end_kinds": {
+     "answer": 0.76,
+     "loss": 1.139069316846162,
+     "confidence": 0.852913994640112,
+     "law": 0.76,
+     "memory": 0.0,
+     "nearest": 0.135,
+     "other_note": 0.09,
+     "absent": 0.015
+    },
+    "end_new_file_kinds": {
+     "answer": 0.09,
+     "loss": 5.511188776340423,
+     "confidence": 0.6922371038794517,
+     "law": 0.09,
+     "memory": 0.0,
+     "nearest": 0.25,
+     "other_note": 0.31,
+     "absent": 0.35
+    },
+    "first_long_steps_moved": 0.8532408694147211,
+    "bare_part_moved": 0.23383986268120924
+   }
+  ],
+  "spread_of_ends": 0.69,
+  "lottery": true,
+  "any_failed": true,
+  "first_split": [
+   {
+    "pair": [
+     1,
+     2
+    ],
+    "first_step_with_gap_above": {
+     "0": 2,
+     "0.0001": 2,
+     "0.01": 5,
+     "0.1": 33,
+     "1.0": 65
+    }
+   }
+  ],
+  "noise": {
+   "gap_at_step": {
+    "1": 0.0,
+    "2": 0.0030673742294311523,
+    "5": 0.021480560302734375,
+    "33": 0.1431230902671814,
+    "65": 1.6166541576385498
+   },
+   "round_mean_gaps": [
+    0.036614372468640854,
+    0.0885556896059207,
+    0.35088269111856785,
+    0.051011696245252106
+   ],
+   "bare_rounds_gap_across_machines": 0.00047981309890721136,
+   "first_step_signal_rep1": 47.30078486007768,
+   "first_step_signal_rep2": 47.30187706832937
+  }
+ },
+ "swing_pinned recipe": {
+  "repeats": [
+   {
+    "end_practice_files": 0.725,
+    "end_clash_follows_memory": 0.69,
+    "round_ends": [
+     [
+      0.61,
+      0.67
+     ],
+     [
+      0.71,
+      0.78
+     ],
+     [
+      0.38,
+      0.42
+     ],
+     [
+      0.725,
+      0.69
+     ]
+    ],
+    "checks": [
+     0.3,
+     0.417,
+     0.417,
+     0.217,
+     0.4,
+     0.383,
+     0.267,
+     0.583,
+     0.4,
+     0.3,
+     0.4,
+     0.533,
+     0.433,
+     0.417,
+     0.417,
+     0.4,
+     0.55,
+     0.467,
+     0.583,
+     0.483
+    ],
+    "big_jumps": 1,
+    "largest_jump": 0.31599999999999995,
+    "end_kinds": {
+     "answer": 0.725,
+     "loss": 0.8666425854340196,
+     "confidence": 0.5686787664890289,
+     "law": 0.725,
+     "memory": 0.0,
+     "nearest": 0.03,
+     "other_note": 0.24,
+     "absent": 0.005
+    },
+    "end_new_file_kinds": {
+     "answer": 0.16,
+     "loss": 2.6661817036569118,
+     "confidence": 0.44269361957907677,
+     "law": 0.16,
+     "memory": 0.0,
+     "nearest": 0.22,
+     "other_note": 0.48,
+     "absent": 0.14
+    },
+    "first_long_steps_moved": 0.7780453517787538,
+    "bare_part_moved": 0.2849303605341308
+   }
+  ],
+  "spread_of_ends": 0.0,
+  "lottery": false,
+  "any_failed": false,
+  "noise": {},
+  "last_two_rounds_90": false,
+  "last_round_steady": false,
+  "passes": null
+ },
+ "memory_used_strong": {
+  "file": "A_seed5_old_rep2_round18.pt",
+  "practice_files": 0.76,
+  "clash_follows_memory": 0.81,
+  "bare_recall": 1.0
+ },
+ "practice_strong": {
+  "no memories (Adam)": {
+   "first_step_at_95": 6,
+   "end": 1.0,
+   "steps": 100,
+   "first_error": 6.086888313293457,
+   "curve": {
+    "2": 0.21,
+    "4": 0.62,
+    "6": 1.0,
+    "12": 1.0,
+    "18": 1.0,
+    "24": 1.0,
+    "30": 1.0,
+    "36": 1.0,
+    "42": 1.0,
+    "48": 1.0,
+    "54": 1.0,
+    "60": 1.0,
+    "66": 1.0,
+    "72": 1.0,
+    "78": 1.0,
+    "84": 1.0,
+    "90": 1.0,
+    "96": 1.0,
+    "100": 1.0
+   },
+   "size": 3.484926205466342
+  },
+  "never knew (Adam)": {
+   "first_step_at_95": 34,
+   "end": 0.9966666666666667,
+   "steps": 100,
+   "first_error": 13.033498764038086,
+   "curve": {
+    "2": 0.15,
+    "4": 0.16,
+    "6": 0.17,
+    "8": 0.18,
+    "10": 0.18,
+    "12": 0.21,
+    "14": 0.24,
+    "16": 0.29,
+    "18": 0.35,
+    "20": 0.45,
+    "22": 0.53,
+    "24": 0.57,
+    "26": 0.7,
+    "28": 0.84,
+    "30": 0.9,
+    "32": 0.94,
+    "34": 0.95,
+    "36": 0.98,
+    "42": 1.0,
+    "48": 1.0,
+    "54": 1.0,
+    "60": 1.0,
+    "66": 1.0,
+    "72": 1.0,
+    "78": 1.0,
+    "84": 1.0,
+    "90": 1.0,
+    "96": 1.0,
+    "100": 1.0
+   },
+   "size": 4.575687665484826
+  },
+  "knows (Adam)": {
+   "first_step_at_95": null,
+   "end": 0.12666666666666668,
+   "steps": 100,
+   "first_error": 2.965467929840088,
+   "curve": {
+    "2": 0.1,
+    "4": 0.11,
+    "6": 0.13,
+    "8": 0.13,
+    "10": 0.13,
+    "12": 0.12,
+    "14": 0.12,
+    "16": 0.11,
+    "18": 0.11,
+    "20": 0.11,
+    "22": 0.12,
+    "24": 0.12,
+    "26": 0.12,
+    "28": 0.12,
+    "30": 0.12,
+    "32": 0.12,
+    "34": 0.12,
+    "36": 0.12,
+    "38": 0.12,
+    "40": 0.12,
+    "42": 0.12,
+    "48": 0.12,
+    "54": 0.12,
+    "60": 0.12,
+    "66": 0.11,
+    "72": 0.11,
+    "78": 0.11,
+    "84": 0.11,
+    "90": 0.11,
+    "96": 0.11,
+    "100": 0.11
+   },
+   "size": 3.637227165018992
+  },
+  "never knew (SGD)": {
+   "first_step_at_95": 12,
+   "end": 1.0,
+   "steps": 150,
+   "first_error": 13.033498764038086,
+   "curve": {
+    "4": 0.34,
+    "8": 0.48,
+    "12": 0.96,
+    "20": 0.99,
+    "30": 1.0,
+    "40": 1.0,
+    "50": 1.0,
+    "60": 1.0,
+    "70": 1.0,
+    "80": 1.0,
+    "90": 1.0,
+    "100": 1.0,
+    "110": 1.0,
+    "120": 1.0,
+    "130": 1.0,
+    "140": 1.0,
+    "150": 1.0
+   },
+   "size": 3.3490578889544738
+  },
+  "knows (SGD)": {
+   "first_step_at_95": null,
+   "end": 0.14,
+   "steps": 60,
+   "first_error": 2.965467929840088,
+   "curve": {
+    "4": 0.13,
+    "8": 0.13,
+    "12": 0.13,
+    "16": 0.11,
+    "20": 0.11,
+    "24": 0.12,
+    "28": 0.13,
+    "32": 0.13,
+    "36": 0.13,
+    "40": 0.12,
+    "44": 0.12,
+    "48": 0.12,
+    "52": 0.12,
+    "56": 0.12,
+    "60": 0.13
+   },
+   "size": 0.6630500089473088
+  },
+  "verdict_Adam": "GENERAL: knowing blocks learning with this method too",
+  "verdict_SGD": "GENERAL: knowing blocks learning with this method too",
+  "shift_Adam": {
+   "practice_files": [
+    0.76,
+    1.0
+   ],
+   "clash_follows_memory": [
+    0.81,
+    1.0
+   ],
+   "clash_follows_notes": 0.0,
+   "reading": [
+    1.0,
+    0.1
+   ],
+   "bare_recall_after": 1.0,
+   "error_first_8": [
+    2.965467929840088,
+    1.4805819988250732,
+    0.37819355726242065,
+    0.39576300978660583,
+    0.11042322218418121,
+    0.008158945478498936,
+    0.08372025191783905,
+    0.07352688908576965
+   ],
+   "error_last_10_mean": 0.0009859814832452684
+  },
+  "shift_SGD": {
+   "practice_files": [
+    0.76,
+    1.0
+   ],
+   "clash_follows_memory": [
+    0.81,
+    1.0
+   ],
+   "clash_follows_notes": 0.0,
+   "reading": [
+    1.0,
+    0.41
+   ],
+   "bare_recall_after": 1.0,
+   "error_first_8": [
+    2.965467929840088,
+    1.172587275505066,
+    0.29379507899284363,
+    0.12317648530006409,
+    0.08516722917556763,
+    0.0044129700399935246,
+    0.0713895708322525,
+    0.04204784333705902
+   ],
+   "error_last_10_mean": 0.00506678392412141
+  }
+ },
+ "cf_strong": {
+  "normal practice files (memory gives the right answer)": {
+   "first_step_at_95": null,
+   "end": 0.12666666666666668,
+   "first_error": 2.965467929840088,
+   "after_bare_recall": 1.0,
+   "after_recall_after_notes": 1.0,
+   "after_clash_follows_memory": 1.0,
+   "after_clash_follows_notes": 0.0,
+   "after_reading": 0.1,
+   "after_practice_files": 1.0
+  },
+  "half the files known, half unknown creatures": {
+   "first_step_at_95": null,
+   "end": 0.12666666666666668,
+   "first_error": 3.7278194427490234,
+   "after_bare_recall": 1.0,
+   "after_recall_after_notes": 1.0,
+   "after_clash_follows_memory": 0.98,
+   "after_clash_follows_notes": 0.0,
+   "after_reading": 1.0,
+   "after_practice_files": 1.0
+  },
+  "files about creatures it never memorised": {
+   "first_step_at_95": 60,
+   "end": 1.0,
+   "first_error": 4.994374752044678,
+   "after_bare_recall": 0.93,
+   "after_recall_after_notes": 0.55,
+   "after_clash_follows_memory": 0.0,
+   "after_clash_follows_notes": 1.0,
+   "after_reading": 1.0,
+   "after_practice_files": 1.0
+  },
+  "mix50_verdict": "KNOWN FILES BLOCK learning from the unknown half"
+ },
+ "memory_used_weak": {
+  "file": "A_seed5_old_rep1_round18.pt",
+  "practice_files": 0.07,
+  "clash_follows_memory": 0.13,
+  "bare_recall": 1.0
+ },
+ "practice_weak": {
+  "no memories (Adam)": {
+   "first_step_at_95": 6,
+   "end": 1.0,
+   "steps": 100,
+   "first_error": 6.086888313293457,
+   "curve": {
+    "2": 0.21,
+    "4": 0.62,
+    "6": 1.0,
+    "12": 1.0,
+    "18": 1.0,
+    "24": 1.0,
+    "30": 1.0,
+    "36": 1.0,
+    "42": 1.0,
+    "48": 1.0,
+    "54": 1.0,
+    "60": 1.0,
+    "66": 1.0,
+    "72": 1.0,
+    "78": 1.0,
+    "84": 1.0,
+    "90": 1.0,
+    "96": 1.0,
+    "100": 1.0
+   },
+   "size": 3.484926205466342
+  },
+  "never knew (Adam)": {
+   "first_step_at_95": 34,
+   "end": 0.9966666666666667,
+   "steps": 100,
+   "first_error": 13.033498764038086,
+   "curve": {
+    "2": 0.15,
+    "4": 0.16,
+    "6": 0.17,
+    "8": 0.18,
+    "10": 0.18,
+    "12": 0.21,
+    "14": 0.24,
+    "16": 0.29,
+    "18": 0.35,
+    "20": 0.45,
+    "22": 0.53,
+    "24": 0.57,
+    "26": 0.7,
+    "28": 0.84,
+    "30": 0.9,
+    "32": 0.94,
+    "34": 0.95,
+    "36": 0.98,
+    "42": 1.0,
+    "48": 1.0,
+    "54": 1.0,
+    "60": 1.0,
+    "66": 1.0,
+    "72": 1.0,
+    "78": 1.0,
+    "84": 1.0,
+    "90": 1.0,
+    "96": 1.0,
+    "100": 1.0
+   },
+   "size": 4.575687665484826
+  },
+  "knows (Adam)": {
+   "first_step_at_95": null,
+   "end": 0.11333333333333333,
+   "steps": 100,
+   "first_error": 7.6234917640686035,
+   "curve": {
+    "2": 0.07,
+    "4": 0.06,
+    "6": 0.06,
+    "8": 0.08,
+    "10": 0.11,
+    "12": 0.13,
+    "14": 0.1,
+    "16": 0.09,
+    "18": 0.09,
+    "20": 0.09,
+    "22": 0.09,
+    "24": 0.09,
+    "26": 0.09,
+    "28": 0.09,
+    "30": 0.11,
+    "32": 0.11,
+    "34": 0.11,
+    "36": 0.11,
+    "38": 0.11,
+    "40": 0.11,
+    "42": 0.1,
+    "48": 0.1,
+    "54": 0.09,
+    "60": 0.09,
+    "66": 0.09,
+    "72": 0.09,
+    "78": 0.09,
+    "84": 0.1,
+    "90": 0.1,
+    "96": 0.1,
+    "100": 0.1
+   },
+   "size": 4.077080251488614
+  },
+  "never knew (SGD)": {
+   "first_step_at_95": 12,
+   "end": 1.0,
+   "steps": 150,
+   "first_error": 13.033498764038086,
+   "curve": {
+    "4": 0.34,
+    "8": 0.48,
+    "12": 0.96,
+    "20": 0.99,
+    "30": 1.0,
+    "40": 1.0,
+    "50": 1.0,
+    "60": 1.0,
+    "70": 1.0,
+    "80": 1.0,
+    "90": 1.0,
+    "100": 1.0,
+    "110": 1.0,
+    "120": 1.0,
+    "130": 1.0,
+    "140": 1.0,
+    "150": 1.0
+   },
+   "size": 3.3490578889544738
+  },
+  "knows (SGD)": {
+   "first_step_at_95": null,
+   "end": 0.12666666666666668,
+   "steps": 60,
+   "first_error": 7.6234917640686035,
+   "curve": {
+    "4": 0.1,
+    "8": 0.12,
+    "12": 0.09,
+    "16": 0.1,
+    "20": 0.1,
+    "24": 0.11,
+    "28": 0.09,
+    "32": 0.06,
+    "36": 0.09,
+    "40": 0.13,
+    "44": 0.11,
+    "48": 0.13,
+    "52": 0.11,
+    "56": 0.12,
+    "60": 0.11
+   },
+   "size": 2.8803863136514862
+  },
+  "verdict_Adam": "GENERAL: knowing blocks learning with this method too",
+  "verdict_SGD": "GENERAL: knowing blocks learning with this method too",
+  "shift_Adam": {
+   "practice_files": [
+    0.07,
+    1.0
+   ],
+   "clash_follows_memory": [
+    0.13,
+    1.0
+   ],
+   "clash_follows_notes": 0.0,
+   "reading": [
+    1.0,
+    0.08
+   ],
+   "bare_recall_after": 1.0,
+   "error_first_8": [
+    7.6234917640686035,
+    8.005000114440918,
+    6.958956718444824,
+    4.501266956329346,
+    2.358750581741333,
+    1.5446254014968872,
+    1.198249340057373,
+    0.9097467064857483
+   ],
+   "error_last_10_mean": 0.002566957287490368
+  },
+  "shift_SGD": {
+   "practice_files": [
+    0.07,
+    1.0
+   ],
+   "clash_follows_memory": [
+    0.13,
+    0.99
+   ],
+   "clash_follows_notes": 0.0,
+   "reading": [
+    1.0,
+    0.56
+   ],
+   "bare_recall_after": 1.0,
+   "error_first_8": [
+    7.6234917640686035,
+    3.1604297161102295,
+    1.3787140846252441,
+    1.2382649183273315,
+    0.18570014834403992,
+    0.03374618664383888,
+    0.17160305380821228,
+    0.311746746301651
+   ],
+   "error_last_10_mean": 0.03865477675572038
+  }
+ },
+ "cf_weak": {
+  "normal practice files (memory gives the right answer)": {
+   "first_step_at_95": null,
+   "end": 0.11333333333333333,
+   "first_error": 7.6234917640686035,
+   "after_bare_recall": 1.0,
+   "after_recall_after_notes": 1.0,
+   "after_clash_follows_memory": 1.0,
+   "after_clash_follows_notes": 0.0,
+   "after_reading": 0.08,
+   "after_practice_files": 1.0
+  },
+  "files about creatures it never memorised": {
+   "first_step_at_95": 38,
+   "end": 1.0,
+   "first_error": 6.570259094238281,
+   "after_bare_recall": 0.98,
+   "after_recall_after_notes": 0.94,
+   "after_clash_follows_memory": 0.0,
+   "after_clash_follows_notes": 1.0,
+   "after_reading": 0.98,
+   "after_practice_files": 0.97
+  },
+  "files where memory gives the WRONG answer": {
+   "first_step_at_95": 48,
+   "end": 1.0,
+   "first_error": 10.431169509887695,
+   "after_bare_recall": 1.0,
+   "after_recall_after_notes": 0.69,
+   "after_clash_follows_memory": 0.0,
+   "after_clash_follows_notes": 1.0,
+   "after_reading": 1.0,
+   "after_practice_files": 1.0
+  },
+  "verdict": "NO LOCK-IN: useless knowledge does not block learning (within 1.5x the steps)"
+ },
+ "restore": {
+  "rows": {
+   "naive_adam_mastery": {
+    "size": 1.6464982920537383,
+    "new_files": 0.1,
+    "nearest": 0.26,
+    "bare_recall": 1.0,
+    "recall_after_unrelated_notes": 1.0,
+    "clash_follows_memory": 0.76,
+    "clash_follows_notes": 0.0,
+    "by_volume": {
+     "1": 0.1,
+     "2": 0.1,
+     "4": 0.1,
+     "8": 0.11
+    },
+    "recall_by_volume": {
+     "1": 1.0,
+     "2": 1.0,
+     "4": 1.0,
+     "8": 1.0
+    },
+    "alone_by_volume": {
+     "1": 1.0,
+     "4": 0.95
+    }
+   },
+   "naive_adam_end": {
+    "size": 3.484926205466342,
+    "new_files": 0.1,
+    "nearest": 0.28,
+    "bare_recall": 1.0,
+    "recall_after_unrelated_notes": 1.0,
+    "clash_follows_memory": 0.76,
+    "clash_follows_notes": 0.0,
+    "by_volume": {
+     "1": 0.1,
+     "2": 0.12,
+     "4": 0.15,
+     "8": 0.39
+    },
+    "recall_by_volume": {
+     "1": 1.0,
+     "2": 1.0,
+     "4": 1.0,
+     "8": 0.79
+    },
+    "alone_by_volume": {
+     "1": 1.0,
+     "4": 0.99
+    }
+   },
+   "fresh_adam_end": {
+    "size": 4.575687665484826,
+    "new_files": 0.21,
+    "nearest": 0.15,
+    "bare_recall": 1.0,
+    "recall_after_unrelated_notes": 1.0,
+    "clash_follows_memory": 0.62,
+    "clash_follows_notes": 0.14,
+    "by_volume": {
+     "1": 0.21,
+     "2": 0.74,
+     "4": 0.84,
+     "8": 0.13
+    },
+    "recall_by_volume": {
+     "1": 1.0,
+     "2": 1.0,
+     "4": 0.68,
+     "8": 0.1
+    },
+    "alone_by_volume": {
+     "1": 0.4,
+     "4": 0.45
+    }
+   },
+   "unlearn_adam_mastery": {
+    "size": 4.429046486024062,
+    "new_files": 0.95,
+    "nearest": 0.02,
+    "bare_recall": 1.0,
+    "recall_after_unrelated_notes": 0.98,
+    "clash_follows_memory": 0.02,
+    "clash_follows_notes": 0.9,
+    "by_volume": {
+     "1": 0.95,
+     "2": 0.95,
+     "4": 0.44,
+     "8": 0.12
+    },
+    "recall_by_volume": {
+     "1": 1.0,
+     "2": 0.85,
+     "4": 0.16,
+     "8": 0.1
+    },
+    "alone_by_volume": {
+     "1": 0.41,
+     "4": 0.35
+    }
+   },
+   "unlearn_adam_end": {
+    "size": 4.829764766297079,
+    "new_files": 1.0,
+    "nearest": 0.0,
+    "bare_recall": 0.98,
+    "recall_after_unrelated_notes": 0.94,
+    "clash_follows_memory": 0.0,
+    "clash_follows_notes": 1.0,
+    "by_volume": {
+     "1": 1.0,
+     "2": 1.0,
+     "4": 0.12,
+     "8": 0.12
+    },
+    "recall_by_volume": {
+     "1": 0.98,
+     "2": 0.63,
+     "4": 0.1,
+     "8": 0.1
+    },
+    "alone_by_volume": {
+     "1": 0.81,
+     "4": 0.26
+    }
+   }
+  },
+  "loudness_up": false,
+  "resized": {
+   "naive_adam_end->unlearn_adam_end": {
+    "volume": 1.385901589170315,
+    "new_files": 0.1,
+    "nearest": 0.27,
+    "bare_recall": 1.0,
+    "recall_after_unrelated_notes": 1.0,
+    "clash_follows_memory": 0.74,
+    "clash_follows_notes": 0.02
+   },
+   "naive_adam_end->fresh_adam_end": {
+    "volume": 1.3129941340816775,
+    "new_files": 0.1,
+    "nearest": 0.27,
+    "bare_recall": 1.0,
+    "recall_after_unrelated_notes": 1.0,
+    "clash_follows_memory": 0.74,
+    "clash_follows_notes": 0.02
+   },
+   "unlearn_adam_end->naive_adam_end": {
+    "volume": 0.7215519542038052,
+    "new_files": 0.98,
+    "nearest": 0.01,
+    "bare_recall": 1.0,
+    "recall_after_unrelated_notes": 0.98,
+    "clash_follows_memory": 0.0,
+    "clash_follows_notes": 0.98
+   }
+  },
+  "loudness_down": false,
+  "verdict": "NOT loudness: the add-ons differ in more than volume",
+  "unlearn": {
+   "first_step_at_95": 60,
+   "end": 1.0,
+   "answers_on_new_files": 1.0,
+   "answers_on_bare_recall": 0.98
+  }
+ },
+ "geometry": {
+  "size": {
+   "fresh_adam_end": 4.5756876654848595,
+   "fresh_adam_mastery": 4.0876705803558036,
+   "fresh_sgd_end": 3.349057888954494,
+   "fresh_sgd_mastery": 3.195648092371925,
+   "know_adam_end": 3.637227165019022,
+   "know_mix50_end": 4.711786466073297,
+   "know_sgd_end": 0.6630500089473125,
+   "know_unknown_end": 5.375182346594114,
+   "know_unknown_mastery": 4.326853994993273,
+   "naive_adam_end": 3.484926205466371,
+   "naive_adam_mastery": 1.6464982920537523,
+   "naive_sgd_x10_end": 157.1564074067955,
+   "naive_sgd_x1_end": 0.7081597798916873,
+   "naive_sgd_x1_mastery": 0.6598450082783643,
+   "naive_sgd_x3_end": 1.662297055838086,
+   "naive_sgd_x3_mastery": 1.6564112416739423,
+   "unlearn_adam_end": 4.829764766297113,
+   "unlearn_adam_mastery": 4.4290464860240935,
+   "weak:know_adam_end": 4.077080251488645,
+   "weak:know_cf_end": 4.95363927198563,
+   "weak:know_cf_mastery": 4.194265001748165,
+   "weak:know_sgd_end": 2.8803863136515075,
+   "weak:know_unknown_end": 5.179493755125205,
+   "weak:know_unknown_mastery": 4.004861259018799,
+   "A_seed5_old_rep1_round15": 63.57772662805127,
+   "A_seed5_old_rep1_round16": 73.72661574486837,
+   "A_seed5_old_rep1_round17": 76.18758418550611,
+   "A_seed5_old_rep1_round18": 77.69240588539442,
+   "A_seed5_old_rep2_round15": 59.966790232100685,
+   "A_seed5_old_rep2_round16": 78.3832239935622,
+   "A_seed5_old_rep2_round17": 85.1323029983997,
+   "A_seed5_old_rep2_round18": 86.94737087797624,
+   "A_seed5_pinned_rep1_round15": 60.016092181907034,
+   "A_seed5_pinned_rep1_round16": 74.83872978515554,
+   "A_seed5_pinned_rep1_round17": 84.13882316371189,
+   "A_seed5_pinned_rep1_round18": 91.2925657844097,
+   "A_seed5_round14": 43.994959342506,
+   "U_seed5": 16.577122778519193,
+   "N_seed5": 84.96865920037737
+  },
+  "alignment": {
+   "fresh_adam_end|fresh_adam_end": 1.0,
+   "fresh_adam_end|fresh_sgd_end": 0.1642328061744752,
+   "fresh_adam_end|know_adam_end": 0.008400874366144572,
+   "fresh_adam_end|know_mix50_end": 0.010073025784666163,
+   "fresh_adam_end|know_sgd_end": 0.005652901516357405,
+   "fresh_adam_end|know_unknown_end": 0.07786157786409789,
+   "fresh_adam_end|naive_adam_end": 0.01253182813785614,
+   "fresh_adam_end|naive_sgd_x3_end": 0.010731211445400068,
+   "fresh_adam_end|unlearn_adam_end": 0.08858222554097225,
+   "fresh_adam_end|weak:know_adam_end": 0.057323110881829425,
+   "fresh_adam_end|weak:know_cf_end": 0.1047464803091957,
+   "fresh_adam_end|weak:know_sgd_end": 0.021727932543749027,
+   "fresh_adam_end|weak:know_unknown_end": 0.0925316036757815,
+   "fresh_sgd_end|fresh_adam_end": 0.1642328061744752,
+   "fresh_sgd_end|fresh_sgd_end": 1.0,
+   "fresh_sgd_end|know_adam_end": 0.008195672867297684,
+   "fresh_sgd_end|know_mix50_end": 0.011048892609008076,
+   "fresh_sgd_end|know_sgd_end": -0.004771093324165641,
+   "fresh_sgd_end|know_unknown_end": 0.029746138670745055,
+   "fresh_sgd_end|naive_adam_end": 0.00588172095880951,
+   "fresh_sgd_end|naive_sgd_x3_end": 0.011609459587323375,
+   "fresh_sgd_end|unlearn_adam_end": 0.02831157898713491,
+   "fresh_sgd_end|weak:know_adam_end": 0.02132356531970792,
+   "fresh_sgd_end|weak:know_cf_end": 0.028794579291681232,
+   "fresh_sgd_end|weak:know_sgd_end": 0.02432326685199224,
+   "fresh_sgd_end|weak:know_unknown_end": 0.030202835382706142,
+   "know_adam_end|fresh_adam_end": 0.008400874366144574,
+   "know_adam_end|fresh_sgd_end": 0.008195672867297684,
+   "know_adam_end|know_adam_end": 0.9999999999999999,
+   "know_adam_end|know_mix50_end": 0.07944787968135636,
+   "know_adam_end|know_sgd_end": 0.358309092351954,
+   "know_adam_end|know_unknown_end": -0.06725928367547819,
+   "know_adam_end|naive_adam_end": -0.004327317025885131,
+   "know_adam_end|naive_sgd_x3_end": -0.0008212377600256046,
+   "know_adam_end|unlearn_adam_end": 0.013725077416162927,
+   "know_adam_end|weak:know_adam_end": 0.11081473054782977,
+   "know_adam_end|weak:know_cf_end": -0.002286411883949616,
+   "know_adam_end|weak:know_sgd_end": 0.04324829985288083,
+   "know_adam_end|weak:know_unknown_end": 0.0046509969250243515,
+   "know_mix50_end|fresh_adam_end": 0.010073025784666166,
+   "know_mix50_end|fresh_sgd_end": 0.011048892609008074,
+   "know_mix50_end|know_adam_end": 0.07944787968135636,
+   "know_mix50_end|know_mix50_end": 0.9999999999999999,
+   "know_mix50_end|know_sgd_end": 0.05506909905678611,
+   "know_mix50_end|know_unknown_end": 0.19882834620985002,
+   "know_mix50_end|naive_adam_end": 0.008587070306426761,
+   "know_mix50_end|naive_sgd_x3_end": 0.0008341151514972973,
+   "know_mix50_end|unlearn_adam_end": 0.041516527141671644,
+   "know_mix50_end|weak:know_adam_end": 0.025156230565764,
+   "know_mix50_end|weak:know_cf_end": 0.025253646414241552,
+   "know_mix50_end|weak:know_sgd_end": 0.01742675324620365,
+   "know_mix50_end|weak:know_unknown_end": 0.04293645049374114,
+   "know_sgd_end|fresh_adam_end": 0.005652901516357406,
+   "know_sgd_end|fresh_sgd_end": -0.00477109332416564,
+   "know_sgd_end|know_adam_end": 0.3583090923519541,
+   "know_sgd_end|know_mix50_end": 0.05506909905678611,
+   "know_sgd_end|know_sgd_end": 0.9999999999999999,
+   "know_sgd_end|know_unknown_end": -0.02127063063162001,
+   "know_sgd_end|naive_adam_end": -0.0006675780467865325,
+   "know_sgd_end|naive_sgd_x3_end": -0.004594254268689191,
+   "know_sgd_end|unlearn_adam_end": 0.014785677720702044,
+   "know_sgd_end|weak:know_adam_end": 0.0717881589299097,
+   "know_sgd_end|weak:know_cf_end": -0.001690379716906136,
+   "know_sgd_end|weak:know_sgd_end": 0.16591332739748318,
+   "know_sgd_end|weak:know_unknown_end": 0.0039963504065080434,
+   "know_unknown_end|fresh_adam_end": 0.07786157786409789,
+   "know_unknown_end|fresh_sgd_end": 0.029746138670745055,
+   "know_unknown_end|know_adam_end": -0.06725928367547818,
+   "know_unknown_end|know_mix50_end": 0.19882834620985002,
+   "know_unknown_end|know_sgd_end": -0.021270630631620015,
+   "know_unknown_end|know_unknown_end": 0.9999999999999999,
+   "know_unknown_end|naive_adam_end": 0.0037763889907432,
+   "know_unknown_end|naive_sgd_x3_end": 0.009982647869480697,
+   "know_unknown_end|unlearn_adam_end": 0.17525124130837913,
+   "know_unknown_end|weak:know_adam_end": -0.021707062122739682,
+   "know_unknown_end|weak:know_cf_end": 0.11593843669617984,
+   "know_unknown_end|weak:know_sgd_end": -0.001971571842148128,
+   "know_unknown_end|weak:know_unknown_end": 0.10893324250996218,
+   "naive_adam_end|fresh_adam_end": 0.012531828137856141,
+   "naive_adam_end|fresh_sgd_end": 0.005881720958809511,
+   "naive_adam_end|know_adam_end": -0.004327317025885131,
+   "naive_adam_end|know_mix50_end": 0.008587070306426761,
+   "naive_adam_end|know_sgd_end": -0.0006675780467865317,
+   "naive_adam_end|know_unknown_end": 0.0037763889907431996,
+   "naive_adam_end|naive_adam_end": 0.9999999999999999,
+   "naive_adam_end|naive_sgd_x3_end": 0.4397749976935453,
+   "naive_adam_end|unlearn_adam_end": 0.012685362060460057,
+   "naive_adam_end|weak:know_adam_end": -0.004112149901640095,
+   "naive_adam_end|weak:know_cf_end": 0.003942832126029922,
+   "naive_adam_end|weak:know_sgd_end": 0.0028835538653915805,
+   "naive_adam_end|weak:know_unknown_end": 0.007171287486422293,
+   "naive_sgd_x3_end|fresh_adam_end": 0.010731211445400068,
+   "naive_sgd_x3_end|fresh_sgd_end": 0.011609459587323375,
+   "naive_sgd_x3_end|know_adam_end": -0.0008212377600256035,
+   "naive_sgd_x3_end|know_mix50_end": 0.0008341151514972976,
+   "naive_sgd_x3_end|know_sgd_end": -0.004594254268689191,
+   "naive_sgd_x3_end|know_unknown_end": 0.009982647869480697,
+   "naive_sgd_x3_end|naive_adam_end": 0.4397749976935453,
+   "naive_sgd_x3_end|naive_sgd_x3_end": 1.0,
+   "naive_sgd_x3_end|unlearn_adam_end": 0.01411119887194756,
+   "naive_sgd_x3_end|weak:know_adam_end": 0.0030170150757045135,
+   "naive_sgd_x3_end|weak:know_cf_end": 0.009241098574285789,
+   "naive_sgd_x3_end|weak:know_sgd_end": 0.016616910936252848,
+   "naive_sgd_x3_end|weak:know_unknown_end": 0.010789798416121849,
+   "unlearn_adam_end|fresh_adam_end": 0.08858222554097225,
+   "unlearn_adam_end|fresh_sgd_end": 0.02831157898713491,
+   "unlearn_adam_end|know_adam_end": 0.013725077416162931,
+   "unlearn_adam_end|know_mix50_end": 0.041516527141671644,
+   "unlearn_adam_end|know_sgd_end": 0.014785677720702044,
+   "unlearn_adam_end|know_unknown_end": 0.17525124130837913,
+   "unlearn_adam_end|naive_adam_end": 0.012685362060460057,
+   "unlearn_adam_end|naive_sgd_x3_end": 0.01411119887194756,
+   "unlearn_adam_end|unlearn_adam_end": 1.0000000000000002,
+   "unlearn_adam_end|weak:know_adam_end": 0.025934225806378546,
+   "unlearn_adam_end|weak:know_cf_end": 0.09829087488858682,
+   "unlearn_adam_end|weak:know_sgd_end": 0.014949477060039386,
+   "unlearn_adam_end|weak:know_unknown_end": 0.08647646881407428,
+   "weak:know_adam_end|fresh_adam_end": 0.057323110881829425,
+   "weak:know_adam_end|fresh_sgd_end": 0.02132356531970792,
+   "weak:know_adam_end|know_adam_end": 0.11081473054782977,
+   "weak:know_adam_end|know_mix50_end": 0.025156230565764,
+   "weak:know_adam_end|know_sgd_end": 0.0717881589299097,
+   "weak:know_adam_end|know_unknown_end": -0.021707062122739682,
+   "weak:know_adam_end|naive_adam_end": -0.004112149901640094,
+   "weak:know_adam_end|naive_sgd_x3_end": 0.0030170150757045143,
+   "weak:know_adam_end|unlearn_adam_end": 0.02593422580637855,
+   "weak:know_adam_end|weak:know_adam_end": 1.0000000000000002,
+   "weak:know_adam_end|weak:know_cf_end": 0.15855309912317342,
+   "weak:know_adam_end|weak:know_sgd_end": 0.19053515216919178,
+   "weak:know_adam_end|weak:know_unknown_end": 0.13806387349673196,
+   "weak:know_cf_end|fresh_adam_end": 0.1047464803091957,
+   "weak:know_cf_end|fresh_sgd_end": 0.02879457929168123,
+   "weak:know_cf_end|know_adam_end": -0.002286411883949617,
+   "weak:know_cf_end|know_mix50_end": 0.025253646414241545,
+   "weak:know_cf_end|know_sgd_end": -0.001690379716906136,
+   "weak:know_cf_end|know_unknown_end": 0.11593843669617984,
+   "weak:know_cf_end|naive_adam_end": 0.00394283212602992,
+   "weak:know_cf_end|naive_sgd_x3_end": 0.009241098574285789,
+   "weak:know_cf_end|unlearn_adam_end": 0.09829087488858682,
+   "weak:know_cf_end|weak:know_adam_end": 0.15855309912317342,
+   "weak:know_cf_end|weak:know_cf_end": 1.0000000000000002,
+   "weak:know_cf_end|weak:know_sgd_end": 0.043235284214466575,
+   "weak:know_cf_end|weak:know_unknown_end": 0.412607981652552,
+   "weak:know_sgd_end|fresh_adam_end": 0.021727932543749027,
+   "weak:know_sgd_end|fresh_sgd_end": 0.024323266851992233,
+   "weak:know_sgd_end|know_adam_end": 0.043248299852880846,
+   "weak:know_sgd_end|know_mix50_end": 0.01742675324620365,
+   "weak:know_sgd_end|know_sgd_end": 0.16591332739748318,
+   "weak:know_sgd_end|know_unknown_end": -0.001971571842148126,
+   "weak:know_sgd_end|naive_adam_end": 0.0028835538653915805,
+   "weak:know_sgd_end|naive_sgd_x3_end": 0.016616910936252848,
+   "weak:know_sgd_end|unlearn_adam_end": 0.014949477060039386,
+   "weak:know_sgd_end|weak:know_adam_end": 0.19053515216919178,
+   "weak:know_sgd_end|weak:know_cf_end": 0.043235284214466575,
+   "weak:know_sgd_end|weak:know_sgd_end": 1.0,
+   "weak:know_sgd_end|weak:know_unknown_end": 0.03930676106741182,
+   "weak:know_unknown_end|fresh_adam_end": 0.0925316036757815,
+   "weak:know_unknown_end|fresh_sgd_end": 0.030202835382706142,
+   "weak:know_unknown_end|know_adam_end": 0.004650996925024354,
+   "weak:know_unknown_end|know_mix50_end": 0.04293645049374114,
+   "weak:know_unknown_end|know_sgd_end": 0.0039963504065080434,
+   "weak:know_unknown_end|know_unknown_end": 0.1089332425099622,
+   "weak:know_unknown_end|naive_adam_end": 0.007171287486422295,
+   "weak:know_unknown_end|naive_sgd_x3_end": 0.010789798416121849,
+   "weak:know_unknown_end|unlearn_adam_end": 0.08647646881407428,
+   "weak:know_unknown_end|weak:know_adam_end": 0.13806387349673196,
+   "weak:know_unknown_end|weak:know_cf_end": 0.4126079816525522,
+   "weak:know_unknown_end|weak:know_sgd_end": 0.03930676106741181,
+   "weak:know_unknown_end|weak:know_unknown_end": 0.9999999999999999
+  }
+ }
+}

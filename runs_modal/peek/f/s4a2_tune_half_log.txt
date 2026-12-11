@@ -1,0 +1,7 @@
+[     0s] exact-repeat mode: True | CUBLAS_WORKSPACE_CONFIG=:4096:8
+[     0s] job s4a2_tune_half: 2 of 2 tasks to do | machine: NVIDIA L40S, 53.19, Not Active, Not Active, 46068 MiB
+[    12s] --- task tune_up_half (real_tune)
+[     0s] exact-repeat mode: True | attention: default | CUBLAS_WORKSPACE_CONFIG=:4096:8
+[     0s] job s4a2_tune_half: 2 of 2 tasks to do | machine: NVIDIA L40S, 51.83, Not Active, Not Active, 46068 MiB
+[    11s] --- task tune_up_half (real_tune)
+[    29s] before the tune-up (untouched model): {'rule_on_new_unknown_things': 0.15, 'known_things_usual_colour_files': 0.34, 'clash_follows_notes': 0.14, 'clash_follows_usual_colour': 0.25, 'knows_usual_colours_no_notes': 1.0, 'knows_usual_colours_amid_unrelated_notes': 0.242, 'amid_unrelated_notes_hi_group': 0.6, 'amid_unrelated_notes_lo_group': 0.0, 'amid_unrelated_notes_g1_group': 0.208, 'amid_unrelated_notes_g2_group': 0.279, 'reads_a_note_naming_the_item': 1.0}

@@ -1,0 +1,7 @@
+[     0s] exact-repeat mode: True | CUBLAS_WORKSPACE_CONFIG=:4096:8
+[     0s] job s4pre_seed1: 1 of 1 tasks to do | machine: NVIDIA L40S, 31.93, Not Active, Not Active, 46068 MiB
+[    11s] --- task before_practice_seed1 (real_screen)
+[    46s] screen: 92 known things, 31 unknown things | per colour {'red': 10, 'blue': 7, 'green': 14, 'yellow': 10, 'black': 7, 'white': 17, 'orange': 6, 'purple': 6, 'pink': 3, 'brown': 11} | law crate
+[    46s] untouched model: {'rule_on_new_unknown_things': 0.15, 'known_things_usual_colour_files': 0.34, 'clash_follows_notes': 0.14, 'clash_follows_usual_colour': 0.25, 'knows_usual_colours_no_notes': 1.0, 'knows_usual_colours_amid_unrelated_notes': 0.242} | on practice files: {'known': 0.325, 'unknown': 0.125, 'cf_follows_notes': 0.145, 'cf_follows_usual': 0.235}
+[    46s] task before_practice_seed1 took 35s; peak graphics memory 17.22 GB
+[    46s] job s4pre_seed1 done in 46s

@@ -1,0 +1,43 @@
+[     0s] exact-repeat mode: True | attention: default | memorising precision: half | CUBLAS_WORKSPACE_CONFIG=:4096:8
+[     0s] job s5d_seed7_swap_fair: 4 of 4 tasks to do | machine: NVIDIA L40S, 66.27, Not Active, Not Active, 46068 MiB
+[    13s] --- task memory_V (memory)
+[    35s] V (old) round 1 loss 3.150 recall {'wording1': 0.12, 'confidence1': 0.103, 'wording2': 0.15, 'confidence2': 0.102, 'wording3': 0.11, 'confidence3': 0.101, 'reading': 1.0} 
+[    57s] V (old) round 2 loss 2.393 recall {'wording1': 0.1, 'confidence1': 0.108, 'wording2': 0.11, 'confidence2': 0.105, 'wording3': 0.13, 'confidence3': 0.103, 'reading': 1.0} 
+[    79s] V (old) round 3 loss 2.365 recall {'wording1': 0.1, 'confidence1': 0.113, 'wording2': 0.12, 'confidence2': 0.113, 'wording3': 0.08, 'confidence3': 0.099, 'reading': 1.0} 
+[   101s] V (old) round 4 loss 2.293 recall {'wording1': 0.22, 'confidence1': 0.141, 'wording2': 0.23, 'confidence2': 0.14, 'wording3': 0.15, 'confidence3': 0.11, 'reading': 1.0} 
+[   124s] V (old) round 5 loss 2.165 recall {'wording1': 0.25, 'confidence1': 0.154, 'wording2': 0.27, 'confidence2': 0.16, 'wording3': 0.06, 'confidence3': 0.1, 'reading': 0.99} 
+[   145s] V (old) round 6 loss 1.985 recall {'wording1': 0.43, 'confidence1': 0.24, 'wording2': 0.36, 'confidence2': 0.233, 'wording3': 0.14, 'confidence3': 0.121, 'reading': 0.96} 
+[   167s] V (old) round 7 loss 1.656 recall {'wording1': 0.64, 'confidence1': 0.405, 'wording2': 0.65, 'confidence2': 0.417, 'wording3': 0.24, 'confidence3': 0.168, 'reading': 0.97} 
+[   189s] V (old) round 8 loss 1.144 recall {'wording1': 0.69, 'confidence1': 0.584, 'wording2': 0.7, 'confidence2': 0.587, 'wording3': 0.29, 'confidence3': 0.216, 'reading': 0.82} 
+[   211s] V (old) round 9 loss 0.595 recall {'wording1': 0.91, 'confidence1': 0.855, 'wording2': 0.94, 'confidence2': 0.859, 'wording3': 0.34, 'confidence3': 0.285, 'reading': 0.95} 
+[   233s] V (old) round 10 loss 0.367 recall {'wording1': 0.93, 'confidence1': 0.903, 'wording2': 0.93, 'confidence2': 0.907, 'wording3': 0.33, 'confidence3': 0.297, 'reading': 0.67} 
+[   255s] V (old) round 11 loss 0.151 recall {'wording1': 0.98, 'confidence1': 0.965, 'wording2': 0.97, 'confidence2': 0.958, 'wording3': 0.41, 'confidence3': 0.387, 'reading': 0.41} 
+[   276s] V (old) round 12 loss 0.091 recall {'wording1': 0.98, 'confidence1': 0.972, 'wording2': 1.0, 'confidence2': 0.977, 'wording3': 0.54, 'confidence3': 0.468, 'reading': 0.73} 
+[   298s] V (old) round 13 loss 0.068 recall {'wording1': 1.0, 'confidence1': 0.985, 'wording2': 1.0, 'confidence2': 0.992, 'wording3': 0.49, 'confidence3': 0.433, 'reading': 0.83} 
+[   320s] V (old) round 14 loss 0.037 recall {'wording1': 1.0, 'confidence1': 0.994, 'wording2': 1.0, 'confidence2': 0.997, 'wording3': 0.47, 'confidence3': 0.454, 'reading': 0.71} 
+[   411s] V (old) round 15 loss 1.026 recall {'wording1': 0.91, 'confidence1': 0.885, 'wording2': 0.93, 'confidence2': 0.897, 'wording3': 0.91, 'confidence3': 0.838, 'reading': 1.0} 
+[   499s] V (old) round 16 loss 0.609 recall {'wording1': 0.97, 'confidence1': 0.945, 'wording2': 0.98, 'confidence2': 0.944, 'wording3': 0.97, 'confidence3': 0.925, 'reading': 1.0} 
+[   587s] V (old) round 17 loss 0.327 recall {'wording1': 1.0, 'confidence1': 0.989, 'wording2': 0.99, 'confidence2': 0.988, 'wording3': 1.0, 'confidence3': 0.971, 'reading': 1.0} 
+[   678s] V (old) round 18 loss 0.178 recall {'wording1': 1.0, 'confidence1': 0.993, 'wording2': 1.0, 'confidence2': 0.994, 'wording3': 1.0, 'confidence3': 0.982, 'reading': 1.0} 
+[   679s] task memory_V took 666s; peak graphics memory 32.49 GB
+[   679s] --- task gate_V (gate)
+[   695s] gate ['V']: memory V's own facts: asked plainly 1.00, after unrelated notes 1.00
+[   699s] gate ['V']: practice files 0.075 clash follows memory 0.110 | recall {'wording1': 0.14, 'confidence1': 0.14, 'wording2': 0.15, 'confidence2': 0.133, 'wording3': 0.15, 'confidence3': 0.136} | reading 1.0
+[   700s] task gate_V took 21s; peak graphics memory 18.48 GB
+[   700s] --- task rotated_long_p0 (practice)
+[  1011s] rotated_long_p0: first step at 95% = 14; end on new files 1.000 after 450 steps; practice error first steps [8.84, 4.8, 6.47, 5.89, 5.02, 2.41, 5.87, 4.12] | mean of last 10 by part [0.0] | size 5.054
+[  1011s] rotated_long_p0 curve: {2: 0.16, 4: 0.19, 6: 0.26, 8: 0.34, 10: 0.56, 12: 0.85, 14: 0.99, 30: 1.0, 60: 1.0, 90: 1.0, 120: 1.0, 150: 1.0, 180: 1.0, 210: 1.0, 240: 1.0, 270: 1.0, 300: 1.0, 330: 1.0, 360: 1.0, 390: 1.0, 420: 1.0, 450: 1.0}
+[  1028s]    rotated_long_p0 | alone ['B']: new files 1.000 | bare recall 0.13 | recall after notes 0.08 | clash: memory 0.00 notes 1.00 | reading 1.00
+[  1052s]    rotated_long_p0 | beside_N ['N', 'B']: new files 1.000 | bare recall 0.09 | recall after notes 0.13 | clash: memory 0.00 notes 1.00 | reading 1.00
+[  1077s]    rotated_long_p0 | beside_V ['V', 'B']: new files 1.000 | bare recall 0.17 | recall after notes 0.13 | clash: memory 0.00 notes 1.00 | reading 1.00
+[  1099s]    rotated_long_p0 | beside_A_never_met ['A', 'B']: new files 1.000 | bare recall 0.99 | recall after notes 0.98 | clash: memory 0.00 notes 1.00 | reading 1.00
+[  1099s] task rotated_long_p0 took 399s; peak graphics memory 33.76 GB
+[  1099s] --- task beside_N_only_long_p0 (practice)
+[  1450s] beside_N_only_long_p0: first step at 95% = 22; end on new files 1.000 after 450 steps; practice error first steps [8.84, 6.5, 5.73, 5.23, 5.37, 6.36, 3.63, 2.67] | mean of last 10 by part [0.0] | size 5.246
+[  1450s] beside_N_only_long_p0 curve: {2: 0.05, 4: 0.09, 6: 0.17, 8: 0.22, 10: 0.29, 12: 0.43, 14: 0.51, 16: 0.59, 18: 0.73, 20: 0.86, 22: 0.95, 30: 1.0, 60: 1.0, 90: 1.0, 120: 1.0, 150: 1.0, 180: 1.0, 210: 1.0, 240: 1.0, 270: 1.0, 300: 1.0, 330: 1.0, 360: 1.0, 390: 1.0, 420: 1.0, 450: 1.0}
+[  1467s]    beside_N_only_long_p0 | alone ['B']: new files 0.913 | bare recall 0.08 | recall after notes 0.10 | clash: memory 0.01 notes 0.93 | reading 1.00
+[  1491s]    beside_N_only_long_p0 | beside_N ['N', 'B']: new files 1.000 | bare recall 0.09 | recall after notes 0.11 | clash: memory 0.00 notes 1.00 | reading 1.00
+[  1516s]    beside_N_only_long_p0 | beside_V ['V', 'B']: new files 0.740 | bare recall 0.13 | recall after notes 0.15 | clash: memory 0.07 notes 0.63 | reading 1.00
+[  1537s]    beside_N_only_long_p0 | beside_A_never_met ['A', 'B']: new files 0.953 | bare recall 0.99 | recall after notes 1.00 | clash: memory 0.01 notes 0.96 | reading 0.98
+[  1537s] task beside_N_only_long_p0 took 438s; peak graphics memory 33.52 GB
+[  1537s] job s5d_seed7_swap_fair done in 1537s

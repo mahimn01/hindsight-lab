@@ -1,0 +1,23 @@
+[     0s] exact-repeat mode: True | attention: default | memorising precision: half | CUBLAS_WORKSPACE_CONFIG=:4096:8
+[     0s] job s8_seed7_dose_and_damage: 4 of 4 tasks to do | machine: NVIDIA L40S, 60.43, Not Active, Not Active, 46068 MiB
+[    11s] --- task A18_mix_4_of_8_unknown_p0 (practice)
+[   206s] A18_mix_4_of_8_unknown_p0: first step at 95% = 120; end on new files 1.000 after 140 steps; practice error first steps [7.55, 9.49, 3.36, 8.61, 5.49, 2.08, 3.14, 1.27] | mean of last 10 by part [0.001, 0.004] | size 5.607
+[   206s] A18_mix_4_of_8_unknown_p0 curve: {2: 0.09, 4: 0.09, 6: 0.06, 8: 0.08, 10: 0.07, 12: 0.07, 14: 0.08, 16: 0.07, 18: 0.07, 20: 0.07, 22: 0.08, 24: 0.07, 26: 0.07, 28: 0.08, 30: 0.09, 32: 0.09, 34: 0.09, 36: 0.11, 38: 0.1, 40: 0.09, 42: 0.07, 48: 0.08, 54: 0.08, 60: 0.15, 66: 0.17, 72: 0.15, 78: 0.12, 84: 0.15, 90: 0.17, 96: 0.23, 102: 0.31, 108: 0.41, 114: 0.84, 120: 0.99, 126: 1.0, 132: 1.0, 138: 1.0}
+[   227s]    A18_mix_4_of_8_unknown_p0 | as_trained ['A', 'B']: new files 1.000 | bare recall 0.91 | recall after notes 0.40 | clash: memory 0.00 notes 1.00 | reading 1.00
+[   227s] task A18_mix_4_of_8_unknown_p0 took 217s; peak graphics memory 33.47 GB
+[   227s] --- task A18_mix_2_of_8_unknown_p0 (practice)
+[   467s] A18_mix_2_of_8_unknown_p0: first step at 95% = 162; end on new files 1.000 after 182 steps; practice error first steps [7.63, 6.0, 8.98, 4.07, 2.85, 3.14, 3.67, 2.01] | mean of last 10 by part [0.003, 0.001] | size 6.098
+[   467s] A18_mix_2_of_8_unknown_p0 curve: {2: 0.08, 4: 0.1, 6: 0.06, 8: 0.07, 10: 0.06, 12: 0.06, 14: 0.06, 16: 0.07, 18: 0.07, 20: 0.08, 22: 0.08, 24: 0.1, 26: 0.1, 28: 0.09, 30: 0.08, 32: 0.07, 34: 0.08, 36: 0.09, 38: 0.09, 40: 0.07, 42: 0.08, 48: 0.07, 54: 0.06, 60: 0.08, 66: 0.06, 72: 0.1, 78: 0.08, 84: 0.08, 90: 0.08, 96: 0.13, 102: 0.15, 108: 0.13, 114: 0.14, 120: 0.18, 126: 0.21, 132: 0.19, 138: 0.21, 144: 0.41, 150: 0.72, 156: 0.94, 162: 1.0, 168: 1.0, 174: 1.0, 180: 1.0}
+[   488s]    A18_mix_2_of_8_unknown_p0 | as_trained ['A', 'B']: new files 1.000 | bare recall 0.97 | recall after notes 0.64 | clash: memory 0.00 notes 1.00 | reading 1.00
+[   488s] task A18_mix_2_of_8_unknown_p0 took 261s; peak graphics memory 33.47 GB
+[   488s] --- task A18_mix_1_of_8_unknown_p0 (practice)
+[   854s] A18_mix_1_of_8_unknown_p0: first step at 95% = None; end on new files 0.227 after 300 steps; practice error first steps [7.13, 5.2, 6.69, 5.24, 3.03, 6.09, 0.78, 1.19] | mean of last 10 by part [2.742, 0.078] | size 7.055
+[   854s] A18_mix_1_of_8_unknown_p0 curve: {2: 0.09, 4: 0.1, 6: 0.06, 8: 0.07, 10: 0.07, 12: 0.08, 14: 0.08, 16: 0.08, 18: 0.08, 20: 0.08, 22: 0.08, 24: 0.08, 26: 0.08, 28: 0.08, 30: 0.09, 32: 0.09, 34: 0.08, 36: 0.08, 38: 0.08, 40: 0.09, 42: 0.09, 48: 0.08, 54: 0.07, 60: 0.06, 66: 0.06, 72: 0.08, 78: 0.07, 84: 0.07, 90: 0.07, 96: 0.07, 102: 0.1, 108: 0.1, 114: 0.08, 120: 0.06, 126: 0.06, 132: 0.07, 138: 0.06, 144: 0.1, 150: 0.09, 156: 0.06, 162: 0.08, 168: 0.08, 174: 0.06, 180: 0.08, 186: 0.06, 192: 0.09, 198: 0.11, 204: 0.11, 210: 0.12, 216: 0.11, 222: 0.12, 228: 0.12, 234: 0.12, 240: 0.12, 246: 0.11, 252: 0.15, 258: 0.15, 264: 0.14, 270: 0.17, 276: 0.16, 282: 0.18, 288: 0.17, 294: 0.19, 300: 0.21}
+[   876s]    A18_mix_1_of_8_unknown_p0 | as_trained ['A', 'B']: new files 0.220 | bare recall 1.00 | recall after notes 0.98 | clash: memory 0.99 notes 0.00 | reading 0.42
+[   876s] task A18_mix_1_of_8_unknown_p0 took 387s; peak graphics memory 33.47 GB
+[   876s] --- task A18_on_Ns_files_after_blocked_run_p0 (practice)
+[  1066s] A18_on_Ns_files_after_blocked_run_p0: first step at 95% = 114; end on new files 0.997 after 134 steps; practice error first steps [7.92, 7.24, 5.14, 3.14, 5.96, 3.29, 3.98, 5.58] | mean of last 10 by part [0.014] | size 7.221
+[  1066s] A18_on_Ns_files_after_blocked_run_p0 curve: {2: 0.08, 4: 0.09, 6: 0.09, 8: 0.08, 10: 0.05, 12: 0.06, 14: 0.08, 16: 0.07, 18: 0.13, 20: 0.14, 22: 0.17, 24: 0.22, 26: 0.24, 28: 0.26, 30: 0.29, 32: 0.27, 34: 0.24, 36: 0.21, 38: 0.18, 40: 0.17, 42: 0.14, 48: 0.24, 54: 0.25, 60: 0.25, 66: 0.25, 72: 0.21, 78: 0.25, 84: 0.31, 90: 0.41, 96: 0.48, 102: 0.56, 108: 0.94, 114: 0.98, 120: 0.98, 126: 0.96, 132: 0.99}
+[  1087s]    A18_on_Ns_files_after_blocked_run_p0 | as_trained ['A', 'B']: new files 0.993 | bare recall 0.82 | recall after notes 0.09 | clash: memory 0.00 notes 1.00 | reading 0.97
+[  1087s] task A18_on_Ns_files_after_blocked_run_p0 took 212s; peak graphics memory 33.47 GB
+[  1087s] job s8_seed7_dose_and_damage done in 1087s

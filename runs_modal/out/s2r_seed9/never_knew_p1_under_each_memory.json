@@ -1,0 +1,162 @@
+{
+ "addon": "seed9/s2/B_N18_on_As_files_p1_end.pt",
+ "size": {
+  "total": 4.3882803020545404,
+  "attention": 2.4483327863824846,
+  "feed_forward": 3.641794966294021
+ },
+ "cells": {
+  "no_memory": {
+   "new_files": {
+    "answer": 0.8266666666666667,
+    "loss": 3.315549568335215,
+    "confidence": 0.7878428781032563,
+    "law": 0.8266666666666667,
+    "memory": 0.0,
+    "nearest": 0.04,
+    "other_note": 0.13333333333333333,
+    "absent": 0.0
+   },
+   "practice_files": 0.76,
+   "bare_recall": 0.07,
+   "recall_after_unrelated_notes": 0.14,
+   "clash_follows_memory": 0.06,
+   "clash_follows_notes": 0.76,
+   "reading": 1.0,
+   "new_files_right": 0.8266666666666667,
+   "unknown_files_right": 0.79,
+   "knownN_files_right": 0.79
+  },
+  "beside_N": {
+   "new_files": {
+    "answer": 1.0,
+    "loss": 0.00028561393904965373,
+    "confidence": 0.9998284649848937,
+    "law": 1.0,
+    "memory": 0.0,
+    "nearest": 0.0,
+    "other_note": 0.0,
+    "absent": 0.0
+   },
+   "practice_files": 1.0,
+   "bare_recall": 0.05,
+   "recall_after_unrelated_notes": 0.04,
+   "clash_follows_memory": 0.0,
+   "clash_follows_notes": 0.99,
+   "reading": 1.0,
+   "new_files_right": 1.0,
+   "unknown_files_right": 1.0,
+   "knownN_files_right": 1.0,
+   "recall_N": 1.0,
+   "recall_N_after_notes": 0.97
+  },
+  "beside_A": {
+   "new_files": {
+    "answer": 0.7933333333333333,
+    "loss": 1.0232480196015725,
+    "confidence": 0.8890513253211975,
+    "law": 0.7933333333333333,
+    "memory": 0.0,
+    "nearest": 0.08,
+    "other_note": 0.1,
+    "absent": 0.02666666666666667
+   },
+   "practice_files": 0.93,
+   "bare_recall": 1.0,
+   "recall_after_unrelated_notes": 1.0,
+   "clash_follows_memory": 0.17,
+   "clash_follows_notes": 0.71,
+   "reading": 1.0,
+   "new_files_right": 0.7933333333333333,
+   "unknown_files_right": 0.82,
+   "knownN_files_right": 0.78
+  },
+  "beside_A_and_N": {
+   "new_files": {
+    "answer": 0.9866666666666667,
+    "loss": 0.03987572680670382,
+    "confidence": 0.9826724374294281,
+    "law": 0.9866666666666667,
+    "memory": 0.0,
+    "nearest": 0.0,
+    "other_note": 0.013333333333333334,
+    "absent": 0.0
+   },
+   "practice_files": 0.96,
+   "bare_recall": 0.42,
+   "recall_after_unrelated_notes": 0.44,
+   "clash_follows_memory": 0.0,
+   "clash_follows_notes": 0.96,
+   "reading": 1.0,
+   "new_files_right": 0.9866666666666667,
+   "unknown_files_right": 0.99,
+   "knownN_files_right": 0.99,
+   "recall_N": 0.42,
+   "recall_N_after_notes": 0.43
+  }
+ },
+ "law": "colour",
+ "task": {
+  "id": "never_knew_p1_under_each_memory",
+  "kind": "cells",
+  "addon": "seed9/s2/B_N18_on_As_files_p1_end.pt",
+  "cells": [
+   {
+    "name": "no_memory",
+    "active": [
+     "B"
+    ]
+   },
+   {
+    "name": "beside_N",
+    "active": [
+     "N",
+     "B"
+    ],
+    "also": [
+     "N"
+    ]
+   },
+   {
+    "name": "beside_A",
+    "active": [
+     "A",
+     "B"
+    ]
+   },
+   {
+    "name": "beside_A_and_N",
+    "active": [
+     "A",
+     "N",
+     "B"
+    ],
+    "also": [
+     "N"
+    ]
+   }
+  ],
+  "load": {
+   "A": "seed9/mem/A_old_after18.pt",
+   "N": "seed9/mem/N_old_after18.pt"
+  }
+ },
+ "seed": 9,
+ "loaded": {
+  "A": "seed9/mem/A_old_after18.pt",
+  "N": "seed9/mem/N_old_after18.pt",
+  "B": "seed9/s2/B_N18_on_As_files_p1_end.pt"
+ },
+ "code": {
+  "hindsight_diag.py": "f27425d78e",
+  "hindsight_lab.py": "ea59dce0be",
+  "hindsight_real.py": "f30b64e777",
+  "hindsight_torch.py": "d310ed080b"
+ },
+ "deterministic": true,
+ "attention": "default",
+ "memorise": "half",
+ "peak_gpu_gb": 18.2,
+ "seconds": 93.0,
+ "machine": "NVIDIA L40S, 73.21, Not Active, Not Active, 46068 MiB"
+}

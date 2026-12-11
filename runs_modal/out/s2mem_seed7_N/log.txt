@@ -1,0 +1,27 @@
+[     0s] exact-repeat mode: True | CUBLAS_WORKSPACE_CONFIG=:4096:8
+[     0s] job s2mem_seed7_N: 2 of 2 tasks to do | machine: NVIDIA L40S, 67.57, Not Active, Not Active, 46068 MiB
+[    13s] --- task memory_N (memory)
+[    34s] N (old) round 1 loss 3.185 recall {'wording1': 0.12, 'confidence1': 0.1, 'wording2': 0.1, 'confidence2': 0.1, 'wording3': 0.09, 'confidence3': 0.1, 'reading': 1.0} 
+[    55s] N (old) round 2 loss 2.402 recall {'wording1': 0.1, 'confidence1': 0.101, 'wording2': 0.11, 'confidence2': 0.103, 'wording3': 0.14, 'confidence3': 0.104, 'reading': 1.0} 
+[    76s] N (old) round 3 loss 2.368 recall {'wording1': 0.12, 'confidence1': 0.105, 'wording2': 0.11, 'confidence2': 0.105, 'wording3': 0.11, 'confidence3': 0.101, 'reading': 1.0} 
+[    97s] N (old) round 4 loss 2.323 recall {'wording1': 0.16, 'confidence1': 0.106, 'wording2': 0.16, 'confidence2': 0.106, 'wording3': 0.09, 'confidence3': 0.096, 'reading': 0.99} 
+[   118s] N (old) round 5 loss 2.292 recall {'wording1': 0.21, 'confidence1': 0.126, 'wording2': 0.24, 'confidence2': 0.132, 'wording3': 0.09, 'confidence3': 0.104, 'reading': 1.0} 
+[   140s] N (old) round 6 loss 2.221 recall {'wording1': 0.27, 'confidence1': 0.149, 'wording2': 0.29, 'confidence2': 0.151, 'wording3': 0.1, 'confidence3': 0.105, 'reading': 1.0} 
+[   161s] N (old) round 7 loss 2.078 recall {'wording1': 0.37, 'confidence1': 0.208, 'wording2': 0.39, 'confidence2': 0.208, 'wording3': 0.06, 'confidence3': 0.105, 'reading': 0.98} 
+[   182s] N (old) round 8 loss 1.764 recall {'wording1': 0.49, 'confidence1': 0.312, 'wording2': 0.51, 'confidence2': 0.322, 'wording3': 0.15, 'confidence3': 0.132, 'reading': 0.97} 
+[   203s] N (old) round 9 loss 1.441 recall {'wording1': 0.72, 'confidence1': 0.54, 'wording2': 0.7, 'confidence2': 0.527, 'wording3': 0.15, 'confidence3': 0.166, 'reading': 0.95} 
+[   224s] N (old) round 10 loss 0.913 recall {'wording1': 0.86, 'confidence1': 0.74, 'wording2': 0.89, 'confidence2': 0.759, 'wording3': 0.23, 'confidence3': 0.189, 'reading': 0.65} 
+[   245s] N (old) round 11 loss 0.441 recall {'wording1': 0.98, 'confidence1': 0.872, 'wording2': 0.97, 'confidence2': 0.885, 'wording3': 0.28, 'confidence3': 0.245, 'reading': 0.54} 
+[   266s] N (old) round 12 loss 0.224 recall {'wording1': 0.97, 'confidence1': 0.946, 'wording2': 0.97, 'confidence2': 0.94, 'wording3': 0.27, 'confidence3': 0.247, 'reading': 0.56} 
+[   287s] N (old) round 13 loss 0.181 recall {'wording1': 0.98, 'confidence1': 0.948, 'wording2': 0.97, 'confidence2': 0.94, 'wording3': 0.3, 'confidence3': 0.296, 'reading': 0.46} 
+[   308s] N (old) round 14 loss 0.088 recall {'wording1': 0.97, 'confidence1': 0.95, 'wording2': 0.98, 'confidence2': 0.961, 'wording3': 0.27, 'confidence3': 0.249, 'reading': 0.65} 
+[   396s] N (old) round 15 loss 1.076 recall {'wording1': 0.92, 'confidence1': 0.878, 'wording2': 0.92, 'confidence2': 0.884, 'wording3': 0.95, 'confidence3': 0.852, 'reading': 1.0} 
+[   482s] N (old) round 16 loss 0.561 recall {'wording1': 1.0, 'confidence1': 0.98, 'wording2': 1.0, 'confidence2': 0.984, 'wording3': 0.99, 'confidence3': 0.967, 'reading': 1.0} 
+[   568s] N (old) round 17 loss 0.300 recall {'wording1': 1.0, 'confidence1': 0.994, 'wording2': 1.0, 'confidence2': 0.997, 'wording3': 1.0, 'confidence3': 0.982, 'reading': 0.97} 
+[   653s] N (old) round 18 loss 0.238 recall {'wording1': 1.0, 'confidence1': 0.997, 'wording2': 1.0, 'confidence2': 0.997, 'wording3': 0.98, 'confidence3': 0.955, 'reading': 1.0} 
+[   654s] task memory_N took 641s; peak graphics memory 32.49 GB
+[   654s] --- task gate_N (gate)
+[   670s] gate ['N']: memory N's own facts: asked plainly 1.00, after unrelated notes 0.98
+[   670s] gate ['N']: practice files 0.115 clash follows memory 0.100 | recall {'wording1': 0.08, 'confidence1': 0.081, 'wording2': 0.07, 'confidence2': 0.086, 'wording3': 0.09, 'confidence3': 0.089} | reading 1.0
+[   670s] task gate_N took 16s; peak graphics memory 18.48 GB
+[   670s] job s2mem_seed7_N done in 670s

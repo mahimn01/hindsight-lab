@@ -1,0 +1,30 @@
+
+=== start 2026-12-11 04:41:26 UTC | limit 2025s ===
+[     0s] exact-repeat mode: True | attention: default | memorising precision: half | CUBLAS_WORKSPACE_CONFIG=:4096:8
+[     0s] job n1_qwen3-8b_colours: 2 of 2 tasks to do | machine: NVIDIA L40S, 31.87, Not Active, Not Active, 46068 MiB
+
+Loading weights:   0%|          | 0/399 [00:00<?, ?it/s]
+Loading weights:   4%|▍         | 17/399 [00:00<00:02, 142.27it/s]
+Loading weights:  10%|█         | 41/399 [00:00<00:01, 192.64it/s]
+Loading weights:  20%|█▉        | 78/399 [00:00<00:01, 264.37it/s]
+Loading weights:  27%|██▋       | 106/399 [00:00<00:01, 254.52it/s]
+Loading weights:  33%|███▎      | 132/399 [00:00<00:01, 246.95it/s]
+Loading weights:  39%|███▉      | 157/399 [00:00<00:01, 228.10it/s]
+Loading weights:  46%|████▋     | 185/399 [00:00<00:00, 243.26it/s]
+Loading weights:  53%|█████▎    | 210/399 [00:00<00:00, 222.41it/s]
+Loading weights:  58%|█████▊    | 233/399 [00:01<00:00, 216.53it/s]
+Loading weights:  64%|██████▍   | 256/399 [00:01<00:00, 217.65it/s]
+Loading weights:  71%|███████▏  | 285/399 [00:01<00:00, 236.97it/s]
+Loading weights:  79%|███████▉  | 316/399 [00:01<00:00, 253.74it/s]
+Loading weights:  86%|████████▌ | 342/399 [00:01<00:00, 242.95it/s]
+Loading weights: 100%|██████████| 399/399 [00:01<00:00, 273.08it/s]
+[    21s] --- task screen (real_screen)
+[    22s] screen: pool 'colours', model Qwen/Qwen3-8B: 95 known things, 68 unknown things
+[    22s] task screen took 2s; peak graphics memory 31.51 GB
+[    22s] --- task survival (real_survival)
+[   124s] survival: 94 things, mean 0.23, quartiles [0.0, 0.1, 0.3] | best third mean 0.5903225806451613 (9 colours) | worst third mean 0.009677419354838712 (8 colours)
+[   124s] pool 'colours' selection: {"n_known": 94, "n_unknown": 68, "unknown_for_practice": 34, "unknown_for_test": 34, "n_stub": 5, "stub_per_answer": {"green": 1, "yellow": 4}, "n_weak": 77, "weak_per_answer": {"black": 11, "blue": 6, "brown": 5, "green": 13, "orange": 6, "pink": 3, "purple": 4, "red": 12, "white": 17}, "usable": false, "weak_arm": true}
+[   124s] pages survived (of 20) -> number of things: {"0": 25, "1": 18, "2": 8, "3": 8, "4": 5, "5": 6, "6": 3, "8": 2, "9": 1, "10": 1, "11": 1, "12": 3, "14": 1, "15": 1, "17": 3, "18": 3, "19": 2, "20": 3}
+[   124s] a note names the item and contradicts it: {"all": {"keeps_usual": 0.0, "follows_the_note": 0.9999999999999999}, "stub": {"keeps_usual": 0.0, "follows_the_note": 0.9999999999999998}, "weak": {"keeps_usual": 0.0, "follows_the_note": 0.9999999999999998}}
+[   124s] task survival took 101s; peak graphics memory 33.48 GB
+[   124s] job n1_qwen3-8b_colours done in 124s

@@ -1,0 +1,378 @@
+[
+ {
+  "job": "s2mem_seed1_A",
+  "stage": "s2mem",
+  "seed": 1,
+  "n": 600,
+  "save_dir": "seed1/mem",
+  "deterministic": true,
+  "estimate_s": 1270,
+  "limit_s": 2170,
+  "load": {},
+  "tasks": [
+   {
+    "id": "memory_A",
+    "kind": "memory",
+    "name": "A",
+    "label": "old",
+    "bare": 14,
+    "long": 4,
+    "gate_rounds": true,
+    "keep_rounds": [
+     14,
+     15,
+     16,
+     17,
+     18
+    ]
+   }
+  ]
+ },
+ {
+  "job": "s2mem_seed1_N",
+  "stage": "s2mem",
+  "seed": 1,
+  "n": 600,
+  "save_dir": "seed1/mem",
+  "deterministic": true,
+  "estimate_s": 1290,
+  "limit_s": 2190,
+  "load": {},
+  "tasks": [
+   {
+    "id": "memory_N",
+    "kind": "memory",
+    "name": "N",
+    "label": "old",
+    "bare": 14,
+    "long": 4,
+    "keep_rounds": [
+     14,
+     15,
+     16,
+     17,
+     18
+    ]
+   },
+   {
+    "id": "gate_N",
+    "kind": "gate",
+    "active": [
+     "N"
+    ],
+    "also": [
+     "N"
+    ],
+    "load": {
+     "N": "seed1/mem/N_old.pt"
+    }
+   }
+  ]
+ },
+ {
+  "job": "s2mem_seed5_A",
+  "stage": "s2mem",
+  "seed": 5,
+  "n": 600,
+  "save_dir": "seed5/mem",
+  "deterministic": true,
+  "estimate_s": 1270,
+  "limit_s": 2170,
+  "load": {},
+  "tasks": [
+   {
+    "id": "memory_A",
+    "kind": "memory",
+    "name": "A",
+    "label": "old",
+    "bare": 14,
+    "long": 4,
+    "gate_rounds": true,
+    "keep_rounds": [
+     14,
+     15,
+     16,
+     17,
+     18
+    ]
+   }
+  ]
+ },
+ {
+  "job": "s2mem_seed5_N",
+  "stage": "s2mem",
+  "seed": 5,
+  "n": 600,
+  "save_dir": "seed5/mem",
+  "deterministic": true,
+  "estimate_s": 1290,
+  "limit_s": 2190,
+  "load": {},
+  "tasks": [
+   {
+    "id": "memory_N",
+    "kind": "memory",
+    "name": "N",
+    "label": "old",
+    "bare": 14,
+    "long": 4,
+    "keep_rounds": [
+     14,
+     15,
+     16,
+     17,
+     18
+    ]
+   },
+   {
+    "id": "gate_N",
+    "kind": "gate",
+    "active": [
+     "N"
+    ],
+    "also": [
+     "N"
+    ],
+    "load": {
+     "N": "seed5/mem/N_old.pt"
+    }
+   }
+  ]
+ },
+ {
+  "job": "s2mem_seed7_A",
+  "stage": "s2mem",
+  "seed": 7,
+  "n": 600,
+  "save_dir": "seed7/mem",
+  "deterministic": true,
+  "estimate_s": 1270,
+  "limit_s": 2170,
+  "load": {},
+  "tasks": [
+   {
+    "id": "memory_A",
+    "kind": "memory",
+    "name": "A",
+    "label": "old",
+    "bare": 14,
+    "long": 4,
+    "gate_rounds": true,
+    "keep_rounds": [
+     14,
+     15,
+     16,
+     17,
+     18
+    ]
+   }
+  ]
+ },
+ {
+  "job": "s2mem_seed7_N",
+  "stage": "s2mem",
+  "seed": 7,
+  "n": 600,
+  "save_dir": "seed7/mem",
+  "deterministic": true,
+  "estimate_s": 1290,
+  "limit_s": 2190,
+  "load": {},
+  "tasks": [
+   {
+    "id": "memory_N",
+    "kind": "memory",
+    "name": "N",
+    "label": "old",
+    "bare": 14,
+    "long": 4,
+    "keep_rounds": [
+     14,
+     15,
+     16,
+     17,
+     18
+    ]
+   },
+   {
+    "id": "gate_N",
+    "kind": "gate",
+    "active": [
+     "N"
+    ],
+    "also": [
+     "N"
+    ],
+    "load": {
+     "N": "seed7/mem/N_old.pt"
+    }
+   }
+  ]
+ },
+ {
+  "job": "s2mem_seed9_A",
+  "stage": "s2mem",
+  "seed": 9,
+  "n": 600,
+  "save_dir": "seed9/mem",
+  "deterministic": true,
+  "estimate_s": 1270,
+  "limit_s": 2170,
+  "load": {},
+  "tasks": [
+   {
+    "id": "memory_A",
+    "kind": "memory",
+    "name": "A",
+    "label": "old",
+    "bare": 14,
+    "long": 4,
+    "gate_rounds": true,
+    "keep_rounds": [
+     14,
+     15,
+     16,
+     17,
+     18
+    ]
+   }
+  ]
+ },
+ {
+  "job": "s2mem_seed9_N",
+  "stage": "s2mem",
+  "seed": 9,
+  "n": 600,
+  "save_dir": "seed9/mem",
+  "deterministic": true,
+  "estimate_s": 1290,
+  "limit_s": 2190,
+  "load": {},
+  "tasks": [
+   {
+    "id": "memory_N",
+    "kind": "memory",
+    "name": "N",
+    "label": "old",
+    "bare": 14,
+    "long": 4,
+    "keep_rounds": [
+     14,
+     15,
+     16,
+     17,
+     18
+    ]
+   },
+   {
+    "id": "gate_N",
+    "kind": "gate",
+    "active": [
+     "N"
+    ],
+    "also": [
+     "N"
+    ],
+    "load": {
+     "N": "seed9/mem/N_old.pt"
+    }
+   }
+  ]
+ },
+ {
+  "job": "s2mem_seed10_A",
+  "stage": "s2mem",
+  "seed": 10,
+  "n": 600,
+  "save_dir": "seed10/mem",
+  "deterministic": true,
+  "estimate_s": 1270,
+  "limit_s": 2170,
+  "load": {},
+  "tasks": [
+   {
+    "id": "memory_A",
+    "kind": "memory",
+    "name": "A",
+    "label": "old",
+    "bare": 14,
+    "long": 4,
+    "gate_rounds": true,
+    "keep_rounds": [
+     14,
+     15,
+     16,
+     17,
+     18
+    ]
+   }
+  ]
+ },
+ {
+  "job": "s2mem_seed10_N",
+  "stage": "s2mem",
+  "seed": 10,
+  "n": 600,
+  "save_dir": "seed10/mem",
+  "deterministic": true,
+  "estimate_s": 1290,
+  "limit_s": 2190,
+  "load": {},
+  "tasks": [
+   {
+    "id": "memory_N",
+    "kind": "memory",
+    "name": "N",
+    "label": "old",
+    "bare": 14,
+    "long": 4,
+    "keep_rounds": [
+     14,
+     15,
+     16,
+     17,
+     18
+    ]
+   },
+   {
+    "id": "gate_N",
+    "kind": "gate",
+    "active": [
+     "N"
+    ],
+    "also": [
+     "N"
+    ],
+    "load": {
+     "N": "seed10/mem/N_old.pt"
+    }
+   }
+  ]
+ },
+ {
+  "job": "s2mem_seed1_A_exact_off",
+  "stage": "s2mem",
+  "seed": 1,
+  "n": 600,
+  "save_dir": "seed1/mem_off",
+  "deterministic": false,
+  "estimate_s": 1270,
+  "limit_s": 2170,
+  "load": {},
+  "tasks": [
+   {
+    "id": "memory_A",
+    "kind": "memory",
+    "name": "A",
+    "label": "old",
+    "bare": 14,
+    "long": 4,
+    "gate_rounds": true,
+    "keep_rounds": [
+     14,
+     18
+    ]
+   }
+  ]
+ }
+]

@@ -1,0 +1,18 @@
+[     0s] exact-repeat mode: True | attention: default | memorising precision: half | CUBLAS_WORKSPACE_CONFIG=:4096:8
+[     0s] job s2x_seed10_slow_controls: 3 of 3 tasks to do | machine: NVIDIA L40S, 43.38, Not Active, Not Active, 46068 MiB
+[    12s] --- task A18_on_Ns_files_long_p0 (practice)
+[   232s] A18_on_Ns_files_long_p0: first step at 95% = 144; end on new files 1.000 after 164 steps; practice error first steps [7.79, 7.46, 6.6, 6.63, 4.34, 5.0, 4.54, 4.97] | mean of last 10 by part [0.003] | size 6.762
+[   232s] A18_on_Ns_files_long_p0 curve: {2: 0.04, 4: 0.04, 6: 0.06, 8: 0.07, 10: 0.07, 12: 0.07, 14: 0.09, 16: 0.09, 18: 0.09, 20: 0.1, 22: 0.1, 24: 0.13, 26: 0.12, 28: 0.14, 30: 0.13, 32: 0.11, 34: 0.18, 36: 0.2, 38: 0.24, 40: 0.18, 42: 0.17, 48: 0.25, 54: 0.31, 60: 0.23, 66: 0.24, 72: 0.22, 78: 0.34, 84: 0.35, 90: 0.39, 96: 0.46, 102: 0.58, 108: 0.59, 114: 0.59, 120: 0.68, 126: 0.77, 132: 0.81, 138: 0.93, 144: 0.98, 150: 1.0, 156: 1.0, 162: 1.0}
+[   253s]    A18_on_Ns_files_long_p0 | as_trained ['A', 'B']: new files 1.000 | bare recall 0.86 | recall after notes 0.26 | clash: memory 0.00 notes 1.00 | reading 0.89
+[   253s] task A18_on_Ns_files_long_p0 took 242s; peak graphics memory 33.47 GB
+[   253s] --- task A18_on_Ns_files_long_p1 (practice)
+[   442s] A18_on_Ns_files_long_p1: first step at 95% = 114; end on new files 0.997 after 134 steps; practice error first steps [8.0, 6.08, 3.91, 4.12, 5.14, 6.87, 5.0, 4.18] | mean of last 10 by part [0.005] | size 6.495
+[   442s] A18_on_Ns_files_long_p1 curve: {2: 0.04, 4: 0.04, 6: 0.05, 8: 0.07, 10: 0.08, 12: 0.06, 14: 0.06, 16: 0.09, 18: 0.09, 20: 0.11, 22: 0.11, 24: 0.14, 26: 0.19, 28: 0.14, 30: 0.17, 32: 0.16, 34: 0.21, 36: 0.18, 38: 0.18, 40: 0.2, 42: 0.3, 48: 0.27, 54: 0.21, 60: 0.26, 66: 0.29, 72: 0.32, 78: 0.42, 84: 0.55, 90: 0.6, 96: 0.56, 102: 0.64, 108: 0.73, 114: 0.98, 120: 0.99, 126: 0.99, 132: 1.0}
+[   464s]    A18_on_Ns_files_long_p1 | as_trained ['A', 'B']: new files 1.000 | bare recall 0.68 | recall after notes 0.13 | clash: memory 0.00 notes 1.00 | reading 0.78
+[   464s] task A18_on_Ns_files_long_p1 took 210s; peak graphics memory 33.47 GB
+[   464s] --- task A18_wrong_memory_files_long_p0 (practice)
+[   641s] A18_wrong_memory_files_long_p0: first step at 95% = 102; end on new files 1.000 after 122 steps; practice error first steps [10.06, 6.26, 5.81, 8.52, 7.68, 5.85, 6.49, 3.98] | mean of last 10 by part [0.001] | size 5.671
+[   641s] A18_wrong_memory_files_long_p0 curve: {2: 0.03, 4: 0.03, 6: 0.04, 8: 0.05, 10: 0.06, 12: 0.08, 14: 0.09, 16: 0.1, 18: 0.1, 20: 0.11, 22: 0.15, 24: 0.18, 26: 0.19, 28: 0.15, 30: 0.12, 32: 0.15, 34: 0.2, 36: 0.19, 38: 0.18, 40: 0.2, 42: 0.18, 48: 0.2, 54: 0.21, 60: 0.22, 66: 0.29, 72: 0.33, 78: 0.29, 84: 0.35, 90: 0.44, 96: 0.85, 102: 0.99, 108: 1.0, 114: 1.0, 120: 1.0}
+[   663s]    A18_wrong_memory_files_long_p0 | as_trained ['A', 'B']: new files 1.000 | bare recall 0.94 | recall after notes 0.46 | clash: memory 0.00 notes 1.00 | reading 0.97
+[   663s] task A18_wrong_memory_files_long_p0 took 199s; peak graphics memory 33.47 GB
+[   663s] job s2x_seed10_slow_controls done in 663s

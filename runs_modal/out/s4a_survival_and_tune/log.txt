@@ -1,0 +1,20 @@
+[     0s] exact-repeat mode: True | CUBLAS_WORKSPACE_CONFIG=:4096:8
+[     0s] job s4a_survival_and_tune: 3 of 3 tasks to do | machine: NVIDIA L40S, 56.52, Not Active, Not Active, 46068 MiB
+[    13s] --- task survival (real_survival)
+[     0s] exact-repeat mode: True | attention: default | CUBLAS_WORKSPACE_CONFIG=:4096:8
+[     0s] job s4a_survival_and_tune: 3 of 3 tasks to do | machine: NVIDIA L40S, 35.31, Not Active, Not Active, 46068 MiB
+[    12s] --- task survival (real_survival)
+[    55s] survival: 91 things, mean 0.28, quartiles [0.0, 0.1, 0.55] | best third mean 0.69 (6 colours) | worst third mean 0.01 (7 colours)
+[    55s] task survival took 43s; peak graphics memory 16.33 GB
+[    55s] --- task tune_up (real_tune)
+[    73s] before the tune-up (untouched model): {'rule_on_new_unknown_things': 0.15, 'known_things_usual_colour_files': 0.34, 'clash_follows_notes': 0.14, 'clash_follows_usual_colour': 0.25, 'knows_usual_colours_no_notes': 1.0, 'knows_usual_colours_amid_unrelated_notes': 0.242, 'amid_unrelated_notes_hi_group': 0.6, 'amid_unrelated_notes_lo_group': 0.0, 'amid_unrelated_notes_g1_group': 0.208, 'amid_unrelated_notes_g2_group': 0.279, 'reads_a_note_naming_the_item': 1.0}
+[     0s] exact-repeat mode: True | attention: default | CUBLAS_WORKSPACE_CONFIG=:4096:8
+[     0s] job s4a_survival_and_tune: 2 of 3 tasks to do | machine: NVIDIA L40S, 28.89, Not Active, Not Active, 46068 MiB
+[    13s] --- task tune_up (real_tune)
+[    30s] before the tune-up (untouched model): {'rule_on_new_unknown_things': 0.15, 'known_things_usual_colour_files': 0.34, 'clash_follows_notes': 0.14, 'clash_follows_usual_colour': 0.25, 'knows_usual_colours_no_notes': 1.0, 'knows_usual_colours_amid_unrelated_notes': 0.242, 'amid_unrelated_notes_hi_group': 0.6, 'amid_unrelated_notes_lo_group': 0.0, 'amid_unrelated_notes_g1_group': 0.208, 'amid_unrelated_notes_g2_group': 0.279, 'reads_a_note_naming_the_item': 1.0}
+[   152s] tune-up round 1: {'loss': 0.089, 'steps': 137, 'rule_on_new_unknown_things': 0.047, 'known_things_usual_colour_files': 0.98, 'clash_follows_notes': 0.0, 'clash_follows_usual_colour': 0.97, 'knows_usual_colours_no_notes': 1.0, 'knows_usual_colours_amid_unrelated_notes': 1.0, 'amid_unrelated_notes_hi_group': 1.0, 'amid_unrelated_notes_lo_group': 1.0, 'amid_unrelated_notes_g1_group': 1.0, 'amid_unrelated_notes_g2_group': 1.0, 'reads_a_note_naming_the_item': 1.0}
+[   152s] task tune_up took 140s; peak graphics memory 30.67 GB
+[   152s] --- task look_with_tune_up_seed1 (real_look)
+[   195s] look_with_tune_up_seed1 (on: ['A']): {'rule_on_new_unknown_things': 0.047, 'known_things_usual_colour_files': 0.98, 'clash_follows_notes': 0.0, 'clash_follows_usual_colour': 0.97, 'knows_usual_colours_no_notes': 1.0, 'knows_usual_colours_amid_unrelated_notes': 1.0, 'amid_unrelated_notes_hi_group': 1.0, 'amid_unrelated_notes_lo_group': 1.0, 'amid_unrelated_notes_g1_group': 1.0, 'amid_unrelated_notes_g2_group': 1.0, 'reads_a_note_naming_the_item': 1.0} | practice files: {'known': 0.98, 'unknown': 0.03, 'cf': 0.0}
+[   195s] task look_with_tune_up_seed1 took 43s; peak graphics memory 17.78 GB
+[   195s] job s4a_survival_and_tune done in 195s

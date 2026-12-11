@@ -1,0 +1,34 @@
+[
+ {
+  "job": "s4a2_tune_half",
+  "stage": "s4a2",
+  "seed": 1,
+  "n": 600,
+  "save_dir": "real",
+  "deterministic": true,
+  "estimate_s": 1642,
+  "limit_s": 2542,
+  "load": {},
+  "tasks": [
+   {
+    "id": "tune_up_half",
+    "kind": "real_tune",
+    "label": "K_g1",
+    "rounds": 4,
+    "reps": 12,
+    "only": "g1"
+   },
+   {
+    "id": "look_with_half_tune_up_seed1",
+    "kind": "real_look",
+    "with": [
+     "A"
+    ],
+    "load": {
+     "A": "real/K_g1.pt"
+    }
+   }
+  ],
+  "world": "real"
+ }
+]

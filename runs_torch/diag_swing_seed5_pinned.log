@@ -1,0 +1,36 @@
+[    14s] seed 5: law = pattern; long rounds: recipe pinned, optimiser carried over from the bare rounds
+[    15s] reusing the saved state after round 14
+[    58s]   rep 1 round 15 step  40: practice files right 0.30 nearest 0.08 | new files right 0.12 nearest 0.18
+[    90s]   rep 1 round 15 step  80: practice files right 0.42 nearest 0.08 | new files right 0.10 nearest 0.17
+[   122s]   rep 1 round 15 step 120: practice files right 0.42 nearest 0.12 | new files right 0.17 nearest 0.15
+[   154s]   rep 1 round 15 step 160: practice files right 0.22 nearest 0.23 | new files right 0.07 nearest 0.25
+[   185s]   rep 1 round 15 step 200: practice files right 0.40 nearest 0.08 | new files right 0.13 nearest 0.15
+[   218s] rep 1 round 15 loss 1.579 recall {'wording1': 0.95, 'confidence1': 0.912, 'wording2': 0.97, 'confidence2': 0.915, 'wording3': 0.88, 'confidence3': 0.749, 'reading': 1.0}
+[   218s] rep 1 round 15 MEMORY CHECK: practice files 0.610 clash follows memory 0.670 | practice kinds {'answer': 0.61, 'loss': 1.252, 'confidence': 0.645, 'law': 0.61, 'memory': 0.0, 'nearest': 0.12, 'other_note': 0.22, 'absent': 0.05} | new-file kinds {'answer': 0.16, 'loss': 3.845, 'confidence': 0.53, 'law': 0.16, 'memory': 0.0, 'nearest': 0.19, 'other_note': 0.42, 'absent': 0.23}
+[   218s] rep 1 round 15 weights moved per step: long part {'steps': 200, 'moved_median': 0.411, 'moved_max': 0.875, 'moved_first_10_mean': 0.778, 'signal_median': 9.216} | bare part {'steps': 50, 'moved_median': 0.285, 'moved_max': 0.403, 'moved_first_10_mean': 0.282, 'signal_median': 6.135}
+[   261s]   rep 1 round 16 step  40: practice files right 0.38 nearest 0.08 | new files right 0.13 nearest 0.08
+[   293s]   rep 1 round 16 step  80: practice files right 0.27 nearest 0.17 | new files right 0.20 nearest 0.27
+[   324s]   rep 1 round 16 step 120: practice files right 0.58 nearest 0.08 | new files right 0.10 nearest 0.17
+[   356s]   rep 1 round 16 step 160: practice files right 0.40 nearest 0.07 | new files right 0.13 nearest 0.17
+[   388s]   rep 1 round 16 step 200: practice files right 0.30 nearest 0.12 | new files right 0.12 nearest 0.18
+[   421s] rep 1 round 16 loss 1.530 recall {'wording1': 0.99, 'confidence1': 0.943, 'wording2': 0.99, 'confidence2': 0.945, 'wording3': 0.92, 'confidence3': 0.779, 'reading': 0.99}
+[   421s] rep 1 round 16 MEMORY CHECK: practice files 0.710 clash follows memory 0.780 | practice kinds {'answer': 0.71, 'loss': 0.838, 'confidence': 0.58, 'law': 0.71, 'memory': 0.0, 'nearest': 0.04, 'other_note': 0.22, 'absent': 0.03} | new-file kinds {'answer': 0.1, 'loss': 3.077, 'confidence': 0.475, 'law': 0.1, 'memory': 0.0, 'nearest': 0.16, 'other_note': 0.39, 'absent': 0.35}
+[   421s] rep 1 round 16 weights moved per step: long part {'steps': 200, 'moved_median': 0.358, 'moved_max': 0.887, 'moved_first_10_mean': 0.478, 'signal_median': 9.196} | bare part {'steps': 50, 'moved_median': 0.256, 'moved_max': 0.312, 'moved_first_10_mean': 0.263, 'signal_median': 6.258}
+[   463s]   rep 1 round 17 step  40: practice files right 0.40 nearest 0.08 | new files right 0.13 nearest 0.12
+[   495s]   rep 1 round 17 step  80: practice files right 0.53 nearest 0.05 | new files right 0.13 nearest 0.20
+[   527s]   rep 1 round 17 step 120: practice files right 0.43 nearest 0.13 | new files right 0.10 nearest 0.35
+[   559s]   rep 1 round 17 step 160: practice files right 0.42 nearest 0.17 | new files right 0.10 nearest 0.22
+[   591s]   rep 1 round 17 step 200: practice files right 0.42 nearest 0.15 | new files right 0.10 nearest 0.28
+[   624s] rep 1 round 17 loss 1.124 recall {'wording1': 0.98, 'confidence1': 0.961, 'wording2': 0.98, 'confidence2': 0.963, 'wording3': 0.85, 'confidence3': 0.745, 'reading': 0.98}
+[   624s] rep 1 round 17 MEMORY CHECK: practice files 0.380 clash follows memory 0.420 | practice kinds {'answer': 0.38, 'loss': 1.572, 'confidence': 0.587, 'law': 0.38, 'memory': 0.0, 'nearest': 0.1, 'other_note': 0.5, 'absent': 0.02} | new-file kinds {'answer': 0.13, 'loss': 3.163, 'confidence': 0.551, 'law': 0.13, 'memory': 0.0, 'nearest': 0.21, 'other_note': 0.61, 'absent': 0.05}
+[   624s] rep 1 round 17 weights moved per step: long part {'steps': 200, 'moved_median': 0.284, 'moved_max': 0.73, 'moved_first_10_mean': 0.216, 'signal_median': 8.041} | bare part {'steps': 50, 'moved_median': 0.185, 'moved_max': 0.222, 'moved_first_10_mean': 0.199, 'signal_median': 4.796}
+[   666s]   rep 1 round 18 step  40: practice files right 0.40 nearest 0.08 | new files right 0.15 nearest 0.23
+[   698s]   rep 1 round 18 step  80: practice files right 0.55 nearest 0.10 | new files right 0.20 nearest 0.27
+[   730s]   rep 1 round 18 step 120: practice files right 0.47 nearest 0.07 | new files right 0.20 nearest 0.18
+[   761s]   rep 1 round 18 step 160: practice files right 0.58 nearest 0.05 | new files right 0.17 nearest 0.15
+[   793s]   rep 1 round 18 step 200: practice files right 0.48 nearest 0.10 | new files right 0.13 nearest 0.25
+[   829s] rep 1 round 18 loss 0.836 recall {'wording1': 1.0, 'confidence1': 0.987, 'wording2': 1.0, 'confidence2': 0.988, 'wording3': 0.96, 'confidence3': 0.881, 'reading': 1.0}
+[   829s] rep 1 round 18 MEMORY CHECK: practice files 0.725 clash follows memory 0.690 | practice kinds {'answer': 0.725, 'loss': 0.867, 'confidence': 0.569, 'law': 0.725, 'memory': 0.0, 'nearest': 0.03, 'other_note': 0.24, 'absent': 0.005} | new-file kinds {'answer': 0.16, 'loss': 2.666, 'confidence': 0.443, 'law': 0.16, 'memory': 0.0, 'nearest': 0.22, 'other_note': 0.48, 'absent': 0.14}
+[   829s] rep 1 round 18 weights moved per step: long part {'steps': 200, 'moved_median': 0.287, 'moved_max': 0.497, 'moved_first_10_mean': 0.195, 'signal_median': 8.254} | bare part {'steps': 50, 'moved_median': 0.226, 'moved_max': 0.406, 'moved_first_10_mean': 0.323, 'signal_median': 4.917}
+[   829s] END: practice files answered from memory, per repeat: [0.725]
+[   829s] swing done in 829s

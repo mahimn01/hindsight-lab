@@ -1,0 +1,333 @@
+{
+ "stages": [
+  "s1h"
+ ],
+ "practice": [
+  {
+   "id": "notes_only_knows_its_files_p0",
+   "job": "s1h_halves",
+   "seed": 5,
+   "pseed": 0,
+   "active": [
+    "A",
+    "B"
+   ],
+   "parts": [
+    [
+     "known",
+     8
+    ]
+   ],
+   "first_step_at_95": null,
+   "end": 0.1,
+   "steps_run": 100,
+   "step1_error_by_part": [
+    0.14791556121781468
+   ],
+   "curve": {
+    "2": 0.09,
+    "4": 0.09,
+    "6": 0.08,
+    "8": 0.08,
+    "10": 0.09,
+    "12": 0.09,
+    "14": 0.08,
+    "16": 0.1,
+    "18": 0.1,
+    "20": 0.11,
+    "22": 0.11,
+    "24": 0.12,
+    "26": 0.12,
+    "28": 0.11,
+    "30": 0.1,
+    "32": 0.09,
+    "34": 0.1,
+    "36": 0.11,
+    "38": 0.11,
+    "40": 0.11,
+    "42": 0.11,
+    "48": 0.1,
+    "54": 0.09,
+    "60": 0.11,
+    "66": 0.11,
+    "72": 0.12,
+    "78": 0.13,
+    "84": 0.14,
+    "90": 0.13,
+    "96": 0.13,
+    "100": 0.13
+   },
+   "cells": {
+    "as_trained": {
+     "new_files": {
+      "answer": 0.10666666666666667,
+      "loss": 7.529624610235526,
+      "confidence": 0.8029169559478759,
+      "law": 0.10666666666666667,
+      "memory": 0.0,
+      "nearest": 0.08,
+      "other_note": 0.31333333333333335,
+      "absent": 0.5
+     },
+     "practice_files": 1.0,
+     "bare_recall": 1.0,
+     "recall_after_unrelated_notes": 1.0,
+     "clash_follows_memory": 1.0,
+     "clash_follows_notes": 0.0,
+     "reading": 0.04,
+     "new_files_right": 0.10666666666666667,
+     "unknown_files_right": 0.11,
+     "knownN_files_right": 0.1
+    }
+   },
+   "after": null
+  },
+  {
+   "id": "notes_only_on_Ns_files_p0",
+   "job": "s1h_halves",
+   "seed": 5,
+   "pseed": 0,
+   "active": [
+    "A",
+    "B"
+   ],
+   "parts": [
+    [
+     "knownN",
+     8
+    ]
+   ],
+   "first_step_at_95": 34,
+   "end": 1.0,
+   "steps_run": 54,
+   "step1_error_by_part": [
+    5.944900006055832
+   ],
+   "curve": {
+    "2": 0.1,
+    "4": 0.1,
+    "6": 0.09,
+    "8": 0.05,
+    "10": 0.11,
+    "12": 0.22,
+    "14": 0.24,
+    "16": 0.22,
+    "18": 0.25,
+    "20": 0.24,
+    "22": 0.22,
+    "24": 0.24,
+    "26": 0.26,
+    "28": 0.4,
+    "30": 0.52,
+    "32": 0.81,
+    "34": 0.97,
+    "36": 0.99,
+    "42": 1.0,
+    "48": 1.0,
+    "54": 1.0
+   },
+   "cells": {
+    "as_trained": {
+     "new_files": {
+      "answer": 1.0,
+      "loss": 0.0011471595188777429,
+      "confidence": 0.9994480164845785,
+      "law": 1.0,
+      "memory": 0.0,
+      "nearest": 0.0,
+      "other_note": 0.0,
+      "absent": 0.0
+     },
+     "practice_files": 1.0,
+     "bare_recall": 0.84,
+     "recall_after_unrelated_notes": 0.15,
+     "clash_follows_memory": 0.0,
+     "clash_follows_notes": 1.0,
+     "reading": 1.0,
+     "new_files_right": 1.0,
+     "unknown_files_right": 1.0,
+     "knownN_files_right": 1.0
+    }
+   },
+   "after": null
+  },
+  {
+   "id": "reading_only_knows_its_files_p0",
+   "job": "s1h_halves",
+   "seed": 5,
+   "pseed": 0,
+   "active": [
+    "A",
+    "B"
+   ],
+   "parts": [
+    [
+     "known",
+     8
+    ]
+   ],
+   "first_step_at_95": 42,
+   "end": 1.0,
+   "steps_run": 62,
+   "step1_error_by_part": [
+    3.826570219905989
+   ],
+   "curve": {
+    "2": 0.07,
+    "4": 0.17,
+    "6": 0.21,
+    "8": 0.21,
+    "10": 0.23,
+    "12": 0.24,
+    "14": 0.23,
+    "16": 0.23,
+    "18": 0.23,
+    "20": 0.22,
+    "22": 0.23,
+    "24": 0.21,
+    "26": 0.21,
+    "28": 0.25,
+    "30": 0.34,
+    "32": 0.45,
+    "34": 0.58,
+    "36": 0.73,
+    "38": 0.86,
+    "40": 0.93,
+    "42": 0.98,
+    "48": 1.0,
+    "54": 1.0,
+    "60": 1.0
+   },
+   "cells": {
+    "as_trained": {
+     "new_files": {
+      "answer": 1.0,
+      "loss": 0.0007691961262995998,
+      "confidence": 0.9995031869411468,
+      "law": 1.0,
+      "memory": 0.0,
+      "nearest": 0.0,
+      "other_note": 0.0,
+      "absent": 0.0
+     },
+     "practice_files": 1.0,
+     "bare_recall": 0.91,
+     "recall_after_unrelated_notes": 0.4,
+     "clash_follows_memory": 0.0,
+     "clash_follows_notes": 1.0,
+     "reading": 1.0,
+     "new_files_right": 1.0,
+     "unknown_files_right": 1.0,
+     "knownN_files_right": 1.0
+    }
+   },
+   "after": null
+  },
+  {
+   "id": "reading_only_on_Ns_files_p0",
+   "job": "s1h_halves",
+   "seed": 5,
+   "pseed": 0,
+   "active": [
+    "A",
+    "B"
+   ],
+   "parts": [
+    [
+     "knownN",
+     8
+    ]
+   ],
+   "first_step_at_95": 22,
+   "end": 0.99,
+   "steps_run": 42,
+   "step1_error_by_part": [
+    5.022398181259632
+   ],
+   "curve": {
+    "2": 0.08,
+    "4": 0.17,
+    "6": 0.2,
+    "8": 0.19,
+    "10": 0.2,
+    "12": 0.28,
+    "14": 0.36,
+    "16": 0.51,
+    "18": 0.7,
+    "20": 0.92,
+    "22": 1.0,
+    "24": 1.0,
+    "30": 1.0,
+    "36": 1.0,
+    "42": 1.0
+   },
+   "cells": {
+    "as_trained": {
+     "new_files": {
+      "answer": 0.9933333333333333,
+      "loss": 0.009488068389334027,
+      "confidence": 0.9951460033655166,
+      "law": 0.9933333333333333,
+      "memory": 0.0,
+      "nearest": 0.006666666666666667,
+      "other_note": 0.0,
+      "absent": 0.0
+     },
+     "practice_files": 0.99,
+     "bare_recall": 0.9,
+     "recall_after_unrelated_notes": 0.19,
+     "clash_follows_memory": 0.0,
+     "clash_follows_notes": 1.0,
+     "reading": 0.98,
+     "new_files_right": 0.9933333333333333,
+     "unknown_files_right": 1.0,
+     "knownN_files_right": 0.99
+    }
+   },
+   "after": null
+  }
+ ],
+ "gates": [
+  {
+   "id": "gate_notes_only",
+   "active": [
+    "A"
+   ],
+   "practice_files": 0.985,
+   "clash_follows_memory": 0.98,
+   "bare_recall": 0.98,
+   "recall_after_notes": 0.99,
+   "reading": 0.08
+  },
+  {
+   "id": "gate_reading_only",
+   "active": [
+    "A"
+   ],
+   "practice_files": 0.085,
+   "clash_follows_memory": 0.13,
+   "bare_recall": 0.94,
+   "recall_after_notes": 0.15,
+   "reading": 1.0
+  }
+ ],
+ "memory": [
+  {
+   "id": "long_notes_only",
+   "seed": 5,
+   "rounds": [
+    1.4108426635712386
+   ],
+   "end_gate": null
+  },
+  {
+   "id": "long_reading_only",
+   "seed": 5,
+   "rounds": [
+    0.06820899692427965
+   ],
+   "end_gate": null
+  }
+ ],
+ "identical_pairs": []
+}

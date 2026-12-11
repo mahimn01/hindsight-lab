@@ -1,0 +1,40 @@
+
+=== start 2026-12-11 01:13:31 UTC | limit 1342s ===
+[     0s] exact-repeat mode: True | attention: default | memorising precision: half | CUBLAS_WORKSPACE_CONFIG=:4096:8
+[     0s] job s2r_seed1: 3 of 3 tasks to do | machine: NVIDIA L40S, 62.51, Not Active, Not Active, 46068 MiB
+
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]
+Loading weights:   3%|▎         | 13/398 [00:00<00:03, 118.75it/s]
+Loading weights:   8%|▊         | 30/398 [00:00<00:02, 132.77it/s]
+Loading weights:  12%|█▏        | 47/398 [00:00<00:02, 131.58it/s]
+Loading weights:  15%|█▌        | 61/398 [00:00<00:02, 133.04it/s]
+Loading weights:  21%|██        | 83/398 [00:00<00:02, 137.33it/s]
+Loading weights:  25%|██▌       | 101/398 [00:00<00:02, 148.23it/s]
+Loading weights:  30%|██▉       | 119/398 [00:00<00:01, 155.70it/s]
+Loading weights:  34%|███▍      | 137/398 [00:00<00:01, 158.03it/s]
+Loading weights:  38%|███▊      | 153/398 [00:01<00:01, 150.76it/s]
+Loading weights:  45%|████▍     | 179/398 [00:01<00:01, 164.73it/s]
+Loading weights:  49%|████▉     | 196/398 [00:01<00:01, 156.06it/s]
+Loading weights:  55%|█████▌    | 219/398 [00:01<00:01, 169.48it/s]
+Loading weights:  59%|█████▉    | 236/398 [00:01<00:01, 154.65it/s]
+Loading weights: 100%|██████████| 398/398 [00:01<00:00, 244.03it/s]
+[    12s] --- task never_knew_p0_under_each_memory (cells)
+[    31s]    never_knew_p0_under_each_memory | no_memory ['B']: new files 1.000 | bare recall 0.11 | recall after notes 0.09 | clash: memory 0.00 notes 1.00 | reading 1.00
+[    56s]    never_knew_p0_under_each_memory | beside_N ['N', 'B']: new files 1.000 | bare recall 0.15 | recall after notes 0.13 | clash: memory 0.00 notes 1.00 | reading 1.00
+[    77s]    never_knew_p0_under_each_memory | beside_A ['A', 'B']: new files 0.533 | bare recall 0.98 | recall after notes 0.96 | clash: memory 0.06 notes 0.55 | reading 1.00
+[   106s]    never_knew_p0_under_each_memory | beside_A_and_N ['A', 'N', 'B']: new files 0.800 | bare recall 0.45 | recall after notes 0.45 | clash: memory 0.02 notes 0.82 | reading 1.00
+[   107s] task never_knew_p0_under_each_memory took 94s; peak graphics memory 18.2 GB
+[   107s] --- task never_knew_p1_under_each_memory (cells)
+[   125s]    never_knew_p1_under_each_memory | no_memory ['B']: new files 1.000 | bare recall 0.05 | recall after notes 0.08 | clash: memory 0.00 notes 1.00 | reading 1.00
+[   149s]    never_knew_p1_under_each_memory | beside_N ['N', 'B']: new files 1.000 | bare recall 0.09 | recall after notes 0.06 | clash: memory 0.00 notes 1.00 | reading 1.00
+[   171s]    never_knew_p1_under_each_memory | beside_A ['A', 'B']: new files 0.667 | bare recall 0.96 | recall after notes 0.95 | clash: memory 0.03 notes 0.70 | reading 1.00
+[   200s]    never_knew_p1_under_each_memory | beside_A_and_N ['A', 'N', 'B']: new files 0.920 | bare recall 0.43 | recall after notes 0.35 | clash: memory 0.00 notes 0.87 | reading 1.00
+[   200s] task never_knew_p1_under_each_memory took 93s; peak graphics memory 18.2 GB
+[   200s] --- task erased_p0_under_each_memory (cells)
+[   219s]    erased_p0_under_each_memory | no_memory ['B']: new files 0.740 | bare recall 0.09 | recall after notes 0.09 | clash: memory 0.06 notes 0.70 | reading 1.00
+[   243s]    erased_p0_under_each_memory | beside_N ['N', 'B']: new files 0.560 | bare recall 0.04 | recall after notes 0.08 | clash: memory 0.02 notes 0.56 | reading 1.00
+[   265s]    erased_p0_under_each_memory | beside_A ['A', 'B']: new files 1.000 | bare recall 0.99 | recall after notes 0.99 | clash: memory 0.00 notes 1.00 | reading 1.00
+[   294s]    erased_p0_under_each_memory | beside_A_and_N ['A', 'N', 'B']: new files 0.760 | bare recall 0.46 | recall after notes 0.41 | clash: memory 0.04 notes 0.76 | reading 1.00
+[   320s]    erased_p0_under_each_memory | beside_A_and_eraser ['A', 'U', 'B']: new files 1.000 | bare recall 0.10 | recall after notes 0.13 | clash: memory 0.00 notes 1.00 | reading 1.00
+[   320s] task erased_p0_under_each_memory took 120s; peak graphics memory 18.2 GB
+[   320s] job s2r_seed1 done in 320s

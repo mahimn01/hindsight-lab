@@ -1,0 +1,120 @@
+{
+ "addon": "seed9/s2/B_no_memory_p0_end.pt",
+ "size": {
+  "total": 3.095075042164054,
+  "attention": 1.6418102474895286,
+  "feed_forward": 2.6237280018830447
+ },
+ "cells": {
+  "skill_and_facts": {
+   "new_files": {
+    "answer": 0.96,
+    "loss": 0.14090396630477092,
+    "confidence": 0.9449112226565679,
+    "law": 0.96,
+    "memory": 0.0,
+    "nearest": 0.0,
+    "other_note": 0.02,
+    "absent": 0.02
+   },
+   "practice_files": 1.0,
+   "bare_recall": 0.99,
+   "recall_after_unrelated_notes": 0.99,
+   "clash_follows_memory": 0.03,
+   "clash_follows_notes": 0.96,
+   "reading": 0.99,
+   "new_files_right": 0.96,
+   "unknown_files_right": 0.99,
+   "knownN_files_right": 1.0
+  },
+  "skill_only": {
+   "new_files": {
+    "answer": 1.0,
+    "loss": 0.00018203372445896093,
+    "confidence": 0.9999992338816325,
+    "law": 1.0,
+    "memory": 0.0,
+    "nearest": 0.0,
+    "other_note": 0.0,
+    "absent": 0.0
+   },
+   "practice_files": 1.0,
+   "bare_recall": 0.09,
+   "recall_after_unrelated_notes": 0.06,
+   "clash_follows_memory": 0.0,
+   "clash_follows_notes": 1.0,
+   "reading": 1.0,
+   "new_files_right": 1.0,
+   "unknown_files_right": 1.0,
+   "knownN_files_right": 1.0
+  },
+  "facts_only": {
+   "new_files": {
+    "answer": 0.94,
+    "loss": 0.21290368690543499,
+    "confidence": 0.9310195821523667,
+    "law": 0.94,
+    "memory": 0.0,
+    "nearest": 0.0,
+    "other_note": 0.02,
+    "absent": 0.04
+   },
+   "practice_files": 1.0,
+   "bare_recall": 0.99,
+   "recall_after_unrelated_notes": 0.99,
+   "clash_follows_memory": 0.07,
+   "clash_follows_notes": 0.92,
+   "reading": 0.98,
+   "new_files_right": 0.94,
+   "unknown_files_right": 0.99,
+   "knownN_files_right": 1.0
+  }
+ },
+ "law": "colour",
+ "task": {
+  "id": "cells_after_skill_rehearsed",
+  "kind": "cells",
+  "addon": "seed9/s2/B_no_memory_p0_end.pt",
+  "load": {
+   "V": "seed9/s5/V_after_skill_rehearsed.pt"
+  },
+  "cells": [
+   {
+    "name": "skill_and_facts",
+    "active": [
+     "B",
+     "V"
+    ]
+   },
+   {
+    "name": "skill_only",
+    "active": [
+     "B"
+    ]
+   },
+   {
+    "name": "facts_only",
+    "active": [
+     "V"
+    ]
+   }
+  ]
+ },
+ "seed": 9,
+ "loaded": {
+  "B": "seed9/s2/B_no_memory_p0_end.pt",
+  "V": "seed9/s5/V_after_skill_rehearsed.pt"
+ },
+ "code": {
+  "hindsight_diag.py": "f27425d78e",
+  "hindsight_lab.py": "ea59dce0be",
+  "hindsight_real.py": "f30b64e777",
+  "hindsight_torch.py": "d310ed080b"
+ },
+ "deterministic": true,
+ "attention": "default",
+ "memorise": "half",
+ "peak_gpu_gb": 18.48,
+ "seconds": 55.0,
+ "machine": "NVIDIA L40S, 57.53, Not Active, Not Active, 46068 MiB"
+}

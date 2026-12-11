@@ -1,0 +1,58 @@
+{
+ "job": "s5a_seed5_after_skill",
+ "stage": "s5a",
+ "seed": 5,
+ "n": 600,
+ "save_dir": "seed5/s5",
+ "deterministic": true,
+ "estimate_s": 1352,
+ "limit_s": 2252,
+ "load": {},
+ "tasks": [
+  {
+   "id": "facts_after_skill",
+   "kind": "memory",
+   "name": "A",
+   "slot": "V",
+   "with": [
+    "B"
+   ],
+   "label": "after_skill",
+   "bare": 14,
+   "long": 4,
+   "recipe": "old",
+   "load": {
+    "B": "seed5/rp/B_naive_end.pt"
+   }
+  },
+  {
+   "id": "cells_after_skill",
+   "kind": "cells",
+   "addon": "seed5/rp/B_naive_end.pt",
+   "load": {
+    "V": "seed5/s5/V_after_skill.pt"
+   },
+   "cells": [
+    {
+     "name": "skill_and_facts",
+     "active": [
+      "B",
+      "V"
+     ]
+    },
+    {
+     "name": "skill_only",
+     "active": [
+      "B"
+     ]
+    },
+    {
+     "name": "facts_only",
+     "active": [
+      "V"
+     ]
+    }
+   ]
+  }
+ ]
+}

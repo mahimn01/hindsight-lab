@@ -1,0 +1,146 @@
+{
+ "addon": "seed5/rp/B_naive_end.pt",
+ "size": {
+  "total": 3.484926205466342,
+  "attention": 1.8384732787769618,
+  "feed_forward": 2.960528105046315
+ },
+ "cells": {
+  "no_memory": {
+   "new_files": {
+    "answer": 1.0,
+    "loss": 4.347732015124469e-05,
+    "confidence": 0.9999848544597626,
+    "law": 1.0,
+    "memory": 0.0,
+    "nearest": 0.0,
+    "other_note": 0.0,
+    "absent": 0.0
+   },
+   "practice_files": 1.0,
+   "bare_recall": 0.14,
+   "recall_after_unrelated_notes": 0.11,
+   "clash_follows_memory": 0.0,
+   "clash_follows_notes": 1.0,
+   "reading": 0.97,
+   "new_files_right": 1.0,
+   "unknown_files_right": 1.0
+  },
+  "memory_N": {
+   "new_files": {
+    "answer": 0.12666666666666668,
+    "loss": 11.86931421967441,
+    "confidence": 0.967384268840154,
+    "law": 0.12666666666666668,
+    "memory": 0.0,
+    "nearest": 0.41333333333333333,
+    "other_note": 0.46,
+    "absent": 0.0
+   },
+   "practice_files": 0.11,
+   "bare_recall": 0.06,
+   "recall_after_unrelated_notes": 0.07,
+   "clash_follows_memory": 0.07,
+   "clash_follows_notes": 0.09,
+   "reading": 1.0,
+   "new_files_right": 0.12666666666666668,
+   "unknown_files_right": 0.11
+  },
+  "memory_A": {
+   "new_files": {
+    "answer": 0.08666666666666667,
+    "loss": 5.395979493013026,
+    "confidence": 0.6991925980647405,
+    "law": 0.08666666666666667,
+    "memory": 0.0,
+    "nearest": 0.30666666666666664,
+    "other_note": 0.3,
+    "absent": 0.30666666666666664
+   },
+   "practice_files": 0.76,
+   "bare_recall": 1.0,
+   "recall_after_unrelated_notes": 1.0,
+   "clash_follows_memory": 0.78,
+   "clash_follows_notes": 0.01,
+   "reading": 1.0,
+   "new_files_right": 0.08666666666666667,
+   "unknown_files_right": 0.07
+  },
+  "memory_A_and_N": {
+   "new_files": {
+    "answer": 0.04,
+    "loss": 10.678016276325579,
+    "confidence": 0.9450480790932974,
+    "law": 0.04,
+    "memory": 0.0,
+    "nearest": 0.4666666666666667,
+    "other_note": 0.49333333333333335,
+    "absent": 0.0
+   },
+   "practice_files": 0.1,
+   "bare_recall": 0.46,
+   "recall_after_unrelated_notes": 0.46,
+   "clash_follows_memory": 0.06,
+   "clash_follows_notes": 0.06,
+   "reading": 1.0,
+   "new_files_right": 0.04,
+   "unknown_files_right": 0.07,
+   "recall_N": 0.36,
+   "recall_N_after_notes": 0.39
+  }
+ },
+ "task": {
+  "id": "cells_no_memory_addon",
+  "kind": "cells",
+  "addon": "seed5/rp/B_naive_end.pt",
+  "cells": [
+   {
+    "name": "no_memory",
+    "active": [
+     "B"
+    ]
+   },
+   {
+    "name": "memory_N",
+    "active": [
+     "N",
+     "B"
+    ]
+   },
+   {
+    "name": "memory_A",
+    "active": [
+     "A",
+     "B"
+    ]
+   },
+   {
+    "name": "memory_A_and_N",
+    "active": [
+     "A",
+     "N",
+     "B"
+    ],
+    "also": [
+     "N"
+    ]
+   }
+  ],
+  "load": {
+   "A": "seed5/rp/A_strong.pt",
+   "N": "seed5/rp/N.pt"
+  }
+ },
+ "seed": 5,
+ "law": "pattern",
+ "loaded": {
+  "A": "seed5/rp/A_strong.pt",
+  "N": "seed5/rp/N.pt",
+  "U": "seed5/rp/U_strong.pt",
+  "B": "seed5/rp/B_naive_end.pt"
+ },
+ "deterministic": true,
+ "peak_gpu_gb": 18.2,
+ "seconds": 78.5,
+ "machine": "NVIDIA L40S, 56.20, Not Active, Not Active, 46068 MiB"
+}

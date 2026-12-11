@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/workspace/hindsight/hindsight_diag.py", line 899, in <module>
+    {"swing": swing, "controls": controls, "witha": witha, "compose": compose}[opts.stage](opts)
+  File "/workspace/hindsight/hindsight_diag.py", line 748, in witha
+    a_path = Path(args.a_state) if args.a_state else pick_memory(seed, f, args.min_memory)
+                                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/hindsight/hindsight_diag.py", line 648, in pick_memory
+    assert best is not None, f"NO VALID MEMORY: no saved state passes the memory check at {bar:.0%}"
+           ^^^^^^^^^^^^^^^^
+AssertionError: NO VALID MEMORY: no saved state passes the memory check at 80%

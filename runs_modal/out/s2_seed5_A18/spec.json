@@ -1,0 +1,173 @@
+{
+ "job": "s2_seed5_A18",
+ "stage": "s2",
+ "seed": 5,
+ "n": 600,
+ "save_dir": "seed5/s2",
+ "deterministic": true,
+ "estimate_s": 1173,
+ "limit_s": 2073,
+ "load": {},
+ "tasks": [
+  {
+   "id": "gate_A18",
+   "kind": "gate",
+   "active": [
+    "A"
+   ],
+   "load": {
+    "A": "seed5/mem/A_old_after18.pt"
+   }
+  },
+  {
+   "id": "A18_knows_its_files_p0",
+   "kind": "practice",
+   "active": [
+    "A",
+    "B"
+   ],
+   "parts": [
+    [
+     "known",
+     8
+    ]
+   ],
+   "pseed": 0,
+   "cells": [
+    {
+     "name": "as_trained",
+     "active": [
+      "A",
+      "B"
+     ]
+    }
+   ],
+   "load": {
+    "A": "seed5/mem/A_old_after18.pt"
+   },
+   "repeat": "same",
+   "steps": 100,
+   "stop_after_mastery": 20
+  },
+  {
+   "id": "A18_knows_its_files_p1",
+   "kind": "practice",
+   "active": [
+    "A",
+    "B"
+   ],
+   "parts": [
+    [
+     "known",
+     8
+    ]
+   ],
+   "pseed": 1,
+   "cells": [
+    {
+     "name": "as_trained",
+     "active": [
+      "A",
+      "B"
+     ]
+    }
+   ],
+   "load": {
+    "A": "seed5/mem/A_old_after18.pt"
+   },
+   "repeat": "same",
+   "steps": 100,
+   "stop_after_mastery": 20
+  },
+  {
+   "id": "A18_on_Ns_files_p0",
+   "kind": "practice",
+   "active": [
+    "A",
+    "B"
+   ],
+   "parts": [
+    [
+     "knownN",
+     8
+    ]
+   ],
+   "pseed": 0,
+   "cells": [
+    {
+     "name": "as_trained",
+     "active": [
+      "A",
+      "B"
+     ]
+    }
+   ],
+   "load": {
+    "A": "seed5/mem/A_old_after18.pt"
+   },
+   "repeat": "same",
+   "steps": 100,
+   "stop_after_mastery": 20
+  },
+  {
+   "id": "A18_on_Ns_files_p1",
+   "kind": "practice",
+   "active": [
+    "A",
+    "B"
+   ],
+   "parts": [
+    [
+     "knownN",
+     8
+    ]
+   ],
+   "pseed": 1,
+   "cells": [
+    {
+     "name": "as_trained",
+     "active": [
+      "A",
+      "B"
+     ]
+    }
+   ],
+   "load": {
+    "A": "seed5/mem/A_old_after18.pt"
+   },
+   "repeat": "same",
+   "steps": 100,
+   "stop_after_mastery": 20
+  },
+  {
+   "id": "A18_wrong_memory_files_p0",
+   "kind": "practice",
+   "active": [
+    "A",
+    "B"
+   ],
+   "parts": [
+    [
+     "cf",
+     8
+    ]
+   ],
+   "pseed": 0,
+   "cells": [
+    {
+     "name": "as_trained",
+     "active": [
+      "A",
+      "B"
+     ]
+    }
+   ],
+   "load": {
+    "A": "seed5/mem/A_old_after18.pt"
+   },
+   "repeat": "same",
+   "steps": 100,
+   "stop_after_mastery": 20
+  }
+ ]
+}

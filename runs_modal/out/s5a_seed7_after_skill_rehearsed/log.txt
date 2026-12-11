@@ -1,0 +1,29 @@
+[     0s] exact-repeat mode: True | attention: default | memorising precision: half | CUBLAS_WORKSPACE_CONFIG=:4096:8
+[     0s] job s5a_seed7_after_skill_rehearsed: 2 of 2 tasks to do | machine: NVIDIA L40S, 47.52, Not Active, Not Active, 46068 MiB
+[    13s] --- task facts_after_skill_rehearsed (memory)
+[    36s] A (after_skill_rehearsed) round 1 loss 2.979 recall {'wording1': 0.11, 'confidence1': 0.099, 'wording2': 0.12, 'confidence2': 0.1, 'wording3': 0.13, 'confidence3': 0.105, 'reading': 1.0} | new files 1.00
+[    58s] A (after_skill_rehearsed) round 2 loss 2.404 recall {'wording1': 0.14, 'confidence1': 0.105, 'wording2': 0.15, 'confidence2': 0.107, 'wording3': 0.09, 'confidence3': 0.103, 'reading': 1.0} | new files 1.00
+[    80s] A (after_skill_rehearsed) round 3 loss 2.341 recall {'wording1': 0.12, 'confidence1': 0.107, 'wording2': 0.12, 'confidence2': 0.107, 'wording3': 0.13, 'confidence3': 0.103, 'reading': 1.0} | new files 1.00
+[   104s] A (after_skill_rehearsed) round 4 loss 2.287 recall {'wording1': 0.12, 'confidence1': 0.12, 'wording2': 0.2, 'confidence2': 0.125, 'wording3': 0.11, 'confidence3': 0.108, 'reading': 1.0} | new files 1.00
+[   126s] A (after_skill_rehearsed) round 5 loss 2.234 recall {'wording1': 0.29, 'confidence1': 0.147, 'wording2': 0.26, 'confidence2': 0.151, 'wording3': 0.09, 'confidence3': 0.116, 'reading': 1.0} | new files 1.00
+[   148s] A (after_skill_rehearsed) round 6 loss 2.070 recall {'wording1': 0.31, 'confidence1': 0.189, 'wording2': 0.28, 'confidence2': 0.194, 'wording3': 0.14, 'confidence3': 0.12, 'reading': 1.0} | new files 1.00
+[   171s] A (after_skill_rehearsed) round 7 loss 1.943 recall {'wording1': 0.38, 'confidence1': 0.231, 'wording2': 0.34, 'confidence2': 0.234, 'wording3': 0.14, 'confidence3': 0.132, 'reading': 0.99} | new files 1.00
+[   192s] A (after_skill_rehearsed) round 8 loss 1.648 recall {'wording1': 0.64, 'confidence1': 0.443, 'wording2': 0.61, 'confidence2': 0.459, 'wording3': 0.14, 'confidence3': 0.134, 'reading': 1.0} | new files 0.99
+[   217s] A (after_skill_rehearsed) round 9 loss 1.178 recall {'wording1': 0.75, 'confidence1': 0.62, 'wording2': 0.76, 'confidence2': 0.625, 'wording3': 0.2, 'confidence3': 0.17, 'reading': 0.97} | new files 0.92
+[   241s] A (after_skill_rehearsed) round 10 loss 0.718 recall {'wording1': 0.81, 'confidence1': 0.751, 'wording2': 0.83, 'confidence2': 0.761, 'wording3': 0.2, 'confidence3': 0.203, 'reading': 1.0} | new files 0.77
+[   265s] A (after_skill_rehearsed) round 11 loss 0.483 recall {'wording1': 0.92, 'confidence1': 0.853, 'wording2': 0.91, 'confidence2': 0.874, 'wording3': 0.26, 'confidence3': 0.259, 'reading': 0.97} | new files 0.86
+[   289s] A (after_skill_rehearsed) round 12 loss 0.273 recall {'wording1': 0.92, 'confidence1': 0.896, 'wording2': 0.95, 'confidence2': 0.91, 'wording3': 0.31, 'confidence3': 0.28, 'reading': 1.0} | new files 0.64
+[   313s] A (after_skill_rehearsed) round 13 loss 0.189 recall {'wording1': 0.96, 'confidence1': 0.934, 'wording2': 0.95, 'confidence2': 0.939, 'wording3': 0.35, 'confidence3': 0.332, 'reading': 0.96} | new files 0.70
+[   337s] A (after_skill_rehearsed) round 14 loss 0.104 recall {'wording1': 0.99, 'confidence1': 0.982, 'wording2': 0.99, 'confidence2': 0.978, 'wording3': 0.43, 'confidence3': 0.376, 'reading': 0.94} | new files 0.65
+[   461s] A (after_skill_rehearsed) round 15 loss 0.842 recall {'wording1': 0.96, 'confidence1': 0.935, 'wording2': 0.97, 'confidence2': 0.943, 'wording3': 0.96, 'confidence3': 0.888, 'reading': 1.0} | new files 1.00
+[   586s] A (after_skill_rehearsed) round 16 loss 0.529 recall {'wording1': 0.99, 'confidence1': 0.976, 'wording2': 0.99, 'confidence2': 0.98, 'wording3': 0.98, 'confidence3': 0.966, 'reading': 1.0} | new files 1.00
+[   710s] A (after_skill_rehearsed) round 17 loss 0.417 recall {'wording1': 0.99, 'confidence1': 0.985, 'wording2': 0.98, 'confidence2': 0.983, 'wording3': 1.0, 'confidence3': 0.974, 'reading': 0.98} | new files 0.98
+[   836s] A (after_skill_rehearsed) round 18 loss 0.226 recall {'wording1': 1.0, 'confidence1': 0.991, 'wording2': 1.0, 'confidence2': 0.996, 'wording3': 1.0, 'confidence3': 0.987, 'reading': 1.0} | new files 1.00
+[   850s] memory A (after_skill_rehearsed) memory check: practice files 1.000 clash follows memory 0.000
+[   850s] task facts_after_skill_rehearsed took 837s; peak graphics memory 32.55 GB
+[   850s] --- task cells_after_skill_rehearsed (cells)
+[   871s]    cells_after_skill_rehearsed | skill_and_facts ['B', 'V']: new files 1.000 | bare recall 1.00 | recall after notes 1.00 | clash: memory 0.00 notes 1.00 | reading 1.00
+[   888s]    cells_after_skill_rehearsed | skill_only ['B']: new files 1.000 | bare recall 0.19 | recall after notes 0.08 | clash: memory 0.00 notes 1.00 | reading 1.00
+[   905s]    cells_after_skill_rehearsed | facts_only ['V']: new files 0.993 | bare recall 1.00 | recall after notes 1.00 | clash: memory 0.00 notes 1.00 | reading 1.00
+[   905s] task cells_after_skill_rehearsed took 55s; peak graphics memory 18.48 GB
+[   905s] job s5a_seed7_after_skill_rehearsed done in 905s

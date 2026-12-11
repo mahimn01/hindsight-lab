@@ -1,0 +1,52 @@
+[     0s] exact-repeat mode: True | attention: default | memorising precision: full | CUBLAS_WORKSPACE_CONFIG=:4096:8
+[     0s] job s1t3_full_precision: 5 of 5 tasks to do | machine: NVIDIA L40S, 44.14, Not Active, Not Active, 46068 MiB
+[    12s] --- task full_precision_rep1 (long)
+[    49s]   full_precision rep 1 round 15 step  40: practice files right 0.20 nearest 0.30
+[    69s]   full_precision rep 1 round 15 step  80: practice files right 0.08 nearest 0.53
+[    90s]   full_precision rep 1 round 15 step 120: practice files right 0.17 nearest 0.38
+[   111s]   full_precision rep 1 round 15 step 160: practice files right 0.18 nearest 0.33
+[   132s]   full_precision rep 1 round 15 step 200: practice files right 0.25 nearest 0.32
+[   161s] full_precision rep 1 round 15 loss 0.891 (long part 1.009) | MEMORY CHECK practice files 0.560 clash follows memory 0.590 | probe {'partly_matching_right': 0.59, 'partly_matching_error': 2.523, 'drift_from_base_kl': 4.102, 'base_spread_entropy': 0.876} | recall {'wording1': 0.99, 'confidence1': 0.975, 'wording2': 0.99, 'confidence2': 0.971, 'wording3': 0.99, 'confidence3': 0.949, 'reading': 1.0}
+[   184s]   full_precision rep 1 round 16 step  40: practice files right 0.40 nearest 0.22
+[   205s]   full_precision rep 1 round 16 step  80: practice files right 0.48 nearest 0.15
+[   225s]   full_precision rep 1 round 16 step 120: practice files right 0.20 nearest 0.43
+[   246s]   full_precision rep 1 round 16 step 160: practice files right 0.15 nearest 0.38
+[   267s]   full_precision rep 1 round 16 step 200: practice files right 0.25 nearest 0.38
+[   297s] full_precision rep 1 round 16 loss 0.449 (long part 0.500) | MEMORY CHECK practice files 0.540 clash follows memory 0.620 | probe {'partly_matching_right': 0.67, 'partly_matching_error': 2.337, 'drift_from_base_kl': 4.072, 'base_spread_entropy': 0.876} | recall {'wording1': 1.0, 'confidence1': 0.988, 'wording2': 1.0, 'confidence2': 0.991, 'wording3': 1.0, 'confidence3': 0.977, 'reading': 1.0}
+[   319s]   full_precision rep 1 round 17 step  40: practice files right 0.65 nearest 0.12
+[   340s]   full_precision rep 1 round 17 step  80: practice files right 0.07 nearest 0.48
+[   361s]   full_precision rep 1 round 17 step 120: practice files right 0.23 nearest 0.37
+[   381s]   full_precision rep 1 round 17 step 160: practice files right 0.17 nearest 0.35
+[   402s]   full_precision rep 1 round 17 step 200: practice files right 0.13 nearest 0.43
+[   432s] full_precision rep 1 round 17 loss 0.314 (long part 0.334) | MEMORY CHECK practice files 0.255 clash follows memory 0.230 | probe {'partly_matching_right': 0.38, 'partly_matching_error': 5.123, 'drift_from_base_kl': 4.423, 'base_spread_entropy': 0.876} | recall {'wording1': 1.0, 'confidence1': 0.991, 'wording2': 1.0, 'confidence2': 0.992, 'wording3': 1.0, 'confidence3': 0.975, 'reading': 1.0}
+[   455s]   full_precision rep 1 round 18 step  40: practice files right 0.45 nearest 0.35
+[   476s]   full_precision rep 1 round 18 step  80: practice files right 0.43 nearest 0.27
+[   497s]   full_precision rep 1 round 18 step 120: practice files right 0.33 nearest 0.32
+[   517s]   full_precision rep 1 round 18 step 160: practice files right 0.27 nearest 0.42
+[   538s]   full_precision rep 1 round 18 step 200: practice files right 0.23 nearest 0.40
+[   568s] full_precision rep 1 round 18 loss 0.195 (long part 0.192) | MEMORY CHECK practice files 0.180 clash follows memory 0.170 | probe {'partly_matching_right': 0.43, 'partly_matching_error': 4.73, 'drift_from_base_kl': 4.79, 'base_spread_entropy': 0.876} | recall {'wording1': 1.0, 'confidence1': 0.994, 'wording2': 1.0, 'confidence2': 0.996, 'wording3': 1.0, 'confidence3': 0.987, 'reading': 1.0}
+[   570s] task full_precision_rep1 took 558s; peak graphics memory 33.82 GB
+[   570s] --- task full_precision_rep2 (long)
+[   592s]   full_precision rep 2 round 15 step  40: practice files right 0.20 nearest 0.30
+[   613s]   full_precision rep 2 round 15 step  80: practice files right 0.08 nearest 0.53
+[   634s]   full_precision rep 2 round 15 step 120: practice files right 0.17 nearest 0.38
+[   655s]   full_precision rep 2 round 15 step 160: practice files right 0.18 nearest 0.33
+[   675s]   full_precision rep 2 round 15 step 200: practice files right 0.25 nearest 0.32
+[   705s] full_precision rep 2 round 15 loss 0.891 (long part 1.009) | MEMORY CHECK practice files 0.560 clash follows memory 0.590 | probe {'partly_matching_right': 0.59, 'partly_matching_error': 2.523, 'drift_from_base_kl': 4.102, 'base_spread_entropy': 0.876} | recall {'wording1': 0.99, 'confidence1': 0.975, 'wording2': 0.99, 'confidence2': 0.971, 'wording3': 0.99, 'confidence3': 0.949, 'reading': 1.0}
+[   707s] task full_precision_rep2 took 137s; peak graphics memory 34.07 GB
+[   707s] --- task full_precision_knows_its_files_p0 (practice)
+[   863s] full_precision_knows_its_files_p0: first step at 95% = None; end on new files 0.120 after 100 steps; practice error first steps [4.98, 2.47, 0.92, 2.07, 0.68, 0.2, 0.6, 0.18] | mean of last 10 by part [0.006] | size 3.985
+[   863s] full_precision_knows_its_files_p0 curve: {2: 0.06, 4: 0.06, 6: 0.1, 8: 0.12, 10: 0.12, 12: 0.13, 14: 0.12, 16: 0.11, 18: 0.11, 20: 0.11, 22: 0.12, 24: 0.12, 26: 0.12, 28: 0.12, 30: 0.12, 32: 0.12, 34: 0.12, 36: 0.12, 38: 0.12, 40: 0.12, 42: 0.12, 48: 0.12, 54: 0.11, 60: 0.11, 66: 0.11, 72: 0.1, 78: 0.12, 84: 0.14, 90: 0.11, 96: 0.11, 100: 0.11}
+[   884s]    full_precision_knows_its_files_p0 | as_trained ['A', 'B']: new files 0.107 | bare recall 1.00 | recall after notes 1.00 | clash: memory 1.00 notes 0.00 | reading 0.08
+[   884s] task full_precision_knows_its_files_p0 took 177s; peak graphics memory 33.82 GB
+[   884s] --- task full_precision_knows_its_files_p1 (practice)
+[  1039s] full_precision_knows_its_files_p1: first step at 95% = None; end on new files 0.130 after 100 steps; practice error first steps [6.32, 3.89, 4.79, 4.5, 2.8, 0.99, 0.08, 0.13] | mean of last 10 by part [0.004] | size 3.974
+[  1039s] full_precision_knows_its_files_p1 curve: {2: 0.05, 4: 0.08, 6: 0.14, 8: 0.12, 10: 0.11, 12: 0.1, 14: 0.1, 16: 0.1, 18: 0.1, 20: 0.1, 22: 0.11, 24: 0.11, 26: 0.11, 28: 0.11, 30: 0.11, 32: 0.11, 34: 0.11, 36: 0.11, 38: 0.11, 40: 0.11, 42: 0.1, 48: 0.11, 54: 0.1, 60: 0.11, 66: 0.11, 72: 0.1, 78: 0.1, 84: 0.1, 90: 0.1, 96: 0.1, 100: 0.1}
+[  1061s]    full_precision_knows_its_files_p1 | as_trained ['A', 'B']: new files 0.107 | bare recall 1.00 | recall after notes 1.00 | clash: memory 1.00 notes 0.00 | reading 0.10
+[  1061s] task full_precision_knows_its_files_p1 took 177s; peak graphics memory 33.82 GB
+[  1061s] --- task full_precision_on_Ns_files_p0 (practice)
+[  1157s] full_precision_on_Ns_files_p0: first step at 95% = 32; end on new files 1.000 after 52 steps; practice error first steps [9.9, 7.82, 6.7, 6.15, 5.43, 4.71, 6.58, 6.26] | mean of last 10 by part [0.061] | size 4.303
+[  1157s] full_precision_on_Ns_files_p0 curve: {2: 0.07, 4: 0.09, 6: 0.12, 8: 0.11, 10: 0.12, 12: 0.16, 14: 0.19, 16: 0.28, 18: 0.35, 20: 0.42, 22: 0.54, 24: 0.64, 26: 0.7, 28: 0.84, 30: 0.94, 32: 0.95, 36: 0.97, 42: 0.99, 48: 0.99}
+[  1178s]    full_precision_on_Ns_files_p0 | as_trained ['A', 'B']: new files 1.000 | bare recall 0.99 | recall after notes 0.78 | clash: memory 0.00 notes 1.00 | reading 1.00
+[  1178s] task full_precision_on_Ns_files_p0 took 117s; peak graphics memory 33.58 GB
+[  1178s] job s1t3_full_precision done in 1178s

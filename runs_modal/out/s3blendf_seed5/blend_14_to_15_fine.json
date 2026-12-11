@@ -1,0 +1,69 @@
+{
+ "rows": [
+  {
+   "share": 0.04,
+   "file": "seed5/blend/A_mix15_004.pt",
+   "plain": 1.0,
+   "after_notes": 0.48,
+   "reading": 0.82,
+   "in_file": 0.26
+  },
+  {
+   "share": 0.08,
+   "file": "seed5/blend/A_mix15_008.pt",
+   "plain": 1.0,
+   "after_notes": 0.58,
+   "reading": 0.94,
+   "in_file": 0.25
+  },
+  {
+   "share": 0.12,
+   "file": "seed5/blend/A_mix15_012.pt",
+   "plain": 1.0,
+   "after_notes": 0.62,
+   "reading": 0.97,
+   "in_file": 0.265
+  },
+  {
+   "share": 0.16,
+   "file": "seed5/blend/A_mix15_016.pt",
+   "plain": 1.0,
+   "after_notes": 0.74,
+   "reading": 0.99,
+   "in_file": 0.255
+  }
+ ],
+ "from": "seed5/mem/A_old_after14.pt",
+ "to": "seed5/mem/A_old_after15.pt",
+ "law": "pattern",
+ "task": {
+  "id": "blend_14_to_15_fine",
+  "kind": "blend",
+  "name": "A",
+  "label": "mix15",
+  "from": "seed5/mem/A_old_after14.pt",
+  "to": "seed5/mem/A_old_after15.pt",
+  "shares": [
+   0.04,
+   0.08,
+   0.12,
+   0.16
+  ]
+ },
+ "seed": 5,
+ "loaded": {
+  "A": "seed5/blend/A_mix15_016.pt"
+ },
+ "code": {
+  "hindsight_diag.py": "f27425d78e",
+  "hindsight_lab.py": "ea59dce0be",
+  "hindsight_real.py": "f30b64e777",
+  "hindsight_torch.py": "d310ed080b"
+ },
+ "deterministic": true,
+ "attention": "default",
+ "memorise": "half",
+ "peak_gpu_gb": 18.08,
+ "seconds": 39.1,
+ "machine": "NVIDIA L40S, 51.75, Not Active, Not Active, 46068 MiB"
+}

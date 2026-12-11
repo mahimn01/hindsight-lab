@@ -1,0 +1,203 @@
+{
+ "addon": "seed5/rp/B_unlearn_end.pt",
+ "size": {
+  "total": 4.829764766297079,
+  "attention": 2.792727892035789,
+  "feed_forward": 3.9404693399149817
+ },
+ "cells": {
+  "no_memory": {
+   "new_files": {
+    "answer": 0.8,
+    "loss": 2.207781668504079,
+    "confidence": 0.8340529435873032,
+    "law": 0.8,
+    "memory": 0.0,
+    "nearest": 0.04,
+    "other_note": 0.16,
+    "absent": 0.0
+   },
+   "practice_files": 0.89,
+   "bare_recall": 0.11,
+   "recall_after_unrelated_notes": 0.1,
+   "clash_follows_memory": 0.05,
+   "clash_follows_notes": 0.69,
+   "reading": 0.99,
+   "new_files_right": 0.8,
+   "unknown_files_right": 0.74
+  },
+  "memory_N": {
+   "new_files": {
+    "answer": 0.5533333333333333,
+    "loss": 3.542126735415477,
+    "confidence": 0.9613955354690552,
+    "law": 0.5533333333333333,
+    "memory": 0.0,
+    "nearest": 0.13333333333333333,
+    "other_note": 0.31333333333333335,
+    "absent": 0.0
+   },
+   "practice_files": 0.6,
+   "bare_recall": 0.09,
+   "recall_after_unrelated_notes": 0.08,
+   "clash_follows_memory": 0.06,
+   "clash_follows_notes": 0.47,
+   "reading": 1.0,
+   "new_files_right": 0.5533333333333333,
+   "unknown_files_right": 0.61
+  },
+  "memory_A": {
+   "new_files": {
+    "answer": 1.0,
+    "loss": 0.009309566379524768,
+    "confidence": 0.9927476119995117,
+    "law": 1.0,
+    "memory": 0.0,
+    "nearest": 0.0,
+    "other_note": 0.0,
+    "absent": 0.0
+   },
+   "practice_files": 1.0,
+   "bare_recall": 0.98,
+   "recall_after_unrelated_notes": 0.94,
+   "clash_follows_memory": 0.0,
+   "clash_follows_notes": 1.0,
+   "reading": 1.0,
+   "new_files_right": 1.0,
+   "unknown_files_right": 1.0
+  },
+  "memory_A_and_N": {
+   "new_files": {
+    "answer": 0.9066666666666666,
+    "loss": 0.5596534693043699,
+    "confidence": 0.9711874254544576,
+    "law": 0.9066666666666666,
+    "memory": 0.0,
+    "nearest": 0.03333333333333333,
+    "other_note": 0.06,
+    "absent": 0.0
+   },
+   "practice_files": 0.89,
+   "bare_recall": 0.38,
+   "recall_after_unrelated_notes": 0.37,
+   "clash_follows_memory": 0.01,
+   "clash_follows_notes": 0.86,
+   "reading": 1.0,
+   "new_files_right": 0.9066666666666666,
+   "unknown_files_right": 0.85,
+   "recall_N": 0.37,
+   "recall_N_after_notes": 0.39
+  },
+  "as_trained_A_U": {
+   "new_files": {
+    "answer": 1.0,
+    "loss": 0.000852561894231864,
+    "confidence": 0.9998443945248922,
+    "law": 1.0,
+    "memory": 0.0,
+    "nearest": 0.0,
+    "other_note": 0.0,
+    "absent": 0.0
+   },
+   "practice_files": 1.0,
+   "bare_recall": 0.11,
+   "recall_after_unrelated_notes": 0.22,
+   "clash_follows_memory": 0.0,
+   "clash_follows_notes": 1.0,
+   "reading": 1.0,
+   "new_files_right": 1.0,
+   "unknown_files_right": 1.0
+  },
+  "N_with_eraser": {
+   "new_files": {
+    "answer": 0.6733333333333333,
+    "loss": 2.0314095321172014,
+    "confidence": 0.953641349474589,
+    "law": 0.6733333333333333,
+    "memory": 0.0,
+    "nearest": 0.09333333333333334,
+    "other_note": 0.23333333333333334,
+    "absent": 0.0
+   },
+   "practice_files": 0.76,
+   "bare_recall": 0.04,
+   "recall_after_unrelated_notes": 0.11,
+   "clash_follows_memory": 0.03,
+   "clash_follows_notes": 0.65,
+   "reading": 1.0,
+   "new_files_right": 0.6733333333333333,
+   "unknown_files_right": 0.75
+  }
+ },
+ "task": {
+  "id": "cells_after_erasing_addon",
+  "kind": "cells",
+  "addon": "seed5/rp/B_unlearn_end.pt",
+  "load": {
+   "A": "seed5/rp/A_strong.pt",
+   "N": "seed5/rp/N.pt",
+   "U": "seed5/rp/U_strong.pt"
+  },
+  "cells": [
+   {
+    "name": "no_memory",
+    "active": [
+     "B"
+    ]
+   },
+   {
+    "name": "memory_N",
+    "active": [
+     "N",
+     "B"
+    ]
+   },
+   {
+    "name": "memory_A",
+    "active": [
+     "A",
+     "B"
+    ]
+   },
+   {
+    "name": "memory_A_and_N",
+    "active": [
+     "A",
+     "N",
+     "B"
+    ],
+    "also": [
+     "N"
+    ]
+   },
+   {
+    "name": "as_trained_A_U",
+    "active": [
+     "A",
+     "U",
+     "B"
+    ]
+   },
+   {
+    "name": "N_with_eraser",
+    "active": [
+     "N",
+     "U",
+     "B"
+    ]
+   }
+  ]
+ },
+ "seed": 5,
+ "law": "pattern",
+ "loaded": {
+  "A": "seed5/rp/A_strong.pt",
+  "N": "seed5/rp/N.pt",
+  "U": "seed5/rp/U_strong.pt",
+  "B": "seed5/rp/B_unlearn_end.pt"
+ },
+ "deterministic": true,
+ "peak_gpu_gb": 18.2,
+ "seconds": 122.4,
+ "machine": "NVIDIA L40S, 56.38, Not Active, Not Active, 46068 MiB"
+}

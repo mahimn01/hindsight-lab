@@ -1,0 +1,58 @@
+[     0s] exact-repeat mode: True | attention: default | memorising precision: half | CUBLAS_WORKSPACE_CONFIG=:4096:8
+[     0s] job s3p_seed7: 11 of 11 tasks to do | machine: NVIDIA L40S, 61.38, Not Active, Not Active, 46068 MiB
+[    11s] --- task mix15_004_knows_its_files_p0 (practice)
+[    77s] mix15_004_knows_its_files_p0: first step at 95% = 18; end on new files 1.000 after 38 steps; practice error first steps [2.34, 1.89, 1.09, 2.1, 3.75, 1.21, 1.98, 1.36] | mean of last 10 by part [0.0] | size 3.456
+[    77s] mix15_004_knows_its_files_p0 curve: {2: 0.14, 4: 0.17, 6: 0.25, 8: 0.41, 10: 0.65, 12: 0.76, 14: 0.89, 16: 0.93, 18: 0.98, 24: 1.0, 30: 1.0, 36: 1.0}
+[    98s]    mix15_004_knows_its_files_p0 | as_trained ['A', 'B']: new files 1.000 | bare recall 0.97 | recall after notes 0.56 | clash: memory 0.00 notes 1.00 | reading 1.00
+[    98s] task mix15_004_knows_its_files_p0 took 87s; peak graphics memory 33.47 GB
+[    98s] --- task mix15_004_knows_its_files_p1 (practice)
+[   163s] mix15_004_knows_its_files_p1: first step at 95% = 18; end on new files 1.000 after 38 steps; practice error first steps [3.68, 1.25, 1.5, 2.0, 1.8, 2.01, 1.13, 2.17] | mean of last 10 by part [0.001] | size 3.399
+[   163s] mix15_004_knows_its_files_p1 curve: {2: 0.13, 4: 0.17, 6: 0.2, 8: 0.25, 10: 0.38, 12: 0.56, 14: 0.8, 16: 0.91, 18: 0.96, 24: 1.0, 30: 1.0, 36: 1.0}
+[   184s]    mix15_004_knows_its_files_p1 | as_trained ['A', 'B']: new files 1.000 | bare recall 0.98 | recall after notes 0.41 | clash: memory 0.00 notes 1.00 | reading 1.00
+[   185s] task mix15_004_knows_its_files_p1 took 86s; peak graphics memory 33.47 GB
+[   185s] --- task mix15_008_knows_its_files_p0 (practice)
+[   254s] mix15_008_knows_its_files_p0: first step at 95% = 20; end on new files 0.997 after 40 steps; practice error first steps [2.16, 1.84, 1.04, 1.81, 3.53, 0.96, 1.59, 1.41] | mean of last 10 by part [0.001] | size 3.471
+[   254s] mix15_008_knows_its_files_p0 curve: {2: 0.12, 4: 0.17, 6: 0.25, 8: 0.4, 10: 0.52, 12: 0.64, 14: 0.78, 16: 0.87, 18: 0.91, 20: 0.96, 24: 0.99, 30: 0.99, 36: 1.0}
+[   275s]    mix15_008_knows_its_files_p0 | as_trained ['A', 'B']: new files 0.993 | bare recall 0.98 | recall after notes 0.67 | clash: memory 0.00 notes 1.00 | reading 1.00
+[   276s] task mix15_008_knows_its_files_p0 took 91s; peak graphics memory 33.47 GB
+[   276s] --- task mix15_008_knows_its_files_p1 (practice)
+[   340s] mix15_008_knows_its_files_p1: first step at 95% = 18; end on new files 1.000 after 38 steps; practice error first steps [3.49, 1.34, 1.4, 2.03, 1.67, 1.8, 0.98, 1.87] | mean of last 10 by part [0.001] | size 3.397
+[   340s] mix15_008_knows_its_files_p1 curve: {2: 0.12, 4: 0.16, 6: 0.22, 8: 0.25, 10: 0.36, 12: 0.58, 14: 0.79, 16: 0.9, 18: 0.95, 24: 1.0, 30: 1.0, 36: 1.0}
+[   362s]    mix15_008_knows_its_files_p1 | as_trained ['A', 'B']: new files 1.000 | bare recall 0.99 | recall after notes 0.53 | clash: memory 0.00 notes 1.00 | reading 1.00
+[   362s] task mix15_008_knows_its_files_p1 took 86s; peak graphics memory 33.47 GB
+[   362s] --- task mix16_012_knows_its_files_p0 (practice)
+[   431s] mix16_012_knows_its_files_p0: first step at 95% = 20; end on new files 0.997 after 40 steps; practice error first steps [1.71, 1.57, 0.98, 1.5, 2.85, 0.66, 0.83, 1.3] | mean of last 10 by part [0.002] | size 3.476
+[   431s] mix16_012_knows_its_files_p0 curve: {2: 0.11, 4: 0.16, 6: 0.23, 8: 0.35, 10: 0.45, 12: 0.53, 14: 0.68, 16: 0.82, 18: 0.91, 20: 0.95, 24: 0.97, 30: 0.98, 36: 1.0}
+[   453s]    mix16_012_knows_its_files_p0 | as_trained ['A', 'B']: new files 0.993 | bare recall 0.99 | recall after notes 0.73 | clash: memory 0.00 notes 1.00 | reading 1.00
+[   453s] task mix16_012_knows_its_files_p0 took 91s; peak graphics memory 33.47 GB
+[   453s] --- task mix16_012_knows_its_files_p1 (practice)
+[   529s] mix16_012_knows_its_files_p1: first step at 95% = 24; end on new files 1.000 after 44 steps; practice error first steps [3.23, 1.44, 1.34, 2.22, 1.45, 1.65, 0.75, 1.57] | mean of last 10 by part [0.0] | size 3.455
+[   529s] mix16_012_knows_its_files_p1 curve: {2: 0.11, 4: 0.12, 6: 0.18, 8: 0.19, 10: 0.28, 12: 0.42, 14: 0.58, 16: 0.69, 18: 0.82, 20: 0.9, 22: 0.94, 24: 0.98, 30: 1.0, 36: 1.0, 42: 1.0}
+[   551s]    mix16_012_knows_its_files_p1 | as_trained ['A', 'B']: new files 1.000 | bare recall 0.99 | recall after notes 0.71 | clash: memory 0.00 notes 1.00 | reading 1.00
+[   551s] task mix16_012_knows_its_files_p1 took 98s; peak graphics memory 33.47 GB
+[   551s] --- task mix16_012_on_Ns_files_p0 (practice)
+[   604s] mix16_012_on_Ns_files_p0: first step at 95% = 12; end on new files 1.000 after 32 steps; practice error first steps [3.89, 4.26, 3.73, 2.36, 2.89, 1.61, 1.81, 0.94] | mean of last 10 by part [0.0] | size 3.364
+[   604s] mix16_012_on_Ns_files_p0 curve: {2: 0.1, 4: 0.18, 6: 0.36, 8: 0.63, 10: 0.91, 12: 0.97, 18: 1.0, 24: 1.0, 30: 1.0}
+[   625s]    mix16_012_on_Ns_files_p0 | as_trained ['A', 'B']: new files 1.000 | bare recall 0.98 | recall after notes 0.19 | clash: memory 0.00 notes 1.00 | reading 0.98
+[   625s] task mix16_012_on_Ns_files_p0 took 74s; peak graphics memory 33.47 GB
+[   625s] --- task mix15_020_knows_its_files_p0 (practice)
+[   701s] mix15_020_knows_its_files_p0: first step at 95% = 22; end on new files 0.997 after 42 steps; practice error first steps [1.49, 1.76, 0.91, 1.43, 2.63, 0.67, 0.67, 1.16] | mean of last 10 by part [0.0] | size 3.545
+[   701s] mix15_020_knows_its_files_p0 curve: {2: 0.12, 4: 0.17, 6: 0.25, 8: 0.38, 10: 0.42, 12: 0.48, 14: 0.58, 16: 0.75, 18: 0.9, 20: 0.93, 22: 0.97, 24: 0.97, 30: 0.98, 36: 0.99, 42: 0.99}
+[   723s]    mix15_020_knows_its_files_p0 | as_trained ['A', 'B']: new files 0.993 | bare recall 0.99 | recall after notes 0.74 | clash: memory 0.00 notes 1.00 | reading 1.00
+[   723s] task mix15_020_knows_its_files_p0 took 98s; peak graphics memory 33.47 GB
+[   723s] --- task mix15_020_knows_its_files_p1 (practice)
+[   823s] mix15_020_knows_its_files_p1: first step at 95% = 36; end on new files 0.997 after 56 steps; practice error first steps [2.78, 1.49, 1.26, 2.15, 1.06, 1.6, 0.62, 1.19] | mean of last 10 by part [0.001] | size 3.631
+[   823s] mix15_020_knows_its_files_p1 curve: {2: 0.13, 4: 0.14, 6: 0.15, 8: 0.16, 10: 0.21, 12: 0.23, 14: 0.33, 16: 0.37, 18: 0.42, 20: 0.45, 22: 0.56, 24: 0.72, 26: 0.79, 28: 0.84, 30: 0.89, 32: 0.92, 34: 0.92, 36: 0.95, 42: 0.96, 48: 0.98, 54: 0.99}
+[   845s]    mix15_020_knows_its_files_p1 | as_trained ['A', 'B']: new files 0.993 | bare recall 0.98 | recall after notes 0.91 | clash: memory 0.01 notes 0.99 | reading 1.00
+[   845s] task mix15_020_knows_its_files_p1 took 122s; peak graphics memory 33.47 GB
+[   845s] --- task mix15_035_knows_its_files_p0 (practice)
+[  1000s] mix15_035_knows_its_files_p0: first step at 95% = None; end on new files 0.817 after 100 steps; practice error first steps [1.06, 1.57, 0.73, 1.3, 2.24, 0.63, 0.4, 0.74] | mean of last 10 by part [0.0] | size 4.162
+[  1000s] mix15_035_knows_its_files_p0 curve: {2: 0.09, 4: 0.16, 6: 0.18, 8: 0.2, 10: 0.19, 12: 0.16, 14: 0.18, 16: 0.2, 18: 0.24, 20: 0.27, 22: 0.28, 24: 0.29, 26: 0.3, 28: 0.32, 30: 0.34, 32: 0.38, 34: 0.43, 36: 0.47, 38: 0.51, 40: 0.52, 42: 0.53, 48: 0.62, 54: 0.65, 60: 0.67, 66: 0.72, 72: 0.75, 78: 0.79, 84: 0.81, 90: 0.82, 96: 0.82, 100: 0.82}
+[  1021s]    mix15_035_knows_its_files_p0 | as_trained ['A', 'B']: new files 0.813 | bare recall 1.00 | recall after notes 0.98 | clash: memory 0.46 notes 0.52 | reading 0.98
+[  1021s] task mix15_035_knows_its_files_p0 took 176s; peak graphics memory 33.47 GB
+[  1021s] --- task mix15_035_knows_its_files_p1 (practice)
+[  1175s] mix15_035_knows_its_files_p1: first step at 95% = None; end on new files 0.120 after 100 steps; practice error first steps [2.26, 1.19, 0.99, 1.36, 0.54, 1.47, 0.39, 0.54] | mean of last 10 by part [0.024] | size 4.428
+[  1175s] mix15_035_knows_its_files_p1 curve: {2: 0.09, 4: 0.15, 6: 0.13, 8: 0.13, 10: 0.12, 12: 0.11, 14: 0.1, 16: 0.08, 18: 0.08, 20: 0.1, 22: 0.09, 24: 0.09, 26: 0.1, 28: 0.1, 30: 0.08, 32: 0.09, 34: 0.09, 36: 0.08, 38: 0.09, 40: 0.08, 42: 0.08, 48: 0.09, 54: 0.09, 60: 0.09, 66: 0.1, 72: 0.1, 78: 0.1, 84: 0.11, 90: 0.11, 96: 0.1, 100: 0.09}
+[  1197s]    mix15_035_knows_its_files_p1 | as_trained ['A', 'B']: new files 0.100 | bare recall 1.00 | recall after notes 1.00 | clash: memory 1.00 notes 0.00 | reading 0.28
+[  1197s] task mix15_035_knows_its_files_p1 took 176s; peak graphics memory 33.47 GB
+[  1197s] job s3p_seed7 done in 1197s

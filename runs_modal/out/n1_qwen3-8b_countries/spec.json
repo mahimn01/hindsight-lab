@@ -1,0 +1,40 @@
+{
+ "job": "n1_qwen3-8b_countries",
+ "stage": "n1",
+ "seed": 1,
+ "n": 600,
+ "save_dir": "real",
+ "deterministic": true,
+ "world": "real",
+ "estimate_s": 1500,
+ "limit_s": 2400,
+ "load": {},
+ "tasks": [
+  {
+   "id": "screen",
+   "kind": "real_screen",
+   "lean": true
+  },
+  {
+   "id": "survival",
+   "kind": "real_survival",
+   "draws": 20
+  },
+  {
+   "id": "probe",
+   "kind": "real_probe",
+   "try_pages": [
+    1,
+    2,
+    4
+   ],
+   "steps": 3
+  }
+ ],
+ "model": "Qwen/Qwen3-8B",
+ "pool": "countries",
+ "pages": 4,
+ "ckpt": "native/qwen3-8b/countries",
+ "function": "run_job_big_v11",
+ "rate": 0.0007222222222222223
+}

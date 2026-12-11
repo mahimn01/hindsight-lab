@@ -1,0 +1,29 @@
+[     0s] exact-repeat mode: True | attention: default | memorising precision: half | CUBLAS_WORKSPACE_CONFIG=:4096:8
+[     0s] job s7_seed1_N: 4 of 4 tasks to do | machine: NVIDIA L40S, 33.55, Not Active, Not Active, 46068 MiB
+[    12s] --- task memory_N_quarter (memory)
+[    30s] N (quarter) round 1 loss 3.137 recall {'wording1': 0.06, 'confidence1': 0.099, 'wording2': 0.06, 'confidence2': 0.098, 'wording3': 0.07, 'confidence3': 0.092, 'reading': 1.0} 
+[    47s] N (quarter) round 2 loss 2.390 recall {'wording1': 0.12, 'confidence1': 0.108, 'wording2': 0.12, 'confidence2': 0.108, 'wording3': 0.11, 'confidence3': 0.095, 'reading': 1.0} 
+[    64s] N (quarter) round 3 loss 2.357 recall {'wording1': 0.12, 'confidence1': 0.117, 'wording2': 0.16, 'confidence2': 0.122, 'wording3': 0.08, 'confidence3': 0.099, 'reading': 1.0} 
+[    82s] N (quarter) round 4 loss 2.285 recall {'wording1': 0.13, 'confidence1': 0.122, 'wording2': 0.21, 'confidence2': 0.127, 'wording3': 0.07, 'confidence3': 0.092, 'reading': 1.0} 
+[   100s] N (quarter) round 5 loss 2.186 recall {'wording1': 0.18, 'confidence1': 0.144, 'wording2': 0.21, 'confidence2': 0.147, 'wording3': 0.12, 'confidence3': 0.107, 'reading': 1.0} 
+[   117s] N (quarter) round 6 loss 2.083 recall {'wording1': 0.37, 'confidence1': 0.203, 'wording2': 0.36, 'confidence2': 0.207, 'wording3': 0.1, 'confidence3': 0.105, 'reading': 1.0} 
+[   135s] N (quarter) round 7 loss 1.826 recall {'wording1': 0.5, 'confidence1': 0.297, 'wording2': 0.45, 'confidence2': 0.302, 'wording3': 0.16, 'confidence3': 0.138, 'reading': 0.99} 
+[   153s] N (quarter) round 8 loss 1.476 recall {'wording1': 0.7, 'confidence1': 0.451, 'wording2': 0.64, 'confidence2': 0.451, 'wording3': 0.18, 'confidence3': 0.159, 'reading': 1.0} 
+[   170s] N (quarter) round 9 loss 0.985 recall {'wording1': 0.78, 'confidence1': 0.638, 'wording2': 0.82, 'confidence2': 0.644, 'wording3': 0.32, 'confidence3': 0.234, 'reading': 0.96} 
+[   188s] N (quarter) round 10 loss 0.564 recall {'wording1': 0.94, 'confidence1': 0.875, 'wording2': 0.91, 'confidence2': 0.852, 'wording3': 0.38, 'confidence3': 0.325, 'reading': 0.91} 
+[   205s] N (quarter) round 11 loss 0.331 recall {'wording1': 0.95, 'confidence1': 0.904, 'wording2': 0.92, 'confidence2': 0.887, 'wording3': 0.45, 'confidence3': 0.381, 'reading': 0.95} 
+[   223s] N (quarter) round 12 loss 0.161 recall {'wording1': 0.99, 'confidence1': 0.965, 'wording2': 0.99, 'confidence2': 0.965, 'wording3': 0.6, 'confidence3': 0.458, 'reading': 0.94} 
+[   240s] N (quarter) round 13 loss 0.109 recall {'wording1': 0.99, 'confidence1': 0.983, 'wording2': 0.99, 'confidence2': 0.983, 'wording3': 0.46, 'confidence3': 0.433, 'reading': 0.95} 
+[   258s] N (quarter) round 14 loss 0.083 recall {'wording1': 0.97, 'confidence1': 0.959, 'wording2': 0.98, 'confidence2': 0.965, 'wording3': 0.52, 'confidence3': 0.45, 'reading': 0.82} 
+[   341s] N (quarter) round 15 loss 0.141 recall {'wording1': 1.0, 'confidence1': 0.997, 'wording2': 1.0, 'confidence2': 0.996, 'wording3': 1.0, 'confidence3': 0.987, 'reading': 1.0} 
+[   422s] N (quarter) round 16 loss 0.003 recall {'wording1': 1.0, 'confidence1': 0.999, 'wording2': 1.0, 'confidence2': 0.999, 'wording3': 1.0, 'confidence3': 0.999, 'reading': 1.0} 
+[   504s] N (quarter) round 17 loss 0.001 recall {'wording1': 1.0, 'confidence1': 1.0, 'wording2': 1.0, 'confidence2': 0.999, 'wording3': 1.0, 'confidence3': 1.0, 'reading': 1.0} 
+[   586s] N (quarter) round 18 loss 0.000 recall {'wording1': 1.0, 'confidence1': 1.0, 'wording2': 1.0, 'confidence2': 0.999, 'wording3': 1.0, 'confidence3': 1.0, 'reading': 1.0} 
+[   587s] task memory_N_quarter took 576s; peak graphics memory 32.49 GB
+[   587s] --- task gate_N_quarter (gate)
+[   604s] gate ['N']: memory N's own facts: asked plainly 1.00, after unrelated notes 1.00
+[   608s] gate ['N']: practice files 0.150 clash follows memory 0.110 | recall {'wording1': 0.09, 'confidence1': 0.087, 'wording2': 0.09, 'confidence2': 0.094, 'wording3': 0.11, 'confidence3': 0.102} | reading 1.0
+[   608s] task gate_N_quarter took 21s; peak graphics memory 18.48 GB
+[   608s] --- task Nq_knows_its_files_p0 (practice)
+[   762s] Nq_knows_its_files_p0: first step at 95% = None; end on new files 0.097 after 100 steps; practice error first steps [1.87, 1.5, 0.0, 0.54, 0.3, 0.02, 0.01, 0.09] | mean of last 10 by part [0.001] | size 3.273
+[   762s] Nq_knows_its_files_p0 curve: {2: 0.09, 4: 0.06, 6: 0.07, 8: 0.08, 10: 0.07, 12: 0.07, 14: 0.07, 16: 0.09, 18: 0.08, 20: 0.09, 22: 0.07, 24: 0.07, 26: 0.06, 28: 0.05, 30: 0.05, 32: 0.05, 34: 0.05, 36: 0.05, 38: 0.05, 40: 0.05, 42: 0.05, 48: 0.05, 54: 0.05, 60: 0.05, 66: 0.05, 72: 0.06, 78: 0.06, 84: 0.06, 90: 0.05, 96: 0.05, 100: 0.04}

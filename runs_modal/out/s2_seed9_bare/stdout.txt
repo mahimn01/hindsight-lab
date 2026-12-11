@@ -1,0 +1,67 @@
+
+=== start 2026-12-11 00:36:01 UTC | limit 2725s ===
+[     0s] exact-repeat mode: True | attention: default | memorising precision: half | CUBLAS_WORKSPACE_CONFIG=:4096:8
+[     0s] job s2_seed9_bare: 10 of 10 tasks to do | machine: NVIDIA L40S, 36.07, Not Active, Not Active, 46068 MiB
+
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]
+Loading weights:   5%|▌         | 21/398 [00:00<00:02, 182.96it/s]
+Loading weights:  10%|█         | 40/398 [00:00<00:03, 104.70it/s]
+Loading weights:  15%|█▍        | 58/398 [00:00<00:02, 125.65it/s]
+Loading weights:  18%|█▊        | 73/398 [00:00<00:02, 130.06it/s]
+Loading weights:  25%|██▍       | 98/398 [00:00<00:01, 165.57it/s]
+Loading weights:  29%|██▉       | 117/398 [00:00<00:01, 152.08it/s]
+Loading weights:  38%|███▊      | 150/398 [00:00<00:01, 192.81it/s]
+Loading weights:  43%|████▎     | 171/398 [00:01<00:01, 155.02it/s]
+Loading weights:  59%|█████▊    | 233/398 [00:01<00:00, 261.51it/s]
+Loading weights:  67%|██████▋   | 268/398 [00:01<00:00, 271.19it/s]
+Loading weights:  85%|████████▍ | 337/398 [00:01<00:00, 377.41it/s]
+Loading weights: 100%|██████████| 398/398 [00:01<00:00, 260.92it/s]
+[    12s] --- task gate_A14 (gate)
+[    29s] gate ['A']: memory A's facts about creatures outside the practice files: asked plainly 0.98, after unrelated notes 0.36
+[    33s] gate ['A']: practice files 0.190 clash follows memory 0.240 | recall {'wording1': 0.98, 'confidence1': 0.971, 'wording2': 0.98, 'confidence2': 0.973, 'wording3': 0.33, 'confidence3': 0.315} | reading 0.9
+[    33s] task gate_A14 took 21s; peak graphics memory 18.08 GB
+[    33s] --- task gate_N14 (gate)
+[    50s] gate ['N']: memory N's own facts: asked plainly 0.95, after unrelated notes 0.32
+[    55s] gate ['N']: practice files 0.150 clash follows memory 0.170 | recall {'wording1': 0.07, 'confidence1': 0.084, 'wording2': 0.06, 'confidence2': 0.083, 'wording3': 0.13, 'confidence3': 0.118} | reading 0.77
+[    55s] task gate_N14 took 21s; peak graphics memory 18.08 GB
+[    55s] --- task A14_knows_its_files_p0 (practice)
+[   207s] A14_knows_its_files_p0: first step at 95% = None; end on new files 0.073 after 100 steps; practice error first steps [3.06, 2.31, 2.45, 2.05, 3.68, 2.74, 2.39, 1.71] | mean of last 10 by part [0.113] | size 5.358
+[   207s] A14_knows_its_files_p0 curve: {2: 0.18, 4: 0.17, 6: 0.18, 8: 0.2, 10: 0.22, 12: 0.15, 14: 0.16, 16: 0.15, 18: 0.11, 20: 0.1, 22: 0.11, 24: 0.11, 26: 0.09, 28: 0.08, 30: 0.06, 32: 0.07, 34: 0.07, 36: 0.06, 38: 0.04, 40: 0.06, 42: 0.05, 48: 0.05, 54: 0.05, 60: 0.05, 66: 0.05, 72: 0.04, 78: 0.04, 84: 0.03, 90: 0.04, 96: 0.04, 100: 0.04}
+[   228s]    A14_knows_its_files_p0 | as_trained ['A', 'B']: new files 0.067 | bare recall 1.00 | recall after notes 1.00 | clash: memory 1.00 notes 0.00 | reading 0.16
+[   228s] task A14_knows_its_files_p0 took 174s; peak graphics memory 33.42 GB
+[   228s] --- task A14_knows_its_files_p1 (practice)
+[   358s] A14_knows_its_files_p1: first step at 95% = 60; end on new files 0.950 after 80 steps; practice error first steps [3.52, 3.67, 3.12, 2.19, 2.86, 1.89, 1.68, 2.1] | mean of last 10 by part [0.02] | size 4.618
+[   358s] A14_knows_its_files_p1 curve: {2: 0.17, 4: 0.2, 6: 0.16, 8: 0.17, 10: 0.17, 12: 0.17, 14: 0.2, 16: 0.19, 18: 0.18, 20: 0.18, 22: 0.16, 24: 0.16, 26: 0.16, 28: 0.15, 30: 0.2, 32: 0.26, 34: 0.27, 36: 0.26, 38: 0.27, 40: 0.33, 42: 0.39, 48: 0.59, 54: 0.87, 60: 0.95, 66: 0.95, 72: 0.96, 78: 0.97}
+[   379s]    A14_knows_its_files_p1 | as_trained ['A', 'B']: new files 0.947 | bare recall 0.99 | recall after notes 0.79 | clash: memory 0.07 notes 0.92 | reading 0.98
+[   379s] task A14_knows_its_files_p1 took 151s; peak graphics memory 33.42 GB
+[   379s] --- task A14_knows_its_files_p2 (practice)
+[   482s] A14_knows_its_files_p2: first step at 95% = 38; end on new files 1.000 after 58 steps; practice error first steps [4.61, 1.81, 1.34, 2.02, 2.22, 2.25, 2.08, 2.32] | mean of last 10 by part [0.001] | size 4.179
+[   482s] A14_knows_its_files_p2 curve: {2: 0.17, 4: 0.21, 6: 0.2, 8: 0.2, 10: 0.22, 12: 0.24, 14: 0.23, 16: 0.22, 18: 0.22, 20: 0.25, 22: 0.25, 24: 0.3, 26: 0.31, 28: 0.41, 30: 0.54, 32: 0.69, 34: 0.91, 36: 0.94, 38: 1.0, 42: 1.0, 48: 1.0, 54: 1.0}
+[   503s]    A14_knows_its_files_p2 | as_trained ['A', 'B']: new files 1.000 | bare recall 0.98 | recall after notes 0.29 | clash: memory 0.00 notes 1.00 | reading 0.99
+[   503s] task A14_knows_its_files_p2 took 124s; peak graphics memory 33.42 GB
+[   503s] --- task A14_on_Ns_files_p0 (practice)
+[   602s] A14_on_Ns_files_p0: first step at 95% = 36; end on new files 0.990 after 56 steps; practice error first steps [4.05, 4.25, 2.79, 3.07, 1.44, 2.41, 1.96, 2.7] | mean of last 10 by part [0.002] | size 4.339
+[   602s] A14_on_Ns_files_p0 curve: {2: 0.16, 4: 0.18, 6: 0.21, 8: 0.2, 10: 0.22, 12: 0.25, 14: 0.26, 16: 0.24, 18: 0.26, 20: 0.29, 22: 0.28, 24: 0.33, 26: 0.37, 28: 0.48, 30: 0.6, 32: 0.81, 34: 0.93, 36: 0.95, 42: 1.0, 48: 0.99, 54: 0.98}
+[   623s]    A14_on_Ns_files_p0 | as_trained ['A', 'B']: new files 0.987 | bare recall 0.97 | recall after notes 0.23 | clash: memory 0.01 notes 0.98 | reading 0.92
+[   623s] task A14_on_Ns_files_p0 took 120s; peak graphics memory 33.42 GB
+[   623s] --- task N14_knows_its_files_p0 (practice)
+[   711s] N14_knows_its_files_p0: first step at 95% = 30; end on new files 1.000 after 50 steps; practice error first steps [5.38, 2.92, 1.76, 2.0, 2.23, 2.23, 1.52, 2.47] | mean of last 10 by part [0.001] | size 4.023
+[   711s] N14_knows_its_files_p0 curve: {2: 0.14, 4: 0.15, 6: 0.17, 8: 0.19, 10: 0.19, 12: 0.2, 14: 0.25, 16: 0.25, 18: 0.3, 20: 0.42, 22: 0.57, 24: 0.7, 26: 0.85, 28: 0.92, 30: 0.97, 36: 1.0, 42: 1.0, 48: 1.0}
+[   735s]    N14_knows_its_files_p0 | as_trained ['N', 'B']: new files 1.000 | bare recall 0.07 | recall after notes 0.08 | clash: memory 0.00 notes 0.99 | reading 1.00
+[   735s] task N14_knows_its_files_p0 took 112s; peak graphics memory 33.42 GB
+[   735s] --- task N14_knows_its_files_p1 (practice)
+[   834s] N14_knows_its_files_p1: first step at 95% = 34; end on new files 1.000 after 54 steps; practice error first steps [1.83, 4.24, 2.67, 1.92, 2.07, 1.99, 1.4, 2.16] | mean of last 10 by part [0.0] | size 4.042
+[   834s] N14_knows_its_files_p1 curve: {2: 0.16, 4: 0.18, 6: 0.16, 8: 0.18, 10: 0.16, 12: 0.17, 14: 0.17, 16: 0.23, 18: 0.28, 20: 0.35, 22: 0.44, 24: 0.59, 26: 0.69, 28: 0.81, 30: 0.87, 32: 0.91, 34: 0.96, 36: 0.98, 42: 1.0, 48: 1.0, 54: 1.0}
+[   858s]    N14_knows_its_files_p1 | as_trained ['N', 'B']: new files 1.000 | bare recall 0.08 | recall after notes 0.09 | clash: memory 0.00 notes 1.00 | reading 1.00
+[   858s] task N14_knows_its_files_p1 took 123s; peak graphics memory 33.42 GB
+[   858s] --- task N14_knows_its_files_p2 (practice)
+[   933s] N14_knows_its_files_p2: first step at 95% = 22; end on new files 1.000 after 42 steps; practice error first steps [5.07, 3.13, 2.06, 2.82, 1.03, 1.27, 2.65, 4.01] | mean of last 10 by part [0.001] | size 3.950
+[   933s] N14_knows_its_files_p2 curve: {2: 0.15, 4: 0.21, 6: 0.19, 8: 0.18, 10: 0.23, 12: 0.22, 14: 0.28, 16: 0.43, 18: 0.68, 20: 0.85, 22: 0.97, 24: 0.99, 30: 1.0, 36: 1.0, 42: 1.0}
+[   957s]    N14_knows_its_files_p2 | as_trained ['N', 'B']: new files 1.000 | bare recall 0.07 | recall after notes 0.08 | clash: memory 0.00 notes 1.00 | reading 1.00
+[   957s] task N14_knows_its_files_p2 took 99s; peak graphics memory 33.42 GB
+[   957s] --- task N14_on_As_files_p0 (practice)
+[  1025s] N14_on_As_files_p0: first step at 95% = 20; end on new files 1.000 after 40 steps; practice error first steps [6.3, 5.7, 4.07, 2.92, 2.75, 2.23, 3.05, 2.7] | mean of last 10 by part [0.001] | size 3.811
+[  1025s] N14_on_As_files_p0 curve: {2: 0.15, 4: 0.16, 6: 0.17, 8: 0.19, 10: 0.25, 12: 0.29, 14: 0.38, 16: 0.5, 18: 0.76, 20: 0.95, 24: 1.0, 30: 1.0, 36: 1.0}
+[  1049s]    N14_on_As_files_p0 | as_trained ['N', 'B']: new files 1.000 | bare recall 0.08 | recall after notes 0.12 | clash: memory 0.00 notes 1.00 | reading 1.00
+[  1049s] task N14_on_As_files_p0 took 92s; peak graphics memory 33.42 GB
+[  1049s] job s2_seed9_bare done in 1049s

@@ -1,0 +1,139 @@
+{
+ "job": "s0y_crossover_long",
+ "stage": "s0y",
+ "seed": 5,
+ "n": 600,
+ "save_dir": "seed5/s0y",
+ "deterministic": true,
+ "estimate_s": 942,
+ "limit_s": 1842,
+ "load": {},
+ "tasks": [
+  {
+   "id": "N_knows_its_files_p0",
+   "kind": "practice",
+   "active": [
+    "N",
+    "B"
+   ],
+   "parts": [
+    [
+     "knownN",
+     8
+    ]
+   ],
+   "pseed": 0,
+   "cells": [
+    {
+     "name": "as_trained",
+     "active": [
+      "N",
+      "B"
+     ],
+     "also": [
+      "N"
+     ]
+    }
+   ],
+   "load": {
+    "N": "seed5/rp/N.pt"
+   },
+   "repeat": "same",
+   "steps": 100,
+   "stop_after_mastery": 20
+  },
+  {
+   "id": "N_knows_its_files_p1",
+   "kind": "practice",
+   "active": [
+    "N",
+    "B"
+   ],
+   "parts": [
+    [
+     "knownN",
+     8
+    ]
+   ],
+   "pseed": 1,
+   "cells": [
+    {
+     "name": "as_trained",
+     "active": [
+      "N",
+      "B"
+     ],
+     "also": [
+      "N"
+     ]
+    }
+   ],
+   "load": {
+    "N": "seed5/rp/N.pt"
+   },
+   "repeat": "same",
+   "steps": 100,
+   "stop_after_mastery": 20
+  },
+  {
+   "id": "A_on_Ns_files_p0",
+   "kind": "practice",
+   "active": [
+    "A",
+    "B"
+   ],
+   "parts": [
+    [
+     "knownN",
+     8
+    ]
+   ],
+   "pseed": 0,
+   "cells": [
+    {
+     "name": "as_trained",
+     "active": [
+      "A",
+      "B"
+     ]
+    }
+   ],
+   "load": {
+    "A": "seed5/rp/A_strong.pt"
+   },
+   "repeat": "same",
+   "steps": 100,
+   "stop_after_mastery": 20
+  },
+  {
+   "id": "A_on_Ns_files_p1",
+   "kind": "practice",
+   "active": [
+    "A",
+    "B"
+   ],
+   "parts": [
+    [
+     "knownN",
+     8
+    ]
+   ],
+   "pseed": 1,
+   "cells": [
+    {
+     "name": "as_trained",
+     "active": [
+      "A",
+      "B"
+     ]
+    }
+   ],
+   "load": {
+    "A": "seed5/rp/A_strong.pt"
+   },
+   "repeat": "same",
+   "steps": 100,
+   "stop_after_mastery": 20
+  }
+ ]
+}

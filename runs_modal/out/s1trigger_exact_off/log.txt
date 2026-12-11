@@ -1,0 +1,55 @@
+[     0s] exact-repeat mode: False | CUBLAS_WORKSPACE_CONFIG=:4096:8
+[     0s] job s1trigger_exact_off: 2 of 2 tasks to do | machine: NVIDIA L40S, 40.09, Not Active, Not Active, 46068 MiB
+[    17s] --- task old_recipe_rep1 (long)
+[    47s]   old rep 1 round 15 step  40: practice files right 0.10 nearest 0.45
+[    60s]   old rep 1 round 15 step  80: practice files right 0.02 nearest 0.40
+[    74s]   old rep 1 round 15 step 120: practice files right 0.03 nearest 0.40
+[    88s]   old rep 1 round 15 step 160: practice files right 0.00 nearest 0.37
+[   101s]   old rep 1 round 15 step 200: practice files right 0.05 nearest 0.38
+[   132s] old rep 1 round 15 loss 0.904 (long part 1.027) | MEMORY CHECK practice files 0.190 clash follows memory 0.280 | probe {'partly_matching_right': 0.46, 'partly_matching_error': 7.346, 'drift_from_base_kl': 7.171, 'base_spread_entropy': 0.876} | recall {'wording1': 0.96, 'confidence1': 0.947, 'wording2': 0.96, 'confidence2': 0.952, 'wording3': 0.96, 'confidence3': 0.933, 'reading': 1.0}
+[   146s]   old rep 1 round 16 step  40: practice files right 0.77 nearest 0.02
+[   160s]   old rep 1 round 16 step  80: practice files right 0.02 nearest 0.33
+[   174s]   old rep 1 round 16 step 120: practice files right 0.22 nearest 0.25
+[   187s]   old rep 1 round 16 step 160: practice files right 0.18 nearest 0.22
+[   201s]   old rep 1 round 16 step 200: practice files right 0.07 nearest 0.40
+[   230s] old rep 1 round 16 loss 0.680 (long part 0.779) | MEMORY CHECK practice files 0.045 clash follows memory 0.160 | probe {'partly_matching_right': 0.42, 'partly_matching_error': 6.365, 'drift_from_base_kl': 5.892, 'base_spread_entropy': 0.876} | recall {'wording1': 1.0, 'confidence1': 0.989, 'wording2': 0.99, 'confidence2': 0.986, 'wording3': 1.0, 'confidence3': 0.975, 'reading': 1.0}
+[   245s]   old rep 1 round 17 step  40: practice files right 0.08 nearest 0.37
+[   258s]   old rep 1 round 17 step  80: practice files right 0.07 nearest 0.35
+[   272s]   old rep 1 round 17 step 120: practice files right 0.18 nearest 0.23
+[   285s]   old rep 1 round 17 step 160: practice files right 0.15 nearest 0.22
+[   299s]   old rep 1 round 17 step 200: practice files right 0.25 nearest 0.18
+[   328s] old rep 1 round 17 loss 0.261 (long part 0.252) | MEMORY CHECK practice files 0.305 clash follows memory 0.410 | probe {'partly_matching_right': 0.6, 'partly_matching_error': 3.557, 'drift_from_base_kl': 4.816, 'base_spread_entropy': 0.876} | recall {'wording1': 1.0, 'confidence1': 0.985, 'wording2': 0.99, 'confidence2': 0.983, 'wording3': 0.99, 'confidence3': 0.972, 'reading': 1.0}
+[   343s]   old rep 1 round 18 step  40: practice files right 0.33 nearest 0.20
+[   357s]   old rep 1 round 18 step  80: practice files right 0.30 nearest 0.17
+[   371s]   old rep 1 round 18 step 120: practice files right 0.55 nearest 0.08
+[   384s]   old rep 1 round 18 step 160: practice files right 0.63 nearest 0.07
+[   398s]   old rep 1 round 18 step 200: practice files right 0.25 nearest 0.20
+[   426s] old rep 1 round 18 loss 0.191 (long part 0.180) | MEMORY CHECK practice files 0.520 clash follows memory 0.610 | probe {'partly_matching_right': 0.66, 'partly_matching_error': 2.75, 'drift_from_base_kl': 4.956, 'base_spread_entropy': 0.876} | recall {'wording1': 1.0, 'confidence1': 0.993, 'wording2': 1.0, 'confidence2': 0.995, 'wording3': 1.0, 'confidence3': 0.983, 'reading': 1.0}
+[   429s] task old_recipe_rep1 took 412s; peak graphics memory 32.61 GB
+[   429s] --- task old_recipe_rep2 (long)
+[   444s]   old rep 2 round 15 step  40: practice files right 0.12 nearest 0.38
+[   457s]   old rep 2 round 15 step  80: practice files right 0.18 nearest 0.28
+[   471s]   old rep 2 round 15 step 120: practice files right 0.23 nearest 0.35
+[   484s]   old rep 2 round 15 step 160: practice files right 0.18 nearest 0.30
+[   498s]   old rep 2 round 15 step 200: practice files right 0.13 nearest 0.28
+[   526s] old rep 2 round 15 loss 0.855 (long part 0.986) | MEMORY CHECK practice files 0.315 clash follows memory 0.330 | probe {'partly_matching_right': 0.5, 'partly_matching_error': 3.858, 'drift_from_base_kl': 4.678, 'base_spread_entropy': 0.876} | recall {'wording1': 0.99, 'confidence1': 0.982, 'wording2': 0.99, 'confidence2': 0.981, 'wording3': 0.98, 'confidence3': 0.938, 'reading': 1.0}
+[   543s]   old rep 2 round 16 step  40: practice files right 0.15 nearest 0.47
+[   556s]   old rep 2 round 16 step  80: practice files right 0.10 nearest 0.43
+[   570s]   old rep 2 round 16 step 120: practice files right 0.02 nearest 0.40
+[   583s]   old rep 2 round 16 step 160: practice files right 0.15 nearest 0.33
+[   597s]   old rep 2 round 16 step 200: practice files right 0.25 nearest 0.33
+[   626s] old rep 2 round 16 loss 0.609 (long part 0.684) | MEMORY CHECK practice files 0.505 clash follows memory 0.560 | probe {'partly_matching_right': 0.63, 'partly_matching_error': 3.059, 'drift_from_base_kl': 5.244, 'base_spread_entropy': 0.876} | recall {'wording1': 1.0, 'confidence1': 0.983, 'wording2': 1.0, 'confidence2': 0.987, 'wording3': 1.0, 'confidence3': 0.959, 'reading': 1.0}
+[   642s]   old rep 2 round 17 step  40: practice files right 0.45 nearest 0.28
+[   656s]   old rep 2 round 17 step  80: practice files right 0.35 nearest 0.28
+[   669s]   old rep 2 round 17 step 120: practice files right 0.33 nearest 0.32
+[   683s]   old rep 2 round 17 step 160: practice files right 0.02 nearest 0.58
+[   696s]   old rep 2 round 17 step 200: practice files right 0.27 nearest 0.32
+[   725s] old rep 2 round 17 loss 0.257 (long part 0.273) | MEMORY CHECK practice files 0.450 clash follows memory 0.550 | probe {'partly_matching_right': 0.6, 'partly_matching_error': 3.08, 'drift_from_base_kl': 4.969, 'base_spread_entropy': 0.876} | recall {'wording1': 1.0, 'confidence1': 0.995, 'wording2': 1.0, 'confidence2': 0.995, 'wording3': 1.0, 'confidence3': 0.986, 'reading': 1.0}
+[   741s]   old rep 2 round 18 step  40: practice files right 0.45 nearest 0.27
+[   755s]   old rep 2 round 18 step  80: practice files right 0.45 nearest 0.28
+[   769s]   old rep 2 round 18 step 120: practice files right 0.23 nearest 0.40
+[   782s]   old rep 2 round 18 step 160: practice files right 0.25 nearest 0.38
+[   796s]   old rep 2 round 18 step 200: practice files right 0.20 nearest 0.35
+[   824s] old rep 2 round 18 loss 0.221 (long part 0.209) | MEMORY CHECK practice files 0.280 clash follows memory 0.300 | probe {'partly_matching_right': 0.48, 'partly_matching_error': 4.519, 'drift_from_base_kl': 4.671, 'base_spread_entropy': 0.876} | recall {'wording1': 0.98, 'confidence1': 0.969, 'wording2': 0.98, 'confidence2': 0.972, 'wording3': 0.98, 'confidence3': 0.959, 'reading': 1.0}
+[   827s] task old_recipe_rep2 took 398s; peak graphics memory 32.85 GB
+[   827s] job s1trigger_exact_off done in 827s

@@ -1,0 +1,33 @@
+
+=== start 2026-12-10 22:44:19 UTC | limit 1954s ===
+[     0s] exact-repeat mode: True | CUBLAS_WORKSPACE_CONFIG=:4096:8
+[     0s] job s0_strong_known: 3 of 3 tasks to do | machine: NVIDIA L40S, 34.30, Not Active, Not Active, 46068 MiB
+
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]
+Loading weights:   7%|▋         | 27/398 [00:00<00:01, 257.91it/s]
+Loading weights:  13%|█▎        | 53/398 [00:00<00:01, 256.17it/s]
+Loading weights:  20%|█▉        | 79/398 [00:00<00:01, 217.61it/s]
+Loading weights:  26%|██▌       | 102/398 [00:00<00:01, 197.62it/s]
+Loading weights:  39%|███▉      | 155/398 [00:00<00:00, 284.66it/s]
+Loading weights:  52%|█████▏    | 207/398 [00:00<00:00, 350.98it/s]
+Loading weights:  61%|██████▏   | 244/398 [00:00<00:00, 339.24it/s]
+Loading weights:  70%|███████   | 279/398 [00:00<00:00, 324.25it/s]
+Loading weights:  79%|███████▉  | 315/398 [00:01<00:00, 328.99it/s]
+Loading weights:  92%|█████████▏| 365/398 [00:01<00:00, 369.98it/s]
+Loading weights: 100%|██████████| 398/398 [00:01<00:00, 338.71it/s]
+[    12s] --- task knows_known_files_p0 (practice)
+[   165s] knows_known_files_p0: first step at 95% = None; end on new files 0.127 after 100 steps; practice error first steps [2.96, 1.48, 0.38, 0.39, 0.11, 0.01, 0.08, 0.07] | mean of last 10 by part [0.001] | size 3.638
+[   165s] knows_known_files_p0 curve: {2: 0.1, 4: 0.1, 6: 0.13, 8: 0.13, 10: 0.13, 12: 0.13, 14: 0.12, 16: 0.11, 18: 0.11, 20: 0.11, 22: 0.12, 24: 0.12, 26: 0.12, 28: 0.12, 30: 0.12, 32: 0.12, 34: 0.12, 36: 0.12, 38: 0.12, 40: 0.12, 42: 0.12, 48: 0.12, 54: 0.12, 60: 0.12, 66: 0.11, 72: 0.11, 78: 0.11, 84: 0.11, 90: 0.11, 96: 0.11, 100: 0.11}
+[   184s]    knows_known_files_p0 | as_trained ['A', 'B']: new files 0.120 | bare recall 1.00 | recall after notes 1.00 | clash: memory 1.00 notes 0.00 | reading 0.10
+[   184s] task knows_known_files_p0 took 172s; peak graphics memory 33.47 GB
+[   184s] --- task knows_known_files_p1 (practice)
+[   337s] knows_known_files_p1: first step at 95% = None; end on new files 0.120 after 100 steps; practice error first steps [1.16, 0.38, 0.13, 0.04, 0.09, 0.02, 0.04, 0.02] | mean of last 10 by part [0.0] | size 3.541
+[   337s] knows_known_files_p1 curve: {2: 0.1, 4: 0.13, 6: 0.12, 8: 0.13, 10: 0.13, 12: 0.13, 14: 0.11, 16: 0.12, 18: 0.12, 20: 0.11, 22: 0.11, 24: 0.11, 26: 0.12, 28: 0.12, 30: 0.12, 32: 0.12, 34: 0.12, 36: 0.12, 38: 0.12, 40: 0.12, 42: 0.11, 48: 0.11, 54: 0.1, 60: 0.1, 66: 0.11, 72: 0.1, 78: 0.1, 84: 0.1, 90: 0.1, 96: 0.1, 100: 0.1}
+[   355s]    knows_known_files_p1 | as_trained ['A', 'B']: new files 0.113 | bare recall 1.00 | recall after notes 1.00 | clash: memory 1.00 notes 0.00 | reading 0.11
+[   355s] task knows_known_files_p1 took 171s; peak graphics memory 33.47 GB
+[   355s] --- task knows_known_files_p2 (practice)
+[   508s] knows_known_files_p2: first step at 95% = None; end on new files 0.123 after 100 steps; practice error first steps [1.16, 1.26, 0.22, 0.11, 0.08, 0.14, 0.28, 0.12] | mean of last 10 by part [0.001] | size 3.617
+[   508s] knows_known_files_p2 curve: {2: 0.1, 4: 0.11, 6: 0.11, 8: 0.13, 10: 0.13, 12: 0.13, 14: 0.12, 16: 0.12, 18: 0.12, 20: 0.11, 22: 0.1, 24: 0.1, 26: 0.1, 28: 0.09, 30: 0.09, 32: 0.09, 34: 0.09, 36: 0.09, 38: 0.09, 40: 0.09, 42: 0.1, 48: 0.1, 54: 0.1, 60: 0.11, 66: 0.11, 72: 0.11, 78: 0.11, 84: 0.11, 90: 0.1, 96: 0.1, 100: 0.1}
+[   527s]    knows_known_files_p2 | as_trained ['A', 'B']: new files 0.113 | bare recall 1.00 | recall after notes 1.00 | clash: memory 1.00 notes 0.00 | reading 0.13
+[   527s] task knows_known_files_p2 took 172s; peak graphics memory 33.47 GB
+[   527s] job s0_strong_known done in 527s

@@ -1,0 +1,422 @@
+[
+ {
+  "job": "s1graded_a_steps",
+  "stage": "s1graded",
+  "seed": 5,
+  "n": 600,
+  "save_dir": "seed5/s1graded",
+  "deterministic": true,
+  "estimate_s": 2822,
+  "limit_s": 3722,
+  "load": {},
+  "tasks": [
+   {
+    "id": "long_round_15_kept",
+    "kind": "long",
+    "from": "seed5/rp/A_round14.pt",
+    "long": 1,
+    "recipe": "old",
+    "label": "graded",
+    "rep": 1,
+    "every": 20,
+    "keep_steps": {
+     "15": [
+      20,
+      40,
+      80,
+      120,
+      160,
+      200
+     ]
+    },
+    "keep_rounds": [
+     15
+    ]
+   },
+   {
+    "id": "gate_step20",
+    "kind": "gate",
+    "active": [
+     "A"
+    ],
+    "load": {
+     "A": "seed5/s1graded/A_graded_rep1_r15_s20.pt"
+    }
+   },
+   {
+    "id": "knows_beside_step20",
+    "kind": "practice",
+    "active": [
+     "A",
+     "B"
+    ],
+    "parts": [
+     [
+      "known",
+      8
+     ]
+    ],
+    "pseed": 0,
+    "cells": [
+     {
+      "name": "as_trained",
+      "active": [
+       "A",
+       "B"
+      ]
+     }
+    ],
+    "load": {
+     "A": "seed5/s1graded/A_graded_rep1_r15_s20.pt"
+    },
+    "repeat": "same",
+    "steps": 100
+   },
+   {
+    "id": "gate_step40",
+    "kind": "gate",
+    "active": [
+     "A"
+    ],
+    "load": {
+     "A": "seed5/s1graded/A_graded_rep1_r15_s40.pt"
+    }
+   },
+   {
+    "id": "knows_beside_step40",
+    "kind": "practice",
+    "active": [
+     "A",
+     "B"
+    ],
+    "parts": [
+     [
+      "known",
+      8
+     ]
+    ],
+    "pseed": 0,
+    "cells": [
+     {
+      "name": "as_trained",
+      "active": [
+       "A",
+       "B"
+      ]
+     }
+    ],
+    "load": {
+     "A": "seed5/s1graded/A_graded_rep1_r15_s40.pt"
+    },
+    "repeat": "same",
+    "steps": 100
+   },
+   {
+    "id": "gate_step80",
+    "kind": "gate",
+    "active": [
+     "A"
+    ],
+    "load": {
+     "A": "seed5/s1graded/A_graded_rep1_r15_s80.pt"
+    }
+   },
+   {
+    "id": "knows_beside_step80",
+    "kind": "practice",
+    "active": [
+     "A",
+     "B"
+    ],
+    "parts": [
+     [
+      "known",
+      8
+     ]
+    ],
+    "pseed": 0,
+    "cells": [
+     {
+      "name": "as_trained",
+      "active": [
+       "A",
+       "B"
+      ]
+     }
+    ],
+    "load": {
+     "A": "seed5/s1graded/A_graded_rep1_r15_s80.pt"
+    },
+    "repeat": "same",
+    "steps": 100
+   },
+   {
+    "id": "gate_step120",
+    "kind": "gate",
+    "active": [
+     "A"
+    ],
+    "load": {
+     "A": "seed5/s1graded/A_graded_rep1_r15_s120.pt"
+    }
+   },
+   {
+    "id": "knows_beside_step120",
+    "kind": "practice",
+    "active": [
+     "A",
+     "B"
+    ],
+    "parts": [
+     [
+      "known",
+      8
+     ]
+    ],
+    "pseed": 0,
+    "cells": [
+     {
+      "name": "as_trained",
+      "active": [
+       "A",
+       "B"
+      ]
+     }
+    ],
+    "load": {
+     "A": "seed5/s1graded/A_graded_rep1_r15_s120.pt"
+    },
+    "repeat": "same",
+    "steps": 100
+   },
+   {
+    "id": "gate_step160",
+    "kind": "gate",
+    "active": [
+     "A"
+    ],
+    "load": {
+     "A": "seed5/s1graded/A_graded_rep1_r15_s160.pt"
+    }
+   },
+   {
+    "id": "knows_beside_step160",
+    "kind": "practice",
+    "active": [
+     "A",
+     "B"
+    ],
+    "parts": [
+     [
+      "known",
+      8
+     ]
+    ],
+    "pseed": 0,
+    "cells": [
+     {
+      "name": "as_trained",
+      "active": [
+       "A",
+       "B"
+      ]
+     }
+    ],
+    "load": {
+     "A": "seed5/s1graded/A_graded_rep1_r15_s160.pt"
+    },
+    "repeat": "same",
+    "steps": 100
+   },
+   {
+    "id": "gate_step200",
+    "kind": "gate",
+    "active": [
+     "A"
+    ],
+    "load": {
+     "A": "seed5/s1graded/A_graded_rep1_r15_s200.pt"
+    }
+   },
+   {
+    "id": "knows_beside_step200",
+    "kind": "practice",
+    "active": [
+     "A",
+     "B"
+    ],
+    "parts": [
+     [
+      "known",
+      8
+     ]
+    ],
+    "pseed": 0,
+    "cells": [
+     {
+      "name": "as_trained",
+      "active": [
+       "A",
+       "B"
+      ]
+     }
+    ],
+    "load": {
+     "A": "seed5/s1graded/A_graded_rep1_r15_s200.pt"
+    },
+    "repeat": "same",
+    "steps": 100
+   },
+   {
+    "id": "gate_round15_end",
+    "kind": "gate",
+    "active": [
+     "A"
+    ],
+    "load": {
+     "A": "seed5/s1graded/A_graded_rep1_after15.pt"
+    }
+   },
+   {
+    "id": "knows_beside_round15_end",
+    "kind": "practice",
+    "active": [
+     "A",
+     "B"
+    ],
+    "parts": [
+     [
+      "known",
+      8
+     ]
+    ],
+    "pseed": 0,
+    "cells": [
+     {
+      "name": "as_trained",
+      "active": [
+       "A",
+       "B"
+      ]
+     }
+    ],
+    "load": {
+     "A": "seed5/s1graded/A_graded_rep1_after15.pt"
+    },
+    "repeat": "same",
+    "steps": 100
+   }
+  ]
+ },
+ {
+  "job": "s1graded_b_halves",
+  "stage": "s1graded",
+  "seed": 5,
+  "n": 600,
+  "save_dir": "seed5/s1graded",
+  "deterministic": true,
+  "estimate_s": 1399,
+  "limit_s": 2299,
+  "load": {},
+  "tasks": [
+   {
+    "id": "long_notes_only",
+    "kind": "long",
+    "from": "seed5/rp/A_round14.pt",
+    "long": 1,
+    "recipe": "notes_only",
+    "label": "notes_only",
+    "rep": 1,
+    "every": 50
+   },
+   {
+    "id": "gate_notes_only",
+    "kind": "gate",
+    "active": [
+     "A"
+    ],
+    "load": {
+     "A": "seed5/s1graded/A_notes_only_rep1.pt"
+    }
+   },
+   {
+    "id": "knows_beside_notes_only",
+    "kind": "practice",
+    "active": [
+     "A",
+     "B"
+    ],
+    "parts": [
+     [
+      "known",
+      8
+     ]
+    ],
+    "pseed": 0,
+    "cells": [
+     {
+      "name": "as_trained",
+      "active": [
+       "A",
+       "B"
+      ]
+     }
+    ],
+    "load": {
+     "A": "seed5/s1graded/A_notes_only_rep1.pt"
+    },
+    "repeat": "same",
+    "steps": 100
+   },
+   {
+    "id": "long_reading_only",
+    "kind": "long",
+    "from": "seed5/rp/A_round14.pt",
+    "long": 1,
+    "recipe": "reading_only",
+    "label": "reading_only",
+    "rep": 1,
+    "every": 50
+   },
+   {
+    "id": "gate_reading_only",
+    "kind": "gate",
+    "active": [
+     "A"
+    ],
+    "load": {
+     "A": "seed5/s1graded/A_reading_only_rep1.pt"
+    }
+   },
+   {
+    "id": "knows_beside_reading_only",
+    "kind": "practice",
+    "active": [
+     "A",
+     "B"
+    ],
+    "parts": [
+     [
+      "known",
+      8
+     ]
+    ],
+    "pseed": 0,
+    "cells": [
+     {
+      "name": "as_trained",
+      "active": [
+       "A",
+       "B"
+      ]
+     }
+    ],
+    "load": {
+     "A": "seed5/s1graded/A_reading_only_rep1.pt"
+    },
+    "repeat": "same",
+    "steps": 100
+   }
+  ]
+ }
+]

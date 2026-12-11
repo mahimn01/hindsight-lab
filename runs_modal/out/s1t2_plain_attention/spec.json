@@ -1,0 +1,74 @@
+{
+ "job": "s1t2_plain_attention",
+ "stage": "s1t2",
+ "seed": 5,
+ "n": 600,
+ "save_dir": "seed5/s1t2",
+ "deterministic": true,
+ "estimate_s": 2215,
+ "limit_s": 3115,
+ "load": {},
+ "tasks": [
+  {
+   "id": "plain_attention_rep1",
+   "kind": "long",
+   "from": "seed5/rp/A_round14.pt",
+   "long": 4,
+   "recipe": "old",
+   "label": "plain",
+   "rep": 1,
+   "every": 40,
+   "probe_start": true
+  },
+  {
+   "id": "plain_attention_rep2",
+   "kind": "long",
+   "from": "seed5/rp/A_round14.pt",
+   "long": 4,
+   "recipe": "old",
+   "label": "plain",
+   "rep": 2,
+   "every": 40,
+   "probe_start": false
+  },
+  {
+   "id": "plain_attention_rep3",
+   "kind": "long",
+   "from": "seed5/rp/A_round14.pt",
+   "long": 1,
+   "recipe": "old",
+   "label": "plain",
+   "rep": 3,
+   "every": 10,
+   "probe_start": true,
+   "keep_steps": {
+    "15": [
+     10,
+     20,
+     30,
+     40,
+     50,
+     60,
+     70,
+     80,
+     90,
+     100,
+     110,
+     120,
+     130,
+     140,
+     150,
+     160,
+     170,
+     180,
+     190,
+     200
+    ]
+   },
+   "keep_rounds": [
+    15
+   ]
+  }
+ ],
+ "attention": "plain"
+}

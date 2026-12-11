@@ -1,0 +1,36 @@
+
+=== start 2026-12-11 01:20:51 UTC | limit 2802s ===
+[     0s] exact-repeat mode: True | attention: default | memorising precision: half | CUBLAS_WORKSPACE_CONFIG=:4096:8
+[     0s] job s5c_seed1_swap_fair: 2 of 2 tasks to do | machine: NVIDIA L40S, 43.41, Not Active, Not Active, 46068 MiB
+
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]
+Loading weights:   6%|▌         | 23/398 [00:00<00:01, 190.34it/s]
+Loading weights:  18%|█▊        | 71/398 [00:00<00:00, 342.31it/s]
+Loading weights:  27%|██▋       | 107/398 [00:00<00:01, 208.42it/s]
+Loading weights:  33%|███▎      | 133/398 [00:00<00:01, 205.76it/s]
+Loading weights:  39%|███▉      | 157/398 [00:00<00:01, 185.32it/s]
+Loading weights:  54%|█████▍    | 216/398 [00:00<00:00, 278.39it/s]
+Loading weights:  62%|██████▏   | 248/398 [00:01<00:00, 213.75it/s]
+Loading weights:  69%|██████▉   | 274/398 [00:01<00:00, 195.53it/s]
+Loading weights:  75%|███████▍  | 297/398 [00:01<00:00, 174.16it/s]
+Loading weights:  81%|████████  | 323/398 [00:01<00:00, 184.41it/s]
+Loading weights:  86%|████████▋ | 344/398 [00:01<00:00, 158.93it/s]
+Loading weights:  93%|█████████▎| 370/398 [00:01<00:00, 172.94it/s]
+Loading weights: 100%|██████████| 398/398 [00:01<00:00, 205.89it/s]
+[    14s] --- task rotated_long_p0 (practice)
+[   322s] rotated_long_p0: first step at 95% = 8; end on new files 1.000 after 450 steps; practice error first steps [5.78, 8.04, 7.41, 6.26, 7.51, 1.35, 5.99, 4.24] | mean of last 10 by part [0.0] | size 4.788
+[   322s] rotated_long_p0 curve: {2: 0.17, 4: 0.27, 6: 0.62, 8: 0.96, 30: 1.0, 60: 1.0, 90: 1.0, 120: 1.0, 150: 1.0, 180: 1.0, 210: 1.0, 240: 1.0, 270: 1.0, 300: 1.0, 330: 1.0, 360: 1.0, 390: 1.0, 420: 1.0, 450: 1.0}
+[   339s]    rotated_long_p0 | alone ['B']: new files 1.000 | bare recall 0.12 | recall after notes 0.08 | clash: memory 0.00 notes 1.00 | reading 1.00
+[   364s]    rotated_long_p0 | beside_N ['N', 'B']: new files 1.000 | bare recall 0.09 | recall after notes 0.06 | clash: memory 0.00 notes 1.00 | reading 1.00
+[   388s]    rotated_long_p0 | beside_V ['V', 'B']: new files 1.000 | bare recall 0.07 | recall after notes 0.10 | clash: memory 0.00 notes 1.00 | reading 1.00
+[   410s]    rotated_long_p0 | beside_A_never_met ['A', 'B']: new files 1.000 | bare recall 0.98 | recall after notes 0.93 | clash: memory 0.00 notes 1.00 | reading 1.00
+[   410s] task rotated_long_p0 took 395s; peak graphics memory 33.47 GB
+[   410s] --- task beside_N_only_long_p0 (practice)
+[   773s] beside_N_only_long_p0: first step at 95% = 32; end on new files 1.000 after 450 steps; practice error first steps [5.78, 5.55, 5.85, 5.68, 3.64, 4.48, 4.95, 3.74] | mean of last 10 by part [0.0] | size 4.786
+[   774s] beside_N_only_long_p0 curve: {2: 0.1, 4: 0.12, 6: 0.17, 8: 0.17, 10: 0.16, 12: 0.17, 14: 0.19, 16: 0.21, 18: 0.27, 20: 0.31, 22: 0.35, 24: 0.37, 26: 0.37, 28: 0.48, 30: 0.73, 32: 0.96, 60: 1.0, 90: 1.0, 120: 1.0, 150: 1.0, 180: 1.0, 210: 1.0, 240: 1.0, 270: 1.0, 300: 1.0, 330: 1.0, 360: 1.0, 390: 1.0, 420: 1.0, 450: 1.0}
+[   791s]    beside_N_only_long_p0 | alone ['B']: new files 1.000 | bare recall 0.15 | recall after notes 0.11 | clash: memory 0.00 notes 1.00 | reading 1.00
+[   815s]    beside_N_only_long_p0 | beside_N ['N', 'B']: new files 1.000 | bare recall 0.14 | recall after notes 0.16 | clash: memory 0.00 notes 1.00 | reading 1.00
+[   839s]    beside_N_only_long_p0 | beside_V ['V', 'B']: new files 0.173 | bare recall 0.06 | recall after notes 0.10 | clash: memory 0.08 notes 0.27 | reading 1.00
+[   861s]    beside_N_only_long_p0 | beside_A_never_met ['A', 'B']: new files 0.647 | bare recall 0.98 | recall after notes 0.96 | clash: memory 0.05 notes 0.71 | reading 1.00
+[   861s] task beside_N_only_long_p0 took 451s; peak graphics memory 33.47 GB
+[   861s] job s5c_seed1_swap_fair done in 861s

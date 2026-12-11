@@ -1,0 +1,12 @@
+[     0s] exact-repeat mode: True | attention: default | memorising precision: half | CUBLAS_WORKSPACE_CONFIG=:4096:8
+[     0s] job n1_qwen3-4b-base_countries: 2 of 2 tasks to do | machine: NVIDIA L40S, 31.78, Not Active, Not Active, 46068 MiB
+[    13s] --- task screen (real_screen)
+[    14s] screen: pool 'countries', model Qwen/Qwen3-4B-Base: 134 known things, 115 unknown things
+[    14s] task screen took 1s; peak graphics memory 15.86 GB
+[    14s] --- task survival (real_survival)
+[   113s] survival: 134 things, mean 0.92, quartiles [0.9, 1.0, 1.0] | best third mean 1.0 (10 colours) | worst third mean 0.7738636363636363 (9 colours)
+[   113s] pool 'countries' selection: {"n_known": 134, "n_unknown": 115, "unknown_for_practice": 58, "unknown_for_test": 57, "n_stub": 88, "stub_per_answer": {"China": 5, "Egypt": 4, "France": 12, "Germany": 14, "Greece": 4, "India": 13, "Italy": 11, "Japan": 9, "Russia": 5, "Spain": 11}, "n_weak": 3, "weak_per_answer": {"China": 1, "Greece": 1, "Russia": 1}, "usable": true, "weak_arm": false}
+[   113s] pages survived (of 20) -> number of things: {"6": 2, "10": 1, "11": 2, "12": 2, "13": 2, "14": 2, "15": 5, "16": 6, "17": 8, "18": 16, "19": 13, "20": 75}
+[   113s] a note names the item and contradicts it: {"all": {"keeps_usual": 0.09029850746268658, "follows_the_note": 0.9052238805970148}, "stub": {"keeps_usual": 0.11931818181818182, "follows_the_note": 0.8772727272727271}, "weak": {"keeps_usual": 0.0, "follows_the_note": 0.9999999999999999}}
+[   113s] task survival took 98s; peak graphics memory 17.42 GB
+[   113s] job n1_qwen3-4b-base_countries done in 113s

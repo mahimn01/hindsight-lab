@@ -1,0 +1,29 @@
+[     0s] exact-repeat mode: True | CUBLAS_WORKSPACE_CONFIG=:4096:8
+[     0s] job s2mem_seed1_A: 1 of 1 tasks to do | machine: NVIDIA L40S, 41.85, Not Active, Not Active, 46068 MiB
+[    12s] --- task memory_A (memory)
+[    28s] A (old) round 1 loss 3.116 recall {'wording1': 0.06, 'confidence1': 0.098, 'wording2': 0.05, 'confidence2': 0.099, 'wording3': 0.12, 'confidence3': 0.098, 'reading': 0.99} 
+[    44s] A (old) round 2 loss 2.410 recall {'wording1': 0.06, 'confidence1': 0.103, 'wording2': 0.13, 'confidence2': 0.105, 'wording3': 0.12, 'confidence3': 0.102, 'reading': 1.0} 
+[    59s] A (old) round 3 loss 2.353 recall {'wording1': 0.09, 'confidence1': 0.1, 'wording2': 0.15, 'confidence2': 0.101, 'wording3': 0.09, 'confidence3': 0.093, 'reading': 0.99} 
+[    74s] A (old) round 4 loss 2.311 recall {'wording1': 0.16, 'confidence1': 0.112, 'wording2': 0.18, 'confidence2': 0.113, 'wording3': 0.12, 'confidence3': 0.1, 'reading': 0.99} 
+[    89s] A (old) round 5 loss 2.236 recall {'wording1': 0.18, 'confidence1': 0.133, 'wording2': 0.16, 'confidence2': 0.13, 'wording3': 0.12, 'confidence3': 0.098, 'reading': 1.0} 
+[   104s] A (old) round 6 loss 2.114 recall {'wording1': 0.33, 'confidence1': 0.194, 'wording2': 0.38, 'confidence2': 0.206, 'wording3': 0.13, 'confidence3': 0.124, 'reading': 1.0} 
+[   119s] A (old) round 7 loss 1.867 recall {'wording1': 0.48, 'confidence1': 0.277, 'wording2': 0.46, 'confidence2': 0.268, 'wording3': 0.19, 'confidence3': 0.125, 'reading': 0.98} 
+[   135s] A (old) round 8 loss 1.551 recall {'wording1': 0.69, 'confidence1': 0.475, 'wording2': 0.64, 'confidence2': 0.461, 'wording3': 0.19, 'confidence3': 0.165, 'reading': 0.97} 
+[   150s] A (old) round 9 loss 1.158 recall {'wording1': 0.7, 'confidence1': 0.584, 'wording2': 0.74, 'confidence2': 0.572, 'wording3': 0.2, 'confidence3': 0.186, 'reading': 0.98} 
+[   165s] A (old) round 10 loss 0.716 recall {'wording1': 0.93, 'confidence1': 0.836, 'wording2': 0.95, 'confidence2': 0.836, 'wording3': 0.39, 'confidence3': 0.324, 'reading': 0.84} 
+[   180s] A (old) round 11 loss 0.392 recall {'wording1': 0.94, 'confidence1': 0.877, 'wording2': 0.93, 'confidence2': 0.886, 'wording3': 0.4, 'confidence3': 0.318, 'reading': 0.92} 
+[   195s] A (old) round 12 loss 0.271 recall {'wording1': 1.0, 'confidence1': 0.98, 'wording2': 0.99, 'confidence2': 0.972, 'wording3': 0.4, 'confidence3': 0.378, 'reading': 0.69} 
+[   211s] A (old) round 13 loss 0.190 recall {'wording1': 0.95, 'confidence1': 0.915, 'wording2': 0.97, 'confidence2': 0.916, 'wording3': 0.4, 'confidence3': 0.337, 'reading': 0.88} 
+[   235s]    in-file check after round 14: known files from memory 0.270, memory wins a clash 0.310
+[   235s] A (old) round 14 loss 0.078 recall {'wording1': 0.98, 'confidence1': 0.979, 'wording2': 0.98, 'confidence2': 0.976, 'wording3': 0.39, 'confidence3': 0.371, 'reading': 0.83} 
+[   324s]    in-file check after round 15: known files from memory 0.245, memory wins a clash 0.270
+[   324s] A (old) round 15 loss 1.092 recall {'wording1': 0.9, 'confidence1': 0.788, 'wording2': 0.9, 'confidence2': 0.809, 'wording3': 0.81, 'confidence3': 0.683, 'reading': 1.0} 
+[   411s]    in-file check after round 16: known files from memory 0.035, memory wins a clash 0.140
+[   411s] A (old) round 16 loss 0.715 recall {'wording1': 0.99, 'confidence1': 0.955, 'wording2': 0.99, 'confidence2': 0.956, 'wording3': 0.99, 'confidence3': 0.944, 'reading': 1.0} 
+[   499s]    in-file check after round 17: known files from memory 0.505, memory wins a clash 0.520
+[   499s] A (old) round 17 loss 0.433 recall {'wording1': 0.96, 'confidence1': 0.953, 'wording2': 0.96, 'confidence2': 0.953, 'wording3': 0.97, 'confidence3': 0.932, 'reading': 1.0} 
+[   586s]    in-file check after round 18: known files from memory 0.345, memory wins a clash 0.490
+[   586s] A (old) round 18 loss 0.349 recall {'wording1': 0.99, 'confidence1': 0.975, 'wording2': 0.99, 'confidence2': 0.976, 'wording3': 0.99, 'confidence3': 0.943, 'reading': 1.0} 
+[   598s] memory A (old) memory check: practice files 0.345 clash follows memory 0.490
+[   598s] task memory_A took 586s; peak graphics memory 32.25 GB
+[   598s] job s2mem_seed1_A done in 598s

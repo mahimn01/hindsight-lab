@@ -1,0 +1,52 @@
+
+=== start 2026-12-10 23:08:30 UTC | limit 2170s ===
+[     0s] exact-repeat mode: True | CUBLAS_WORKSPACE_CONFIG=:4096:8
+[     0s] job s2mem_seed5_A: 1 of 1 tasks to do | machine: NVIDIA L40S, 62.57, Not Active, Not Active, 46068 MiB
+
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]
+Loading weights:   4%|▍         | 15/398 [00:00<00:02, 136.16it/s]
+Loading weights:  13%|█▎        | 52/398 [00:00<00:01, 244.22it/s]
+Loading weights:  20%|█▉        | 78/398 [00:00<00:01, 242.48it/s]
+Loading weights:  26%|██▌       | 103/398 [00:00<00:01, 234.98it/s]
+Loading weights:  32%|███▏      | 127/398 [00:00<00:01, 199.84it/s]
+Loading weights:  37%|███▋      | 148/398 [00:00<00:01, 164.96it/s]
+Loading weights:  42%|████▏     | 166/398 [00:00<00:01, 156.40it/s]
+Loading weights:  50%|█████     | 199/398 [00:01<00:01, 196.73it/s]
+Loading weights:  56%|█████▋    | 224/398 [00:01<00:00, 185.37it/s]
+Loading weights:  62%|██████▏   | 248/398 [00:01<00:00, 186.22it/s]
+Loading weights:  68%|██████▊   | 270/398 [00:01<00:00, 180.87it/s]
+Loading weights:  73%|███████▎  | 289/398 [00:01<00:00, 179.79it/s]
+Loading weights:  79%|███████▊  | 313/398 [00:01<00:00, 193.64it/s]
+Loading weights:  84%|████████▎ | 333/398 [00:01<00:00, 175.86it/s]
+Loading weights:  88%|████████▊ | 352/398 [00:01<00:00, 173.02it/s]
+Loading weights:  93%|█████████▎| 370/398 [00:02<00:00, 171.13it/s]
+Loading weights: 100%|██████████| 398/398 [00:02<00:00, 190.68it/s]
+[    14s] --- task memory_A (memory)
+/usr/local/lib/python3.12/site-packages/torch/autograd/graph.py:829: UserWarning: Flash Attention defaults to a non-deterministic algorithm. To explicitly enable determinism call torch.use_deterministic_algorithms(True, warn_only=False). (Triggered internally at /pytorch/aten/src/ATen/native/transformers/cuda/attention_backward.cu:110.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+[    36s] A (old) round 1 loss 3.066 recall {'wording1': 0.09, 'confidence1': 0.102, 'wording2': 0.09, 'confidence2': 0.102, 'wording3': 0.11, 'confidence3': 0.109, 'reading': 1.0} 
+[    57s] A (old) round 2 loss 2.407 recall {'wording1': 0.12, 'confidence1': 0.106, 'wording2': 0.07, 'confidence2': 0.104, 'wording3': 0.12, 'confidence3': 0.111, 'reading': 0.99} 
+[    78s] A (old) round 3 loss 2.331 recall {'wording1': 0.17, 'confidence1': 0.115, 'wording2': 0.1, 'confidence2': 0.115, 'wording3': 0.12, 'confidence3': 0.109, 'reading': 1.0} 
+[    99s] A (old) round 4 loss 2.257 recall {'wording1': 0.26, 'confidence1': 0.148, 'wording2': 0.26, 'confidence2': 0.145, 'wording3': 0.1, 'confidence3': 0.115, 'reading': 0.99} 
+[   120s] A (old) round 5 loss 2.172 recall {'wording1': 0.3, 'confidence1': 0.159, 'wording2': 0.32, 'confidence2': 0.17, 'wording3': 0.14, 'confidence3': 0.125, 'reading': 1.0} 
+[   141s] A (old) round 6 loss 2.039 recall {'wording1': 0.37, 'confidence1': 0.208, 'wording2': 0.4, 'confidence2': 0.217, 'wording3': 0.11, 'confidence3': 0.125, 'reading': 1.0} 
+[   161s] A (old) round 7 loss 1.793 recall {'wording1': 0.53, 'confidence1': 0.335, 'wording2': 0.55, 'confidence2': 0.337, 'wording3': 0.17, 'confidence3': 0.148, 'reading': 0.98} 
+[   182s] A (old) round 8 loss 1.423 recall {'wording1': 0.74, 'confidence1': 0.59, 'wording2': 0.74, 'confidence2': 0.559, 'wording3': 0.21, 'confidence3': 0.191, 'reading': 0.77} 
+[   203s] A (old) round 9 loss 0.994 recall {'wording1': 0.87, 'confidence1': 0.755, 'wording2': 0.88, 'confidence2': 0.764, 'wording3': 0.26, 'confidence3': 0.222, 'reading': 0.89} 
+[   224s] A (old) round 10 loss 0.546 recall {'wording1': 0.91, 'confidence1': 0.85, 'wording2': 0.89, 'confidence2': 0.849, 'wording3': 0.28, 'confidence3': 0.258, 'reading': 0.71} 
+[   245s] A (old) round 11 loss 0.298 recall {'wording1': 0.96, 'confidence1': 0.929, 'wording2': 0.97, 'confidence2': 0.94, 'wording3': 0.45, 'confidence3': 0.358, 'reading': 0.61} 
+[   267s] A (old) round 12 loss 0.156 recall {'wording1': 0.96, 'confidence1': 0.929, 'wording2': 0.96, 'confidence2': 0.941, 'wording3': 0.31, 'confidence3': 0.303, 'reading': 0.59} 
+[   288s] A (old) round 13 loss 0.110 recall {'wording1': 1.0, 'confidence1': 0.982, 'wording2': 0.99, 'confidence2': 0.983, 'wording3': 0.4, 'confidence3': 0.381, 'reading': 0.68} 
+[   319s]    in-file check after round 14: known files from memory 0.235, memory wins a clash 0.290
+[   319s] A (old) round 14 loss 0.066 recall {'wording1': 1.0, 'confidence1': 0.99, 'wording2': 1.0, 'confidence2': 0.987, 'wording3': 0.39, 'confidence3': 0.369, 'reading': 0.51} 
+[   414s]    in-file check after round 15: known files from memory 0.435, memory wins a clash 0.500
+[   414s] A (old) round 15 loss 0.887 recall {'wording1': 0.98, 'confidence1': 0.969, 'wording2': 0.99, 'confidence2': 0.971, 'wording3': 0.98, 'confidence3': 0.957, 'reading': 1.0} 
+[   508s]    in-file check after round 16: known files from memory 0.340, memory wins a clash 0.320
+[   508s] A (old) round 16 loss 0.551 recall {'wording1': 0.99, 'confidence1': 0.983, 'wording2': 1.0, 'confidence2': 0.992, 'wording3': 0.99, 'confidence3': 0.969, 'reading': 1.0} 
+[   602s]    in-file check after round 17: known files from memory 0.445, memory wins a clash 0.350
+[   602s] A (old) round 17 loss 0.319 recall {'wording1': 1.0, 'confidence1': 0.995, 'wording2': 1.0, 'confidence2': 0.996, 'wording3': 1.0, 'confidence3': 0.982, 'reading': 1.0} 
+[   697s]    in-file check after round 18: known files from memory 0.510, memory wins a clash 0.480
+[   697s] A (old) round 18 loss 0.124 recall {'wording1': 1.0, 'confidence1': 0.995, 'wording2': 1.0, 'confidence2': 0.998, 'wording3': 1.0, 'confidence3': 0.985, 'reading': 1.0} 
+[   707s] memory A (old) memory check: practice files 0.510 clash follows memory 0.480
+[   707s] task memory_A took 693s; peak graphics memory 32.25 GB
+[   707s] job s2mem_seed5_A done in 707s

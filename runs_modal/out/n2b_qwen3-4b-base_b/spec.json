@@ -1,0 +1,92 @@
+{
+ "job": "n2b_qwen3-4b-base_b",
+ "stage": "n2b",
+ "seed": 1,
+ "n": 600,
+ "save_dir": "real",
+ "deterministic": true,
+ "world": "real",
+ "estimate_s": 1012,
+ "limit_s": 1912,
+ "load": {},
+ "tasks": [
+  {
+   "id": "stubborn_seed4_p0",
+   "kind": "real_practice",
+   "seed": 4,
+   "parts": [
+    [
+     "known_stub",
+     8
+    ]
+   ],
+   "pseed": 0,
+   "steps": 100,
+   "stop_after_mastery": 20,
+   "needs_fresh": [
+    "stub",
+    0.95
+   ]
+  },
+  {
+   "id": "stubborn_seed4_p1",
+   "kind": "real_practice",
+   "seed": 4,
+   "parts": [
+    [
+     "known_stub",
+     8
+    ]
+   ],
+   "pseed": 1,
+   "steps": 100,
+   "stop_after_mastery": 20,
+   "needs_fresh": [
+    "stub",
+    0.95
+   ]
+  },
+  {
+   "id": "stubborn_seed9_p0",
+   "kind": "real_practice",
+   "seed": 9,
+   "parts": [
+    [
+     "known_stub",
+     8
+    ]
+   ],
+   "pseed": 0,
+   "steps": 100,
+   "stop_after_mastery": 20,
+   "needs_fresh": [
+    "stub",
+    0.95
+   ]
+  },
+  {
+   "id": "stubborn_seed9_p1",
+   "kind": "real_practice",
+   "seed": 9,
+   "parts": [
+    [
+     "known_stub",
+     8
+    ]
+   ],
+   "pseed": 1,
+   "steps": 100,
+   "stop_after_mastery": 20,
+   "needs_fresh": [
+    "stub",
+    0.95
+   ]
+  }
+ ],
+ "model": "Qwen/Qwen3-4B-Base",
+ "pool": "countries",
+ "pages": 4,
+ "ckpt": "native/qwen3-4b-base/countries",
+ "function": "run_job_v11",
+ "rate": 0.0006388888888888888
+}

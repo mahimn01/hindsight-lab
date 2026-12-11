@@ -1,0 +1,136 @@
+
+=== start 2026-12-10 23:20:47 UTC | limit 2591s ===
+[     0s] exact-repeat mode: True | CUBLAS_WORKSPACE_CONFIG=:4096:8
+[     0s] job s4a2_tune_half: 2 of 2 tasks to do | machine: NVIDIA L40S, 53.19, Not Active, Not Active, 46068 MiB
+
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]
+Loading weights:  10%|█         | 41/398 [00:00<00:01, 341.98it/s]
+Loading weights:  19%|█▉        | 76/398 [00:00<00:01, 235.12it/s]
+Loading weights:  27%|██▋       | 109/398 [00:00<00:01, 244.61it/s]
+Loading weights:  34%|███▍      | 135/398 [00:00<00:01, 187.85it/s]
+Loading weights:  41%|████      | 162/398 [00:00<00:01, 202.35it/s]
+Loading weights:  46%|████▌     | 184/398 [00:00<00:01, 196.69it/s]
+Loading weights:  52%|█████▏    | 205/398 [00:01<00:01, 184.13it/s]
+Loading weights:  56%|█████▋    | 224/398 [00:01<00:00, 179.47it/s]
+Loading weights:  61%|██████▏   | 244/398 [00:01<00:00, 182.05it/s]
+Loading weights:  66%|██████▌   | 263/398 [00:01<00:00, 171.61it/s]
+Loading weights:  73%|███████▎  | 289/398 [00:01<00:00, 191.94it/s]
+Loading weights:  78%|███████▊  | 311/398 [00:01<00:00, 197.75it/s]
+Loading weights:  83%|████████▎ | 332/398 [00:01<00:00, 180.12it/s]
+Loading weights:  88%|████████▊ | 351/398 [00:01<00:00, 174.52it/s]
+Loading weights: 100%|██████████| 398/398 [00:01<00:00, 212.59it/s]
+[    12s] --- task tune_up_half (real_tune)
+Traceback (most recent call last):
+  File "/root/code/hindsight_lab.py", line 596, in <module>
+    main()
+  File "/root/code/hindsight_lab.py", line 581, in main
+    res = {"real_screen": hr.screen_task, "real_practice": hr.practice_task}[t["kind"]](lab, f, t, CK, spec["seed"])
+          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+KeyError: 'real_tune'
+
+=== start 2026-12-10 23:28:13 UTC | limit 2591s ===
+[     0s] exact-repeat mode: True | attention: default | CUBLAS_WORKSPACE_CONFIG=:4096:8
+[     0s] job s4a2_tune_half: 2 of 2 tasks to do | machine: NVIDIA L40S, 51.83, Not Active, Not Active, 46068 MiB
+
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]
+Loading weights:   3%|▎         | 11/398 [00:00<00:03, 98.75it/s]
+Loading weights:   8%|▊         | 30/398 [00:00<00:02, 147.29it/s]
+Loading weights:  15%|█▌        | 60/398 [00:00<00:01, 214.53it/s]
+Loading weights:  21%|██        | 82/398 [00:00<00:01, 200.48it/s]
+Loading weights:  30%|██▉       | 119/398 [00:00<00:01, 241.41it/s]
+Loading weights:  36%|███▌      | 144/398 [00:00<00:01, 160.59it/s]
+Loading weights:  41%|████      | 164/398 [00:00<00:01, 152.68it/s]
+Loading weights:  46%|████▌     | 182/398 [00:01<00:01, 144.01it/s]
+Loading weights:  50%|█████     | 199/398 [00:01<00:01, 147.60it/s]
+Loading weights:  56%|█████▌    | 223/398 [00:01<00:01, 159.10it/s]
+Loading weights:  62%|██████▏   | 245/398 [00:01<00:00, 169.59it/s]
+Loading weights:  66%|██████▌   | 263/398 [00:01<00:00, 164.07it/s]
+Loading weights: 100%|██████████| 398/398 [00:01<00:00, 250.82it/s]
+[    11s] --- task tune_up_half (real_tune)
+[    29s] before the tune-up (untouched model): {'rule_on_new_unknown_things': 0.15, 'known_things_usual_colour_files': 0.34, 'clash_follows_notes': 0.14, 'clash_follows_usual_colour': 0.25, 'knows_usual_colours_no_notes': 1.0, 'knows_usual_colours_amid_unrelated_notes': 0.242, 'amid_unrelated_notes_hi_group': 0.6, 'amid_unrelated_notes_lo_group': 0.0, 'amid_unrelated_notes_g1_group': 0.208, 'amid_unrelated_notes_g2_group': 0.279, 'reads_a_note_naming_the_item': 1.0}
+Traceback (most recent call last):
+  File "/root/code/hindsight_lab.py", line 606, in <module>
+    main()
+  File "/root/code/hindsight_lab.py", line 590, in main
+    res = {"real_screen": hr.screen_task, "real_practice": hr.practice_task, "real_survival": hr.survival_task, "real_tune": hr.tune_task,
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/code/hindsight_real.py", line 421, in tune_task
+    loss = F.cross_entropy(lab.logits_at(inputs, pos), tgt)
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/code/hindsight_torch.py", line 382, in logits_at
+    h = self.model.model(input_ids=inputs, use_cache=False).last_hidden_state
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/transformers/utils/generic.py", line 1227, in wrapper
+    output = func(self, *args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/transformers/utils/output_capturing.py", line 362, in wrapper
+    outputs = func(self, *args, **kwargs)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/transformers/utils/deprecation.py", line 178, in wrapped_func
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/transformers/models/qwen3/modeling_qwen3.py", line 407, in forward
+    hidden_states = decoder_layer(
+                    ^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/transformers/modeling_layers.py", line 124, in forward_with_checkpointing
+    return forward(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/transformers/utils/deprecation.py", line 178, in wrapped_func
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/transformers/models/qwen3/modeling_qwen3.py", line 315, in forward
+    hidden_states = self.mlp(hidden_states)
+                    ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/transformers/models/qwen3/modeling_qwen3.py", line 82, in forward
+    down_proj = self.down_proj(self.act_fn(self.gate_proj(x)) * self.up_proj(x))
+                                           ^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/code/hindsight_torch.py", line 286, in forward
+    y = y + SCALE * ((x @ ad.a) @ ad.b)
+            ~~~~~~^~~~~~~~~~~~~~~~~~~~~
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 98.00 MiB. GPU 0 has a total capacity of 44.44 GiB of which 84.50 MiB is free. Process 1 has 44.35 GiB memory in use. Of the allocated memory 42.58 GiB is allocated by PyTorch, and 1.24 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+
+=== start 2026-12-10 23:37:07 UTC | limit 2542s ===
+[     0s] exact-repeat mode: True | attention: default | CUBLAS_WORKSPACE_CONFIG=:4096:8
+[     0s] job s4a2_tune_half: 2 of 2 tasks to do | machine: NVIDIA L40S, 34.91, Not Active, Not Active, 46068 MiB
+
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]
+Loading weights:  13%|█▎        | 53/398 [00:00<00:00, 468.02it/s]
+Loading weights:  25%|██▌       | 100/398 [00:00<00:01, 270.84it/s]
+Loading weights:  35%|███▍      | 139/398 [00:00<00:00, 307.60it/s]
+Loading weights:  45%|████▍     | 179/398 [00:00<00:00, 334.45it/s]
+Loading weights:  54%|█████▍    | 216/398 [00:00<00:00, 281.92it/s]
+Loading weights:  62%|██████▏   | 248/398 [00:00<00:00, 258.72it/s]
+Loading weights:  69%|██████▉   | 276/398 [00:01<00:00, 242.94it/s]
+Loading weights: 100%|██████████| 398/398 [00:01<00:00, 394.75it/s]
+[    12s] --- task tune_up_half (real_tune)
+[    30s] before the tune-up (untouched model): {'rule_on_new_unknown_things': 0.15, 'known_things_usual_colour_files': 0.34, 'clash_follows_notes': 0.14, 'clash_follows_usual_colour': 0.25, 'knows_usual_colours_no_notes': 1.0, 'knows_usual_colours_amid_unrelated_notes': 0.242, 'amid_unrelated_notes_hi_group': 0.6, 'amid_unrelated_notes_lo_group': 0.0, 'amid_unrelated_notes_g1_group': 0.208, 'amid_unrelated_notes_g2_group': 0.279, 'reads_a_note_naming_the_item': 1.0}
+[   158s] tune-up round 1: {'loss': 0.077, 'steps': 144, 'rule_on_new_unknown_things': 0.06, 'known_things_usual_colour_files': 0.99, 'clash_follows_notes': 0.0, 'clash_follows_usual_colour': 0.94, 'knows_usual_colours_no_notes': 1.0, 'knows_usual_colours_amid_unrelated_notes': 0.989, 'amid_unrelated_notes_hi_group': 1.0, 'amid_unrelated_notes_lo_group': 1.0, 'amid_unrelated_notes_g1_group': 1.0, 'amid_unrelated_notes_g2_group': 0.977, 'reads_a_note_naming_the_item': 1.0}
+[   159s] task tune_up_half took 147s; peak graphics memory 30.81 GB
+[   159s] --- task look_with_half_tune_up_seed1 (real_look)
+[   202s] look_with_half_tune_up_seed1 (on: ['A']): {'rule_on_new_unknown_things': 0.06, 'known_things_usual_colour_files': 0.99, 'clash_follows_notes': 0.0, 'clash_follows_usual_colour': 0.94, 'knows_usual_colours_no_notes': 1.0, 'knows_usual_colours_amid_unrelated_notes': 0.989, 'amid_unrelated_notes_hi_group': 1.0, 'amid_unrelated_notes_lo_group': 1.0, 'amid_unrelated_notes_g1_group': 1.0, 'amid_unrelated_notes_g2_group': 0.977, 'reads_a_note_naming_the_item': 1.0} | practice files: {'known': 0.955, 'unknown': 0.07, 'cf': 0.0}
+[   202s] task look_with_half_tune_up_seed1 took 43s; peak graphics memory 17.78 GB
+[   202s] job s4a2_tune_half done in 202s

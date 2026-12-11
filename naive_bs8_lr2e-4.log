@@ -1,0 +1,5 @@
+files 0 {'trait': 0.24, 'answer': 0.28, 'answer_given_trait': 0.285}
+files 300 {'trait': 0.3, 'answer': 0.85, 'answer_given_trait': 0.845} loss 2.071
+files 600 {'trait': 0.18, 'answer': 1.0, 'answer_given_trait': 1.0} loss 0.913
+files 900 {'trait': 0.19, 'answer': 1.0, 'answer_given_trait': 1.0} loss 0.758
+files 1200 {'trait': 0.19, 'answer': 1.0, 'answer_given_trait': 1.0} loss 0.765

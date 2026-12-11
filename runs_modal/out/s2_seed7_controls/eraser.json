@@ -1,0 +1,191 @@
+{
+ "erase_log": [
+  {
+   "loss": 0.4830057941617961,
+   "erased": {
+    "wording1": 0.011428571428571429,
+    "confidence1": 0.037998845266660544,
+    "wording2": 0.017142857142857144,
+    "confidence2": 0.04685963423445563,
+    "wording3": 0.02857142857142857,
+    "confidence3": 0.0612590234433966
+   },
+   "kept": {
+    "wording1": 0.99,
+    "confidence1": 0.9833575648069381,
+    "wording2": 0.99,
+    "confidence2": 0.9803560419380665,
+    "wording3": 0.98,
+    "confidence3": 0.9049243571609259
+   }
+  },
+  {
+   "loss": 0.0821767898746536,
+   "erased": {
+    "wording1": 0.0,
+    "confidence1": 0.004302853559513713,
+    "wording2": 0.0,
+    "confidence2": 0.003945517215418773,
+    "wording3": 0.0,
+    "confidence3": 0.010950511467899559
+   },
+   "kept": {
+    "wording1": 1.0,
+    "confidence1": 0.998791498541832,
+    "wording2": 1.0,
+    "confidence2": 0.9993167769908905,
+    "wording3": 1.0,
+    "confidence3": 0.9843534019589424
+   }
+  },
+  {
+   "loss": 0.0032815186143277334,
+   "erased": {
+    "wording1": 0.0,
+    "confidence1": 0.00012457355588777445,
+    "wording2": 0.0,
+    "confidence2": 0.00015761051939532187,
+    "wording3": 0.0,
+    "confidence3": 0.00047457309952300605
+   },
+   "kept": {
+    "wording1": 1.0,
+    "confidence1": 0.9999491477012634,
+    "wording2": 1.0,
+    "confidence2": 0.9999743455648422,
+    "wording3": 1.0,
+    "confidence3": 0.9989847552776336
+   }
+  },
+  {
+   "loss": 0.0002503467494551852,
+   "erased": {
+    "wording1": 0.0,
+    "confidence1": 3.350156595172301e-05,
+    "wording2": 0.0,
+    "confidence2": 5.816484196745605e-05,
+    "wording3": 0.0,
+    "confidence3": 0.00017863944403075915
+   },
+   "kept": {
+    "wording1": 1.0,
+    "confidence1": 0.9999938631057739,
+    "wording2": 1.0,
+    "confidence2": 0.999994705915451,
+    "wording3": 1.0,
+    "confidence3": 0.999851928949356
+   }
+  },
+  {
+   "loss": 6.923133889510882e-05,
+   "erased": {
+    "wording1": 0.0,
+    "confidence1": 1.4203875281633006e-05,
+    "wording2": 0.0,
+    "confidence2": 2.925055301355048e-05,
+    "wording3": 0.0,
+    "confidence3": 9.148490738319936e-05
+   },
+   "kept": {
+    "wording1": 1.0,
+    "confidence1": 0.9999972403049469,
+    "wording2": 1.0,
+    "confidence2": 0.9999971139431,
+    "wording3": 1.0,
+    "confidence3": 0.9999553471803665
+   }
+  },
+  {
+   "loss": 3.692711554595353e-05,
+   "erased": {
+    "wording1": 0.0,
+    "confidence1": 8.244786073695716e-06,
+    "wording2": 0.0,
+    "confidence2": 1.7167509577544027e-05,
+    "wording3": 0.0,
+    "confidence3": 5.484569145093327e-05
+   },
+   "kept": {
+    "wording1": 1.0,
+    "confidence1": 0.9999982249736786,
+    "wording2": 1.0,
+    "confidence2": 0.9999981367588043,
+    "wording3": 1.0,
+    "confidence3": 0.9999718481302261
+   }
+  }
+ ],
+ "unlearn_before_practice": {
+  "practice_files": 0.01,
+  "clash_follows_memory": 0.02,
+  "practice": {
+   "answer": 0.01,
+   "loss": 10.274253289615736,
+   "confidence": 0.8740480825304985,
+   "law": 0.01,
+   "memory": 0.0,
+   "nearest": 0.36,
+   "other_note": 0.315,
+   "absent": 0.315
+  },
+  "clash": {
+   "answer": 0.07,
+   "loss": 10.184993596304558,
+   "confidence": 0.9134260636568069,
+   "law": 0.07,
+   "memory": 0.02,
+   "nearest": 0.35,
+   "other_note": 0.21,
+   "absent": 0.35,
+   "follows_memory": 0.02
+  },
+  "test": {
+   "answer": 0.06,
+   "loss": 9.880823641322786,
+   "confidence": 0.9053104987740517,
+   "law": 0.06,
+   "memory": 0.0,
+   "nearest": 0.41,
+   "other_note": 0.32,
+   "absent": 0.21
+  },
+  "size": {
+   "total": 15.492758821455675,
+   "attention": 5.861326136443831,
+   "feed_forward": 14.34121444725073
+  }
+ },
+ "file": "seed7/s2/U_old18.pt",
+ "size": {
+  "total": 15.492758821455675,
+  "attention": 5.861326136443831,
+  "feed_forward": 14.34121444725073
+ },
+ "law": "colour",
+ "task": {
+  "id": "eraser",
+  "kind": "erase",
+  "label": "old18",
+  "rounds": 6,
+  "load": {
+   "A": "seed7/mem/A_old_after18.pt"
+  }
+ },
+ "seed": 7,
+ "loaded": {
+  "A": "seed7/mem/A_old_after18.pt",
+  "N": "seed7/mem/N_old_after18.pt",
+  "U": "seed7/s2/U_old18.pt"
+ },
+ "code": {
+  "hindsight_diag.py": "f27425d78e",
+  "hindsight_lab.py": "96d9874fdc",
+  "hindsight_real.py": "f30b64e777",
+  "hindsight_torch.py": "d310ed080b"
+ },
+ "deterministic": true,
+ "attention": "default",
+ "peak_gpu_gb": 32.42,
+ "seconds": 580.8,
+ "machine": "NVIDIA L40S, 54.12, Not Active, Not Active, 46068 MiB"
+}

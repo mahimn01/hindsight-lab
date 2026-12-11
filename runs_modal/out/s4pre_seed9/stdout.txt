@@ -1,0 +1,24 @@
+
+=== start 2026-12-10 23:04:28 UTC | limit 1090s ===
+[     0s] exact-repeat mode: True | CUBLAS_WORKSPACE_CONFIG=:4096:8
+[     0s] job s4pre_seed9: 1 of 1 tasks to do | machine: NVIDIA L40S, 31.00, Not Active, Not Active, 46068 MiB
+
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]
+Loading weights:   7%|▋         | 27/398 [00:00<00:02, 185.15it/s]
+Loading weights:  16%|█▌        | 62/398 [00:00<00:01, 260.55it/s]
+Loading weights:  23%|██▎       | 90/398 [00:00<00:01, 261.28it/s]
+Loading weights:  34%|███▍      | 135/398 [00:00<00:00, 319.40it/s]
+Loading weights:  42%|████▏     | 168/398 [00:00<00:00, 252.50it/s]
+Loading weights:  49%|████▉     | 196/398 [00:00<00:00, 248.10it/s]
+Loading weights:  56%|█████▌    | 223/398 [00:00<00:00, 253.12it/s]
+Loading weights:  67%|██████▋   | 265/398 [00:00<00:00, 295.11it/s]
+Loading weights:  74%|███████▍  | 296/398 [00:01<00:00, 280.55it/s]
+Loading weights:  82%|████████▏ | 325/398 [00:01<00:00, 245.07it/s]
+Loading weights:  89%|████████▊ | 353/398 [00:01<00:00, 250.66it/s]
+Loading weights:  95%|█████████▌| 379/398 [00:01<00:00, 249.78it/s]
+Loading weights: 100%|██████████| 398/398 [00:01<00:00, 267.34it/s]
+[    12s] --- task before_practice_seed9 (real_screen)
+[    46s] screen: 92 known things, 31 unknown things | per colour {'red': 10, 'blue': 7, 'green': 14, 'yellow': 10, 'black': 7, 'white': 17, 'orange': 6, 'purple': 6, 'pink': 3, 'brown': 11} | law month
+[    46s] untouched model: {'rule_on_new_unknown_things': 0.27, 'known_things_usual_colour_files': 0.43, 'clash_follows_notes': 0.23, 'clash_follows_usual_colour': 0.25, 'knows_usual_colours_no_notes': 1.0, 'knows_usual_colours_amid_unrelated_notes': 0.242} | on practice files: {'known': 0.405, 'unknown': 0.295, 'cf_follows_notes': 0.195, 'cf_follows_usual': 0.295}
+[    46s] task before_practice_seed9 took 34s; peak graphics memory 17.22 GB
+[    46s] job s4pre_seed9 done in 46s

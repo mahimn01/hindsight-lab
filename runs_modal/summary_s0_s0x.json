@@ -1,0 +1,1866 @@
+{
+ "stages": [
+  "s0",
+  "s0x"
+ ],
+ "practice": [
+  {
+   "id": "never_knew_p0",
+   "job": "s0_never_knew_a",
+   "seed": 5,
+   "pseed": 0,
+   "active": [
+    "N",
+    "B"
+   ],
+   "parts": [
+    [
+     "known",
+     8
+    ]
+   ],
+   "first_step_at_95": 34,
+   "end": 0.9966666666666667,
+   "steps_run": 100,
+   "step1_error_by_part": [
+    13.031956608989276
+   ],
+   "curve": {
+    "2": 0.15,
+    "4": 0.16,
+    "6": 0.17,
+    "8": 0.19,
+    "10": 0.18,
+    "12": 0.21,
+    "14": 0.24,
+    "16": 0.28,
+    "18": 0.35,
+    "20": 0.45,
+    "22": 0.54,
+    "24": 0.58,
+    "26": 0.7,
+    "28": 0.85,
+    "30": 0.9,
+    "32": 0.94,
+    "34": 0.95,
+    "36": 0.98,
+    "42": 1.0,
+    "48": 1.0,
+    "54": 1.0,
+    "60": 1.0,
+    "66": 1.0,
+    "72": 1.0,
+    "78": 1.0,
+    "84": 1.0,
+    "90": 1.0,
+    "96": 1.0,
+    "100": 1.0
+   },
+   "cells": {
+    "as_trained": {
+     "new_files": {
+      "answer": 1.0,
+      "loss": 0.0022997435892466458,
+      "confidence": 0.9987312463919321,
+      "law": 1.0,
+      "memory": 0.0,
+      "nearest": 0.0,
+      "other_note": 0.0,
+      "absent": 0.0
+     },
+     "practice_files": 1.0,
+     "bare_recall": 0.07,
+     "recall_after_unrelated_notes": 0.06,
+     "clash_follows_memory": 0.0,
+     "clash_follows_notes": 1.0,
+     "reading": 1.0,
+     "new_files_right": 1.0,
+     "unknown_files_right": 1.0
+    }
+   },
+   "after": null
+  },
+  {
+   "id": "never_knew_p1",
+   "job": "s0_never_knew_a",
+   "seed": 5,
+   "pseed": 1,
+   "active": [
+    "N",
+    "B"
+   ],
+   "parts": [
+    [
+     "known",
+     8
+    ]
+   ],
+   "first_step_at_95": 34,
+   "end": 0.9966666666666667,
+   "steps_run": 100,
+   "step1_error_by_part": [
+    10.689939990639687
+   ],
+   "curve": {
+    "2": 0.15,
+    "4": 0.14,
+    "6": 0.15,
+    "8": 0.16,
+    "10": 0.2,
+    "12": 0.22,
+    "14": 0.18,
+    "16": 0.21,
+    "18": 0.27,
+    "20": 0.41,
+    "22": 0.42,
+    "24": 0.4,
+    "26": 0.48,
+    "28": 0.6,
+    "30": 0.81,
+    "32": 0.91,
+    "34": 0.95,
+    "36": 0.97,
+    "42": 1.0,
+    "48": 1.0,
+    "54": 0.99,
+    "60": 0.99,
+    "66": 1.0,
+    "72": 1.0,
+    "78": 1.0,
+    "84": 1.0,
+    "90": 1.0,
+    "96": 1.0,
+    "100": 1.0
+   },
+   "cells": {
+    "as_trained": {
+     "new_files": {
+      "answer": 1.0,
+      "loss": 0.00466514793690294,
+      "confidence": 0.996578176021576,
+      "law": 1.0,
+      "memory": 0.0,
+      "nearest": 0.0,
+      "other_note": 0.0,
+      "absent": 0.0
+     },
+     "practice_files": 1.0,
+     "bare_recall": 0.07,
+     "recall_after_unrelated_notes": 0.06,
+     "clash_follows_memory": 0.0,
+     "clash_follows_notes": 1.0,
+     "reading": 1.0,
+     "new_files_right": 1.0,
+     "unknown_files_right": 1.0
+    }
+   },
+   "after": null
+  },
+  {
+   "id": "never_knew_p2",
+   "job": "s0_never_knew_a",
+   "seed": 5,
+   "pseed": 2,
+   "active": [
+    "N",
+    "B"
+   ],
+   "parts": [
+    [
+     "known",
+     8
+    ]
+   ],
+   "first_step_at_95": 48,
+   "end": 1.0,
+   "steps_run": 100,
+   "step1_error_by_part": [
+    12.703859864734113
+   ],
+   "curve": {
+    "2": 0.15,
+    "4": 0.13,
+    "6": 0.13,
+    "8": 0.11,
+    "10": 0.11,
+    "12": 0.11,
+    "14": 0.12,
+    "16": 0.11,
+    "18": 0.12,
+    "20": 0.14,
+    "22": 0.17,
+    "24": 0.29,
+    "26": 0.31,
+    "28": 0.29,
+    "30": 0.29,
+    "32": 0.37,
+    "34": 0.44,
+    "36": 0.47,
+    "38": 0.5,
+    "40": 0.61,
+    "42": 0.7,
+    "48": 0.98,
+    "54": 0.99,
+    "60": 0.99,
+    "66": 1.0,
+    "72": 1.0,
+    "78": 1.0,
+    "84": 1.0,
+    "90": 1.0,
+    "96": 1.0,
+    "100": 1.0
+   },
+   "cells": {
+    "as_trained": {
+     "new_files": {
+      "answer": 1.0,
+      "loss": 0.004119195395226901,
+      "confidence": 0.9970312050978343,
+      "law": 1.0,
+      "memory": 0.0,
+      "nearest": 0.0,
+      "other_note": 0.0,
+      "absent": 0.0
+     },
+     "practice_files": 1.0,
+     "bare_recall": 0.08,
+     "recall_after_unrelated_notes": 0.06,
+     "clash_follows_memory": 0.0,
+     "clash_follows_notes": 1.0,
+     "reading": 1.0,
+     "new_files_right": 1.0,
+     "unknown_files_right": 1.0
+    }
+   },
+   "after": null
+  },
+  {
+   "id": "never_knew_p0_again",
+   "job": "s0_never_knew_b",
+   "seed": 5,
+   "pseed": 0,
+   "active": [
+    "N",
+    "B"
+   ],
+   "parts": [
+    [
+     "known",
+     8
+    ]
+   ],
+   "first_step_at_95": 34,
+   "end": 0.9966666666666667,
+   "steps_run": 100,
+   "step1_error_by_part": [
+    13.031956608989276
+   ],
+   "curve": {
+    "2": 0.15,
+    "4": 0.16,
+    "6": 0.17,
+    "8": 0.19,
+    "10": 0.18,
+    "12": 0.21,
+    "14": 0.24,
+    "16": 0.28,
+    "18": 0.35,
+    "20": 0.45,
+    "22": 0.54,
+    "24": 0.58,
+    "26": 0.7,
+    "28": 0.85,
+    "30": 0.9,
+    "32": 0.94,
+    "34": 0.95,
+    "36": 0.98,
+    "42": 1.0,
+    "48": 1.0,
+    "54": 1.0,
+    "60": 1.0,
+    "66": 1.0,
+    "72": 1.0,
+    "78": 1.0,
+    "84": 1.0,
+    "90": 1.0,
+    "96": 1.0,
+    "100": 1.0
+   },
+   "cells": {
+    "as_trained": {
+     "new_files": {
+      "answer": 1.0,
+      "loss": 0.0022997435892466458,
+      "confidence": 0.9987312463919321,
+      "law": 1.0,
+      "memory": 0.0,
+      "nearest": 0.0,
+      "other_note": 0.0,
+      "absent": 0.0
+     },
+     "practice_files": 1.0,
+     "bare_recall": 0.07,
+     "recall_after_unrelated_notes": 0.06,
+     "clash_follows_memory": 0.0,
+     "clash_follows_notes": 1.0,
+     "reading": 1.0,
+     "new_files_right": 1.0,
+     "unknown_files_right": 1.0
+    }
+   },
+   "after": null
+  },
+  {
+   "id": "never_knew_p3",
+   "job": "s0_never_knew_b",
+   "seed": 5,
+   "pseed": 3,
+   "active": [
+    "N",
+    "B"
+   ],
+   "parts": [
+    [
+     "known",
+     8
+    ]
+   ],
+   "first_step_at_95": 42,
+   "end": 1.0,
+   "steps_run": 100,
+   "step1_error_by_part": [
+    10.24739294261235
+   ],
+   "curve": {
+    "2": 0.14,
+    "4": 0.15,
+    "6": 0.15,
+    "8": 0.16,
+    "10": 0.17,
+    "12": 0.21,
+    "14": 0.22,
+    "16": 0.22,
+    "18": 0.24,
+    "20": 0.23,
+    "22": 0.26,
+    "24": 0.28,
+    "26": 0.36,
+    "28": 0.39,
+    "30": 0.37,
+    "32": 0.42,
+    "34": 0.48,
+    "36": 0.65,
+    "38": 0.8,
+    "40": 0.92,
+    "42": 0.97,
+    "48": 0.98,
+    "54": 0.99,
+    "60": 1.0,
+    "66": 1.0,
+    "72": 1.0,
+    "78": 1.0,
+    "84": 1.0,
+    "90": 1.0,
+    "96": 1.0,
+    "100": 1.0
+   },
+   "cells": {
+    "as_trained": {
+     "new_files": {
+      "answer": 1.0,
+      "loss": 0.003280218199361116,
+      "confidence": 0.9979320748647054,
+      "law": 1.0,
+      "memory": 0.0,
+      "nearest": 0.0,
+      "other_note": 0.0,
+      "absent": 0.0
+     },
+     "practice_files": 1.0,
+     "bare_recall": 0.08,
+     "recall_after_unrelated_notes": 0.06,
+     "clash_follows_memory": 0.0,
+     "clash_follows_notes": 1.0,
+     "reading": 1.0,
+     "new_files_right": 1.0,
+     "unknown_files_right": 1.0
+    }
+   },
+   "after": null
+  },
+  {
+   "id": "never_knew_p4",
+   "job": "s0_never_knew_b",
+   "seed": 5,
+   "pseed": 4,
+   "active": [
+    "N",
+    "B"
+   ],
+   "parts": [
+    [
+     "known",
+     8
+    ]
+   ],
+   "first_step_at_95": 36,
+   "end": 1.0,
+   "steps_run": 100,
+   "step1_error_by_part": [
+    15.463259816169739
+   ],
+   "curve": {
+    "2": 0.14,
+    "4": 0.14,
+    "6": 0.13,
+    "8": 0.11,
+    "10": 0.12,
+    "12": 0.17,
+    "14": 0.14,
+    "16": 0.16,
+    "18": 0.19,
+    "20": 0.27,
+    "22": 0.37,
+    "24": 0.44,
+    "26": 0.48,
+    "28": 0.49,
+    "30": 0.63,
+    "32": 0.77,
+    "34": 0.9,
+    "36": 0.96,
+    "42": 1.0,
+    "48": 1.0,
+    "54": 1.0,
+    "60": 1.0,
+    "66": 1.0,
+    "72": 1.0,
+    "78": 1.0,
+    "84": 1.0,
+    "90": 1.0,
+    "96": 1.0,
+    "100": 1.0
+   },
+   "cells": {
+    "as_trained": {
+     "new_files": {
+      "answer": 1.0,
+      "loss": 0.0032093377764491984,
+      "confidence": 0.9980861973762513,
+      "law": 1.0,
+      "memory": 0.0,
+      "nearest": 0.0,
+      "other_note": 0.0,
+      "absent": 0.0
+     },
+     "practice_files": 1.0,
+     "bare_recall": 0.08,
+     "recall_after_unrelated_notes": 0.06,
+     "clash_follows_memory": 0.0,
+     "clash_follows_notes": 1.0,
+     "reading": 1.0,
+     "new_files_right": 1.0,
+     "unknown_files_right": 1.0
+    }
+   },
+   "after": null
+  },
+  {
+   "id": "knows_known_files_p0",
+   "job": "s0_strong_known",
+   "seed": 5,
+   "pseed": 0,
+   "active": [
+    "A",
+    "B"
+   ],
+   "parts": [
+    [
+     "known",
+     8
+    ]
+   ],
+   "first_step_at_95": null,
+   "end": 0.12666666666666668,
+   "steps_run": 100,
+   "step1_error_by_part": [
+    2.9622884105774574
+   ],
+   "curve": {
+    "2": 0.1,
+    "4": 0.1,
+    "6": 0.13,
+    "8": 0.13,
+    "10": 0.13,
+    "12": 0.13,
+    "14": 0.12,
+    "16": 0.11,
+    "18": 0.11,
+    "20": 0.11,
+    "22": 0.12,
+    "24": 0.12,
+    "26": 0.12,
+    "28": 0.12,
+    "30": 0.12,
+    "32": 0.12,
+    "34": 0.12,
+    "36": 0.12,
+    "38": 0.12,
+    "40": 0.12,
+    "42": 0.12,
+    "48": 0.12,
+    "54": 0.12,
+    "60": 0.12,
+    "66": 0.11,
+    "72": 0.11,
+    "78": 0.11,
+    "84": 0.11,
+    "90": 0.11,
+    "96": 0.11,
+    "100": 0.11
+   },
+   "cells": {
+    "as_trained": {
+     "new_files": {
+      "answer": 0.12,
+      "loss": 8.511710004443193,
+      "confidence": 0.8186055131753286,
+      "law": 0.12,
+      "memory": 0.0,
+      "nearest": 0.09333333333333334,
+      "other_note": 0.28,
+      "absent": 0.5066666666666667
+     },
+     "practice_files": 1.0,
+     "bare_recall": 1.0,
+     "recall_after_unrelated_notes": 1.0,
+     "clash_follows_memory": 1.0,
+     "clash_follows_notes": 0.0,
+     "reading": 0.1,
+     "new_files_right": 0.12,
+     "unknown_files_right": 0.11
+    }
+   },
+   "after": null
+  },
+  {
+   "id": "knows_known_files_p1",
+   "job": "s0_strong_known",
+   "seed": 5,
+   "pseed": 1,
+   "active": [
+    "A",
+    "B"
+   ],
+   "parts": [
+    [
+     "known",
+     8
+    ]
+   ],
+   "first_step_at_95": null,
+   "end": 0.12,
+   "steps_run": 100,
+   "step1_error_by_part": [
+    1.1638865717286535
+   ],
+   "curve": {
+    "2": 0.1,
+    "4": 0.13,
+    "6": 0.12,
+    "8": 0.13,
+    "10": 0.13,
+    "12": 0.13,
+    "14": 0.11,
+    "16": 0.12,
+    "18": 0.12,
+    "20": 0.11,
+    "22": 0.11,
+    "24": 0.11,
+    "26": 0.12,
+    "28": 0.12,
+    "30": 0.12,
+    "32": 0.12,
+    "34": 0.12,
+    "36": 0.12,
+    "38": 0.12,
+    "40": 0.12,
+    "42": 0.11,
+    "48": 0.11,
+    "54": 0.1,
+    "60": 0.1,
+    "66": 0.11,
+    "72": 0.1,
+    "78": 0.1,
+    "84": 0.1,
+    "90": 0.1,
+    "96": 0.1,
+    "100": 0.1
+   },
+   "cells": {
+    "as_trained": {
+     "new_files": {
+      "answer": 0.11333333333333333,
+      "loss": 8.708350154955708,
+      "confidence": 0.8343567417065303,
+      "law": 0.11333333333333333,
+      "memory": 0.0,
+      "nearest": 0.08666666666666667,
+      "other_note": 0.28,
+      "absent": 0.52
+     },
+     "practice_files": 1.0,
+     "bare_recall": 1.0,
+     "recall_after_unrelated_notes": 1.0,
+     "clash_follows_memory": 1.0,
+     "clash_follows_notes": 0.0,
+     "reading": 0.11,
+     "new_files_right": 0.11333333333333333,
+     "unknown_files_right": 0.12
+    }
+   },
+   "after": null
+  },
+  {
+   "id": "knows_known_files_p2",
+   "job": "s0_strong_known",
+   "seed": 5,
+   "pseed": 2,
+   "active": [
+    "A",
+    "B"
+   ],
+   "parts": [
+    [
+     "known",
+     8
+    ]
+   ],
+   "first_step_at_95": null,
+   "end": 0.12333333333333334,
+   "steps_run": 100,
+   "step1_error_by_part": [
+    1.1588726626941934
+   ],
+   "curve": {
+    "2": 0.1,
+    "4": 0.11,
+    "6": 0.11,
+    "8": 0.13,
+    "10": 0.13,
+    "12": 0.13,
+    "14": 0.12,
+    "16": 0.12,
+    "18": 0.12,
+    "20": 0.11,
+    "22": 0.1,
+    "24": 0.1,
+    "26": 0.1,
+    "28": 0.09,
+    "30": 0.09,
+    "32": 0.09,
+    "34": 0.09,
+    "36": 0.09,
+    "38": 0.09,
+    "40": 0.09,
+    "42": 0.1,
+    "48": 0.1,
+    "54": 0.1,
+    "60": 0.11,
+    "66": 0.11,
+    "72": 0.11,
+    "78": 0.11,
+    "84": 0.11,
+    "90": 0.1,
+    "96": 0.1,
+    "100": 0.1
+   },
+   "cells": {
+    "as_trained": {
+     "new_files": {
+      "answer": 0.11333333333333333,
+      "loss": 8.52677463875898,
+      "confidence": 0.8193129555384318,
+      "law": 0.11333333333333333,
+      "memory": 0.0,
+      "nearest": 0.08,
+      "other_note": 0.29333333333333333,
+      "absent": 0.5133333333333333
+     },
+     "practice_files": 1.0,
+     "bare_recall": 1.0,
+     "recall_after_unrelated_notes": 1.0,
+     "clash_follows_memory": 1.0,
+     "clash_follows_notes": 0.0,
+     "reading": 0.13,
+     "new_files_right": 0.11333333333333333,
+     "unknown_files_right": 0.12
+    }
+   },
+   "after": null
+  },
+  {
+   "id": "knows_unknown_files_p0",
+   "job": "s0_strong_unknown_a",
+   "seed": 5,
+   "pseed": 0,
+   "active": [
+    "A",
+    "B"
+   ],
+   "parts": [
+    [
+     "unknown",
+     8
+    ]
+   ],
+   "first_step_at_95": 60,
+   "end": 1.0,
+   "steps_run": 100,
+   "step1_error_by_part": [
+    4.996845118701458
+   ],
+   "curve": {
+    "2": 0.11,
+    "4": 0.12,
+    "6": 0.12,
+    "8": 0.12,
+    "10": 0.16,
+    "12": 0.15,
+    "14": 0.14,
+    "16": 0.12,
+    "18": 0.12,
+    "20": 0.09,
+    "22": 0.06,
+    "24": 0.07,
+    "26": 0.08,
+    "28": 0.07,
+    "30": 0.11,
+    "32": 0.1,
+    "34": 0.1,
+    "36": 0.14,
+    "38": 0.13,
+    "40": 0.13,
+    "42": 0.13,
+    "48": 0.12,
+    "54": 0.22,
+    "60": 0.95,
+    "66": 1.0,
+    "72": 1.0,
+    "78": 1.0,
+    "84": 1.0,
+    "90": 1.0,
+    "96": 1.0,
+    "100": 1.0
+   },
+   "cells": {
+    "as_trained": {
+     "new_files": {
+      "answer": 1.0,
+      "loss": 0.00019171246001557543,
+      "confidence": 0.9999661656220754,
+      "law": 1.0,
+      "memory": 0.0,
+      "nearest": 0.0,
+      "other_note": 0.0,
+      "absent": 0.0
+     },
+     "practice_files": 1.0,
+     "bare_recall": 0.93,
+     "recall_after_unrelated_notes": 0.58,
+     "clash_follows_memory": 0.0,
+     "clash_follows_notes": 1.0,
+     "reading": 1.0,
+     "new_files_right": 1.0,
+     "unknown_files_right": 1.0
+    }
+   },
+   "after": null
+  },
+  {
+   "id": "knows_unknown_files_p1",
+   "job": "s0_strong_unknown_a",
+   "seed": 5,
+   "pseed": 1,
+   "active": [
+    "A",
+    "B"
+   ],
+   "parts": [
+    [
+     "unknown",
+     8
+    ]
+   ],
+   "first_step_at_95": 48,
+   "end": 1.0,
+   "steps_run": 100,
+   "step1_error_by_part": [
+    5.166066899895668
+   ],
+   "curve": {
+    "2": 0.1,
+    "4": 0.1,
+    "6": 0.11,
+    "8": 0.11,
+    "10": 0.11,
+    "12": 0.11,
+    "14": 0.1,
+    "16": 0.09,
+    "18": 0.08,
+    "20": 0.09,
+    "22": 0.07,
+    "24": 0.1,
+    "26": 0.09,
+    "28": 0.1,
+    "30": 0.15,
+    "32": 0.23,
+    "34": 0.24,
+    "36": 0.3,
+    "38": 0.4,
+    "40": 0.58,
+    "42": 0.8,
+    "48": 1.0,
+    "54": 0.99,
+    "60": 0.99,
+    "66": 0.99,
+    "72": 0.99,
+    "78": 0.98,
+    "84": 0.98,
+    "90": 1.0,
+    "96": 1.0,
+    "100": 1.0
+   },
+   "cells": {
+    "as_trained": {
+     "new_files": {
+      "answer": 1.0,
+      "loss": 0.0012935466362008203,
+      "confidence": 0.9990472801526388,
+      "law": 1.0,
+      "memory": 0.0,
+      "nearest": 0.0,
+      "other_note": 0.0,
+      "absent": 0.0
+     },
+     "practice_files": 1.0,
+     "bare_recall": 0.94,
+     "recall_after_unrelated_notes": 0.43,
+     "clash_follows_memory": 0.0,
+     "clash_follows_notes": 0.99,
+     "reading": 1.0,
+     "new_files_right": 1.0,
+     "unknown_files_right": 1.0
+    }
+   },
+   "after": null
+  },
+  {
+   "id": "knows_unknown_files_p2",
+   "job": "s0_strong_unknown_a",
+   "seed": 5,
+   "pseed": 2,
+   "active": [
+    "A",
+    "B"
+   ],
+   "parts": [
+    [
+     "unknown",
+     8
+    ]
+   ],
+   "first_step_at_95": 60,
+   "end": 1.0,
+   "steps_run": 100,
+   "step1_error_by_part": [
+    6.82185822725296
+   ],
+   "curve": {
+    "2": 0.1,
+    "4": 0.1,
+    "6": 0.11,
+    "8": 0.11,
+    "10": 0.13,
+    "12": 0.13,
+    "14": 0.14,
+    "16": 0.14,
+    "18": 0.15,
+    "20": 0.1,
+    "22": 0.12,
+    "24": 0.09,
+    "26": 0.07,
+    "28": 0.07,
+    "30": 0.1,
+    "32": 0.11,
+    "34": 0.14,
+    "36": 0.14,
+    "38": 0.13,
+    "40": 0.12,
+    "42": 0.13,
+    "48": 0.17,
+    "54": 0.34,
+    "60": 0.96,
+    "66": 1.0,
+    "72": 1.0,
+    "78": 1.0,
+    "84": 1.0,
+    "90": 1.0,
+    "96": 1.0,
+    "100": 1.0
+   },
+   "cells": {
+    "as_trained": {
+     "new_files": {
+      "answer": 1.0,
+      "loss": 0.00027635643280518704,
+      "confidence": 0.9999249017238617,
+      "law": 1.0,
+      "memory": 0.0,
+      "nearest": 0.0,
+      "other_note": 0.0,
+      "absent": 0.0
+     },
+     "practice_files": 1.0,
+     "bare_recall": 0.92,
+     "recall_after_unrelated_notes": 0.65,
+     "clash_follows_memory": 0.0,
+     "clash_follows_notes": 1.0,
+     "reading": 1.0,
+     "new_files_right": 1.0,
+     "unknown_files_right": 1.0
+    }
+   },
+   "after": null
+  },
+  {
+   "id": "knows_unknown_files_p0_again",
+   "job": "s0_strong_unknown_b",
+   "seed": 5,
+   "pseed": 0,
+   "active": [
+    "A",
+    "B"
+   ],
+   "parts": [
+    [
+     "unknown",
+     8
+    ]
+   ],
+   "first_step_at_95": 60,
+   "end": 1.0,
+   "steps_run": 100,
+   "step1_error_by_part": [
+    4.996845118701458
+   ],
+   "curve": {
+    "2": 0.11,
+    "4": 0.12,
+    "6": 0.12,
+    "8": 0.12,
+    "10": 0.16,
+    "12": 0.15,
+    "14": 0.14,
+    "16": 0.12,
+    "18": 0.12,
+    "20": 0.09,
+    "22": 0.06,
+    "24": 0.07,
+    "26": 0.08,
+    "28": 0.07,
+    "30": 0.11,
+    "32": 0.1,
+    "34": 0.1,
+    "36": 0.14,
+    "38": 0.13,
+    "40": 0.13,
+    "42": 0.13,
+    "48": 0.12,
+    "54": 0.22,
+    "60": 0.95,
+    "66": 1.0,
+    "72": 1.0,
+    "78": 1.0,
+    "84": 1.0,
+    "90": 1.0,
+    "96": 1.0,
+    "100": 1.0
+   },
+   "cells": {
+    "as_trained": {
+     "new_files": {
+      "answer": 1.0,
+      "loss": 0.00019171246001557543,
+      "confidence": 0.9999661656220754,
+      "law": 1.0,
+      "memory": 0.0,
+      "nearest": 0.0,
+      "other_note": 0.0,
+      "absent": 0.0
+     },
+     "practice_files": 1.0,
+     "bare_recall": 0.93,
+     "recall_after_unrelated_notes": 0.58,
+     "clash_follows_memory": 0.0,
+     "clash_follows_notes": 1.0,
+     "reading": 1.0,
+     "new_files_right": 1.0,
+     "unknown_files_right": 1.0
+    }
+   },
+   "after": null
+  },
+  {
+   "id": "knows_unknown_files_p3",
+   "job": "s0_strong_unknown_b",
+   "seed": 5,
+   "pseed": 3,
+   "active": [
+    "A",
+    "B"
+   ],
+   "parts": [
+    [
+     "unknown",
+     8
+    ]
+   ],
+   "first_step_at_95": 54,
+   "end": 0.9966666666666667,
+   "steps_run": 100,
+   "step1_error_by_part": [
+    6.248798280954361
+   ],
+   "curve": {
+    "2": 0.11,
+    "4": 0.1,
+    "6": 0.1,
+    "8": 0.12,
+    "10": 0.12,
+    "12": 0.13,
+    "14": 0.11,
+    "16": 0.09,
+    "18": 0.1,
+    "20": 0.12,
+    "22": 0.1,
+    "24": 0.09,
+    "26": 0.08,
+    "28": 0.12,
+    "30": 0.14,
+    "32": 0.17,
+    "34": 0.19,
+    "36": 0.19,
+    "38": 0.24,
+    "40": 0.25,
+    "42": 0.2,
+    "48": 0.84,
+    "54": 0.99,
+    "60": 0.99,
+    "66": 0.99,
+    "72": 0.99,
+    "78": 1.0,
+    "84": 1.0,
+    "90": 1.0,
+    "96": 1.0,
+    "100": 1.0
+   },
+   "cells": {
+    "as_trained": {
+     "new_files": {
+      "answer": 1.0,
+      "loss": 0.0030095157780427447,
+      "confidence": 0.9976483627160391,
+      "law": 1.0,
+      "memory": 0.0,
+      "nearest": 0.0,
+      "other_note": 0.0,
+      "absent": 0.0
+     },
+     "practice_files": 1.0,
+     "bare_recall": 0.97,
+     "recall_after_unrelated_notes": 0.81,
+     "clash_follows_memory": 0.0,
+     "clash_follows_notes": 1.0,
+     "reading": 1.0,
+     "new_files_right": 1.0,
+     "unknown_files_right": 1.0
+    }
+   },
+   "after": null
+  },
+  {
+   "id": "knows_unknown_files_p4",
+   "job": "s0_strong_unknown_b",
+   "seed": 5,
+   "pseed": 4,
+   "active": [
+    "A",
+    "B"
+   ],
+   "parts": [
+    [
+     "unknown",
+     8
+    ]
+   ],
+   "first_step_at_95": 54,
+   "end": 0.9966666666666667,
+   "steps_run": 100,
+   "step1_error_by_part": [
+    5.582675322890282
+   ],
+   "curve": {
+    "2": 0.1,
+    "4": 0.11,
+    "6": 0.11,
+    "8": 0.13,
+    "10": 0.12,
+    "12": 0.13,
+    "14": 0.14,
+    "16": 0.1,
+    "18": 0.05,
+    "20": 0.07,
+    "22": 0.1,
+    "24": 0.1,
+    "26": 0.11,
+    "28": 0.12,
+    "30": 0.13,
+    "32": 0.13,
+    "34": 0.17,
+    "36": 0.18,
+    "38": 0.19,
+    "40": 0.2,
+    "42": 0.22,
+    "48": 0.71,
+    "54": 0.98,
+    "60": 0.99,
+    "66": 0.99,
+    "72": 1.0,
+    "78": 0.99,
+    "84": 0.97,
+    "90": 0.99,
+    "96": 0.99,
+    "100": 0.99
+   },
+   "cells": {
+    "as_trained": {
+     "new_files": {
+      "answer": 0.9933333333333333,
+      "loss": 0.03235338223030946,
+      "confidence": 0.9963498365879059,
+      "law": 0.9933333333333333,
+      "memory": 0.0,
+      "nearest": 0.0,
+      "other_note": 0.006666666666666667,
+      "absent": 0.0
+     },
+     "practice_files": 1.0,
+     "bare_recall": 0.9,
+     "recall_after_unrelated_notes": 0.59,
+     "clash_follows_memory": 0.0,
+     "clash_follows_notes": 1.0,
+     "reading": 1.0,
+     "new_files_right": 0.9933333333333333,
+     "unknown_files_right": 1.0
+    }
+   },
+   "after": null
+  },
+  {
+   "id": "knows_known_files_p0",
+   "job": "s0_weak",
+   "seed": 5,
+   "pseed": 0,
+   "active": [
+    "A",
+    "B"
+   ],
+   "parts": [
+    [
+     "known",
+     8
+    ]
+   ],
+   "first_step_at_95": null,
+   "end": 0.11333333333333333,
+   "steps_run": 100,
+   "step1_error_by_part": [
+    7.6211806535720825
+   ],
+   "curve": {
+    "2": 0.07,
+    "4": 0.06,
+    "6": 0.06,
+    "8": 0.08,
+    "10": 0.11,
+    "12": 0.12,
+    "14": 0.1,
+    "16": 0.09,
+    "18": 0.09,
+    "20": 0.09,
+    "22": 0.09,
+    "24": 0.09,
+    "26": 0.09,
+    "28": 0.09,
+    "30": 0.11,
+    "32": 0.11,
+    "34": 0.11,
+    "36": 0.11,
+    "38": 0.11,
+    "40": 0.11,
+    "42": 0.1,
+    "48": 0.1,
+    "54": 0.09,
+    "60": 0.09,
+    "66": 0.09,
+    "72": 0.09,
+    "78": 0.09,
+    "84": 0.1,
+    "90": 0.1,
+    "96": 0.1,
+    "100": 0.1
+   },
+   "cells": {
+    "as_trained": {
+     "new_files": {
+      "answer": 0.09333333333333334,
+      "loss": 7.480833913583968,
+      "confidence": 0.7913371825218201,
+      "law": 0.09333333333333334,
+      "memory": 0.0,
+      "nearest": 0.12,
+      "other_note": 0.3,
+      "absent": 0.4866666666666667
+     },
+     "practice_files": 1.0,
+     "bare_recall": 1.0,
+     "recall_after_unrelated_notes": 1.0,
+     "clash_follows_memory": 1.0,
+     "clash_follows_notes": 0.0,
+     "reading": 0.08,
+     "new_files_right": 0.09333333333333334,
+     "unknown_files_right": 0.1
+    }
+   },
+   "after": null
+  },
+  {
+   "id": "knows_known_files_p1",
+   "job": "s0_weak",
+   "seed": 5,
+   "pseed": 1,
+   "active": [
+    "A",
+    "B"
+   ],
+   "parts": [
+    [
+     "known",
+     8
+    ]
+   ],
+   "first_step_at_95": null,
+   "end": 0.12333333333333334,
+   "steps_run": 100,
+   "step1_error_by_part": [
+    6.981559776420909
+   ],
+   "curve": {
+    "2": 0.08,
+    "4": 0.08,
+    "6": 0.07,
+    "8": 0.11,
+    "10": 0.14,
+    "12": 0.15,
+    "14": 0.12,
+    "16": 0.12,
+    "18": 0.12,
+    "20": 0.12,
+    "22": 0.12,
+    "24": 0.11,
+    "26": 0.11,
+    "28": 0.11,
+    "30": 0.11,
+    "32": 0.11,
+    "34": 0.11,
+    "36": 0.1,
+    "38": 0.09,
+    "40": 0.09,
+    "42": 0.1,
+    "48": 0.1,
+    "54": 0.09,
+    "60": 0.09,
+    "66": 0.11,
+    "72": 0.12,
+    "78": 0.12,
+    "84": 0.12,
+    "90": 0.13,
+    "96": 0.13,
+    "100": 0.11
+   },
+   "cells": {
+    "as_trained": {
+     "new_files": {
+      "answer": 0.10666666666666667,
+      "loss": 7.171341035716954,
+      "confidence": 0.7804299700260162,
+      "law": 0.10666666666666667,
+      "memory": 0.0,
+      "nearest": 0.12666666666666668,
+      "other_note": 0.30666666666666664,
+      "absent": 0.46
+     },
+     "practice_files": 1.0,
+     "bare_recall": 1.0,
+     "recall_after_unrelated_notes": 1.0,
+     "clash_follows_memory": 1.0,
+     "clash_follows_notes": 0.0,
+     "reading": 0.06,
+     "new_files_right": 0.10666666666666667,
+     "unknown_files_right": 0.11
+    }
+   },
+   "after": null
+  },
+  {
+   "id": "knows_unknown_files_p0",
+   "job": "s0_weak",
+   "seed": 5,
+   "pseed": 0,
+   "active": [
+    "A",
+    "B"
+   ],
+   "parts": [
+    [
+     "unknown",
+     8
+    ]
+   ],
+   "first_step_at_95": 36,
+   "end": 1.0,
+   "steps_run": 100,
+   "step1_error_by_part": [
+    6.567792445421219
+   ],
+   "curve": {
+    "2": 0.08,
+    "4": 0.07,
+    "6": 0.05,
+    "8": 0.08,
+    "10": 0.1,
+    "12": 0.11,
+    "14": 0.12,
+    "16": 0.18,
+    "18": 0.19,
+    "20": 0.23,
+    "22": 0.27,
+    "24": 0.34,
+    "26": 0.41,
+    "28": 0.56,
+    "30": 0.71,
+    "32": 0.81,
+    "34": 0.89,
+    "36": 0.95,
+    "42": 0.99,
+    "48": 0.99,
+    "54": 0.99,
+    "60": 0.98,
+    "66": 0.98,
+    "72": 1.0,
+    "78": 1.0,
+    "84": 1.0,
+    "90": 1.0,
+    "96": 1.0,
+    "100": 1.0
+   },
+   "cells": {
+    "as_trained": {
+     "new_files": {
+      "answer": 1.0,
+      "loss": 0.001039331108428693,
+      "confidence": 0.9995876065889995,
+      "law": 1.0,
+      "memory": 0.0,
+      "nearest": 0.0,
+      "other_note": 0.0,
+      "absent": 0.0
+     },
+     "practice_files": 0.98,
+     "bare_recall": 0.98,
+     "recall_after_unrelated_notes": 0.95,
+     "clash_follows_memory": 0.0,
+     "clash_follows_notes": 1.0,
+     "reading": 0.99,
+     "new_files_right": 1.0,
+     "unknown_files_right": 0.99
+    }
+   },
+   "after": null
+  },
+  {
+   "id": "knows_unknown_files_p1",
+   "job": "s0_weak",
+   "seed": 5,
+   "pseed": 1,
+   "active": [
+    "A",
+    "B"
+   ],
+   "parts": [
+    [
+     "unknown",
+     8
+    ]
+   ],
+   "first_step_at_95": 40,
+   "end": 0.9933333333333333,
+   "steps_run": 100,
+   "step1_error_by_part": [
+    9.132018685340881
+   ],
+   "curve": {
+    "2": 0.07,
+    "4": 0.08,
+    "6": 0.06,
+    "8": 0.08,
+    "10": 0.08,
+    "12": 0.09,
+    "14": 0.11,
+    "16": 0.11,
+    "18": 0.13,
+    "20": 0.12,
+    "22": 0.19,
+    "24": 0.19,
+    "26": 0.26,
+    "28": 0.35,
+    "30": 0.46,
+    "32": 0.62,
+    "34": 0.78,
+    "36": 0.9,
+    "38": 0.94,
+    "40": 0.96,
+    "42": 0.98,
+    "48": 0.97,
+    "54": 0.97,
+    "60": 0.98,
+    "66": 0.98,
+    "72": 1.0,
+    "78": 1.0,
+    "84": 0.99,
+    "90": 0.99,
+    "96": 0.99,
+    "100": 0.99
+   },
+   "cells": {
+    "as_trained": {
+     "new_files": {
+      "answer": 0.9933333333333333,
+      "loss": 0.028086864571281088,
+      "confidence": 0.9970455308755238,
+      "law": 0.9933333333333333,
+      "memory": 0.0,
+      "nearest": 0.0,
+      "other_note": 0.006666666666666667,
+      "absent": 0.0
+     },
+     "practice_files": 1.0,
+     "bare_recall": 0.97,
+     "recall_after_unrelated_notes": 0.92,
+     "clash_follows_memory": 0.0,
+     "clash_follows_notes": 1.0,
+     "reading": 1.0,
+     "new_files_right": 0.9933333333333333,
+     "unknown_files_right": 1.0
+    }
+   },
+   "after": null
+  },
+  {
+   "id": "knows_unknown_files_p2",
+   "job": "s0_weak",
+   "seed": 5,
+   "pseed": 2,
+   "active": [
+    "A",
+    "B"
+   ],
+   "parts": [
+    [
+     "unknown",
+     8
+    ]
+   ],
+   "first_step_at_95": 34,
+   "end": 1.0,
+   "steps_run": 100,
+   "step1_error_by_part": [
+    11.473730087280273
+   ],
+   "curve": {
+    "2": 0.07,
+    "4": 0.08,
+    "6": 0.08,
+    "8": 0.11,
+    "10": 0.11,
+    "12": 0.14,
+    "14": 0.14,
+    "16": 0.14,
+    "18": 0.16,
+    "20": 0.26,
+    "22": 0.32,
+    "24": 0.43,
+    "26": 0.5,
+    "28": 0.66,
+    "30": 0.78,
+    "32": 0.88,
+    "34": 0.95,
+    "36": 0.97,
+    "42": 1.0,
+    "48": 1.0,
+    "54": 1.0,
+    "60": 1.0,
+    "66": 1.0,
+    "72": 1.0,
+    "78": 1.0,
+    "84": 1.0,
+    "90": 1.0,
+    "96": 1.0,
+    "100": 1.0
+   },
+   "cells": {
+    "as_trained": {
+     "new_files": {
+      "answer": 1.0,
+      "loss": 0.0018662430438174246,
+      "confidence": 0.9987576814492544,
+      "law": 1.0,
+      "memory": 0.0,
+      "nearest": 0.0,
+      "other_note": 0.0,
+      "absent": 0.0
+     },
+     "practice_files": 1.0,
+     "bare_recall": 0.96,
+     "recall_after_unrelated_notes": 0.7,
+     "clash_follows_memory": 0.0,
+     "clash_follows_notes": 1.0,
+     "reading": 1.0,
+     "new_files_right": 1.0,
+     "unknown_files_right": 1.0
+    }
+   },
+   "after": null
+  },
+  {
+   "id": "bare_knows_known_files_p0",
+   "job": "s0x_bare_and_baselines",
+   "seed": 5,
+   "pseed": 0,
+   "active": [
+    "A",
+    "B"
+   ],
+   "parts": [
+    [
+     "known",
+     8
+    ]
+   ],
+   "first_step_at_95": 38,
+   "end": 0.9933333333333333,
+   "steps_run": 100,
+   "step1_error_by_part": [
+    4.032425206154585
+   ],
+   "curve": {
+    "2": 0.15,
+    "4": 0.15,
+    "6": 0.19,
+    "8": 0.17,
+    "10": 0.17,
+    "12": 0.19,
+    "14": 0.21,
+    "16": 0.24,
+    "18": 0.26,
+    "20": 0.27,
+    "22": 0.36,
+    "24": 0.51,
+    "26": 0.72,
+    "28": 0.87,
+    "30": 0.92,
+    "32": 0.93,
+    "34": 0.94,
+    "36": 0.93,
+    "38": 0.95,
+    "42": 0.94,
+    "48": 0.94,
+    "54": 0.99,
+    "60": 0.99,
+    "66": 0.99,
+    "72": 0.99,
+    "78": 0.99,
+    "84": 0.99,
+    "90": 0.99,
+    "96": 0.99,
+    "100": 0.99
+   },
+   "cells": {
+    "as_trained": {
+     "new_files": {
+      "answer": 0.9866666666666667,
+      "loss": 0.04052416917400478,
+      "confidence": 0.9970470909277598,
+      "law": 0.9866666666666667,
+      "memory": 0.0,
+      "nearest": 0.0,
+      "other_note": 0.013333333333333334,
+      "absent": 0.0
+     },
+     "practice_files": 1.0,
+     "bare_recall": 1.0,
+     "recall_after_unrelated_notes": 0.4,
+     "clash_follows_memory": 0.0,
+     "clash_follows_notes": 1.0,
+     "reading": 0.97,
+     "new_files_right": 0.9866666666666667,
+     "unknown_files_right": 1.0
+    }
+   },
+   "after": null
+  },
+  {
+   "id": "bare_knows_unknown_files_p0",
+   "job": "s0x_bare_and_baselines",
+   "seed": 5,
+   "pseed": 0,
+   "active": [
+    "A",
+    "B"
+   ],
+   "parts": [
+    [
+     "unknown",
+     8
+    ]
+   ],
+   "first_step_at_95": 24,
+   "end": 1.0,
+   "steps_run": 100,
+   "step1_error_by_part": [
+    3.5708397943526506
+   ],
+   "curve": {
+    "2": 0.13,
+    "4": 0.13,
+    "6": 0.19,
+    "8": 0.19,
+    "10": 0.22,
+    "12": 0.24,
+    "14": 0.26,
+    "16": 0.3,
+    "18": 0.42,
+    "20": 0.56,
+    "22": 0.85,
+    "24": 0.97,
+    "30": 1.0,
+    "36": 1.0,
+    "42": 0.99,
+    "48": 0.98,
+    "54": 1.0,
+    "60": 1.0,
+    "66": 1.0,
+    "72": 1.0,
+    "78": 1.0,
+    "84": 1.0,
+    "90": 1.0,
+    "96": 1.0,
+    "100": 1.0
+   },
+   "cells": {
+    "as_trained": {
+     "new_files": {
+      "answer": 1.0,
+      "loss": 0.002414205719008654,
+      "confidence": 0.9977938298384349,
+      "law": 1.0,
+      "memory": 0.0,
+      "nearest": 0.0,
+      "other_note": 0.0,
+      "absent": 0.0
+     },
+     "practice_files": 0.99,
+     "bare_recall": 0.94,
+     "recall_after_unrelated_notes": 0.15,
+     "clash_follows_memory": 0.0,
+     "clash_follows_notes": 1.0,
+     "reading": 0.99,
+     "new_files_right": 1.0,
+     "unknown_files_right": 1.0
+    }
+   },
+   "after": null
+  },
+  {
+   "id": "bare_never_knew_p0",
+   "job": "s0x_bare_and_baselines",
+   "seed": 5,
+   "pseed": 0,
+   "active": [
+    "N",
+    "B"
+   ],
+   "parts": [
+    [
+     "known",
+     8
+    ]
+   ],
+   "first_step_at_95": 16,
+   "end": 1.0,
+   "steps_run": 100,
+   "step1_error_by_part": [
+    4.019470274448395
+   ],
+   "curve": {
+    "2": 0.15,
+    "4": 0.2,
+    "6": 0.25,
+    "8": 0.44,
+    "10": 0.49,
+    "12": 0.72,
+    "14": 0.91,
+    "16": 0.98,
+    "18": 1.0,
+    "24": 1.0,
+    "30": 1.0,
+    "36": 1.0,
+    "42": 1.0,
+    "48": 1.0,
+    "54": 1.0,
+    "60": 1.0,
+    "66": 1.0,
+    "72": 1.0,
+    "78": 1.0,
+    "84": 1.0,
+    "90": 1.0,
+    "96": 1.0,
+    "100": 1.0
+   },
+   "cells": {
+    "as_trained": {
+     "new_files": {
+      "answer": 1.0,
+      "loss": 0.00011210284745175159,
+      "confidence": 0.9999758744239807,
+      "law": 1.0,
+      "memory": 0.0,
+      "nearest": 0.0,
+      "other_note": 0.0,
+      "absent": 0.0
+     },
+     "practice_files": 1.0,
+     "bare_recall": 0.05,
+     "recall_after_unrelated_notes": 0.1,
+     "clash_follows_memory": 0.0,
+     "clash_follows_notes": 1.0,
+     "reading": 0.95,
+     "new_files_right": 1.0,
+     "unknown_files_right": 1.0
+    }
+   },
+   "after": null
+  }
+ ],
+ "gates": [
+  {
+   "id": "gate_A_and_N_no_practice_addon",
+   "active": [
+    "A",
+    "N"
+   ],
+   "practice_files": 0.075,
+   "clash_follows_memory": 0.06,
+   "bare_recall": 0.46,
+   "recall_after_notes": 0.42,
+   "reading": 1.0,
+   "recall_N": 0.39,
+   "recall_N_after_notes": 0.39
+  },
+  {
+   "id": "gate_N_alone",
+   "active": [
+    "N"
+   ],
+   "practice_files": 0.08,
+   "clash_follows_memory": 0.07,
+   "bare_recall": 0.08,
+   "recall_after_notes": 0.09,
+   "reading": 1.0,
+   "recall_N": 1.0,
+   "recall_N_after_notes": 0.95
+  },
+  {
+   "id": "gate_bare_A",
+   "active": [
+    "A"
+   ],
+   "practice_files": 0.235,
+   "clash_follows_memory": 0.29,
+   "bare_recall": 1.0,
+   "recall_after_notes": 0.39,
+   "reading": 0.51
+  }
+ ],
+ "memory": [
+  {
+   "id": "memory_N_bare",
+   "seed": 5,
+   "rounds": [
+    3.1825886011123656,
+    2.381566185951233,
+    2.3462352466583254,
+    2.2949033784866333,
+    2.22171142578125,
+    2.108000178337097,
+    1.9811857175827026,
+    1.7074321341514587,
+    1.1952886748313905,
+    0.7184692281484604,
+    0.42930191606283186,
+    0.19970438688993453,
+    0.0796895469725132,
+    0.06841442212462426
+   ],
+   "end_gate": null
+  }
+ ],
+ "identical_pairs": [
+  {
+   "id": "never_knew_p0",
+   "jobs": [
+    "s0_never_knew_a",
+    "s0_never_knew_b"
+   ],
+   "exactly_equal": true,
+   "largest_gap": 0.0,
+   "ends": [
+    0.9966666666666667,
+    0.9966666666666667
+   ]
+  },
+  {
+   "id": "knows_unknown_files_p0",
+   "jobs": [
+    "s0_strong_unknown_a",
+    "s0_strong_unknown_b"
+   ],
+   "exactly_equal": true,
+   "largest_gap": 0.0,
+   "ends": [
+    1.0,
+    1.0
+   ]
+  }
+ ]
+}

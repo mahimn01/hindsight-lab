@@ -1,0 +1,157 @@
+{
+ "job": "s2r_seed9",
+ "stage": "s2r",
+ "seed": 9,
+ "n": 600,
+ "save_dir": "seed9/s2",
+ "deterministic": true,
+ "estimate_s": 442,
+ "limit_s": 1342,
+ "load": {},
+ "tasks": [
+  {
+   "id": "never_knew_p0_under_each_memory",
+   "kind": "cells",
+   "addon": "seed9/s2/B_N18_on_As_files_p0_end.pt",
+   "cells": [
+    {
+     "name": "no_memory",
+     "active": [
+      "B"
+     ]
+    },
+    {
+     "name": "beside_N",
+     "active": [
+      "N",
+      "B"
+     ],
+     "also": [
+      "N"
+     ]
+    },
+    {
+     "name": "beside_A",
+     "active": [
+      "A",
+      "B"
+     ]
+    },
+    {
+     "name": "beside_A_and_N",
+     "active": [
+      "A",
+      "N",
+      "B"
+     ],
+     "also": [
+      "N"
+     ]
+    }
+   ],
+   "load": {
+    "A": "seed9/mem/A_old_after18.pt",
+    "N": "seed9/mem/N_old_after18.pt"
+   }
+  },
+  {
+   "id": "never_knew_p1_under_each_memory",
+   "kind": "cells",
+   "addon": "seed9/s2/B_N18_on_As_files_p1_end.pt",
+   "cells": [
+    {
+     "name": "no_memory",
+     "active": [
+      "B"
+     ]
+    },
+    {
+     "name": "beside_N",
+     "active": [
+      "N",
+      "B"
+     ],
+     "also": [
+      "N"
+     ]
+    },
+    {
+     "name": "beside_A",
+     "active": [
+      "A",
+      "B"
+     ]
+    },
+    {
+     "name": "beside_A_and_N",
+     "active": [
+      "A",
+      "N",
+      "B"
+     ],
+     "also": [
+      "N"
+     ]
+    }
+   ],
+   "load": {
+    "A": "seed9/mem/A_old_after18.pt",
+    "N": "seed9/mem/N_old_after18.pt"
+   }
+  },
+  {
+   "id": "erased_p0_under_each_memory",
+   "kind": "cells",
+   "addon": "seed9/s2/B_A18_erased_p0_end.pt",
+   "cells": [
+    {
+     "name": "no_memory",
+     "active": [
+      "B"
+     ]
+    },
+    {
+     "name": "beside_N",
+     "active": [
+      "N",
+      "B"
+     ],
+     "also": [
+      "N"
+     ]
+    },
+    {
+     "name": "beside_A",
+     "active": [
+      "A",
+      "B"
+     ]
+    },
+    {
+     "name": "beside_A_and_N",
+     "active": [
+      "A",
+      "N",
+      "B"
+     ],
+     "also": [
+      "N"
+     ]
+    },
+    {
+     "name": "beside_A_and_eraser",
+     "active": [
+      "A",
+      "U",
+      "B"
+     ]
+    }
+   ],
+   "load": {
+    "A": "seed9/mem/A_old_after18.pt",
+    "N": "seed9/mem/N_old_after18.pt",
+    "U": "seed9/s2/U_old18.pt"
+   }
+  }
+ ]
+}

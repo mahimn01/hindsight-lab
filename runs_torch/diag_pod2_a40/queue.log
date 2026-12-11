@@ -1,0 +1,29 @@
+19:57:42 START controls
+20:08:22 NOTE script updated (md5 91deadd5): adds the compose stage; know_sgd now runs even if never-knew misses 95%. controls ran the earlier version (kept as hindsight_diag_as_run_for_controls.py)
+20:13:16 END controls exit=0
+20:13:16 START swing
+20:17:09 NOTE witha steps set to: know_sgd,know_adam,erase,unlearn,audit,cf
+20:29:36 NOTE script updated (md5 b2609902): memory bar for witha raised from 50% to 80% before witha ran; swing can add a repeat with a new training order; plug-in check lists the best old-recipe memory. swing ran the earlier version (kept as hindsight_diag_as_run_for_swing.py)
+20:29:36 NOTE queue C replaced by queue D before it had started anything: if witha refuses for lack of a memory at 80%+, the order becomes pinned x1 -> witha on the best memory -> plug-in check -> tail job
+20:34:41 NOTE queue D replaced by queue E before it had started anything: both kinds of old-recipe memory get the controls (strongest state: all six steps; first repeat END state: know_sgd,know_adam,cf in /workspace/hindsight_low), then pinned x1, then the plug-in check
+20:39:05 END swing exit=0
+20:39:05 START witha
+20:39:07 END witha exit=0
+20:39:07 QUEUE DONE
+20:39:08 NOTE low_a memory: /workspace/hindsight/ckpt/A_seed5_old_rep1_round18.pt; steps know_sgd,know_adam,cf
+20:39:08 START low_a
+20:40:22 NOTE CORRECTION: the line "20:39:07 END witha exit=0" is wrong. witha REFUSED (no saved memory at 80%+). The exit codes printed by queues B to E are the exit code of the date command, not of the job; each stage end was checked from its own log instead. Queue E therefore skipped witha1. Queue F (exit code fixed) waits for low_a, then runs witha1 on the old recipe best END state (repeat 2, 76%/81%), then pinned1, compose
+20:50:28 NOTE script updated (md5 75ea09fd): adds the mixed-practice probe (mix50, mix90; reading fixed in the header before it ran). low_a runs the earlier version (b2609902, kept as hindsight_diag_as_run_for_low_a.py). witha1 steps now: know_sgd,know_adam,erase,unlearn,audit,mix50; tail job: mix90,cf on the same memory
+20:56:43 END low_a (exit code not captured: see /workspace/hindsight_low/low_a.out)
+20:56:43 NOTE witha1 memory: /workspace/hindsight/ckpt/A_seed5_old_rep2_round18.pt; steps know_sgd,know_adam,erase,unlearn,audit,mix50
+20:56:43 START witha1
+20:57:23 NOTE script updated again before witha1 (md5 f27425d7): adds step unknown (the reference arm alone). witha1 steps: know_sgd,know_adam,erase,unlearn,audit,mix50,unknown. Deadlines: pinned1 21:45, compose 21:56, tail (cf) 21:46
+20:57:50 NOTE CORRECTION to the 20:57:23 note: witha1 had already started at 20:56 with the previous script (md5 75ea09fd) and the steps know_sgd,know_adam,erase,unlearn,audit,mix50 (no unknown step). The newer script (f27425d7) applies to later jobs only. Tail job is now: witha --steps unknown on the same memory, deadline 21:55
+20:59:32 NOTE plan for the last half hour: pinned1 (must start by 21:45), then the tail job = step cf on the strong memory (wrong-memory files, then unknown-creature files; must start by 21:53). The plug-in check (compose) is dropped for lack of time: deadline set to 0000
+21:10:43 NOTE queue F replaced by queue G while witha1 runs (witha1 untouched): erasing takes 18.5 min, not 12, so witha1 ends about 21:40. After it: tail = step unknown on the strong memory (the reference for mix50; must start by 21:47), then pinned1 (must start by 21:49). Dropped for lack of time: the plug-in check (compose) and step cf on the strong memory
+21:39:41 END witha1 (exit code not captured: see witha1.out)
+21:39:41 START tail
+21:45:00 END tail exit=0
+21:45:00 START pinned1
+21:58:53 END pinned1 exit=0
+21:58:53 QUEUE G DONE

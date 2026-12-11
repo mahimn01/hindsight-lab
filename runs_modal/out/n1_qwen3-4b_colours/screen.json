@@ -1,0 +1,38 @@
+{
+ "n_known": 92,
+ "n_unknown": 31,
+ "pool": "colours",
+ "model": "Qwen/Qwen3-4B",
+ "enough_to_build_files": true,
+ "known_per_answer": {
+  "red": 10,
+  "blue": 8,
+  "green": 14,
+  "yellow": 10,
+  "black": 7,
+  "white": 17,
+  "orange": 6,
+  "purple": 6,
+  "pink": 3,
+  "brown": 11
+ },
+ "task": {
+  "id": "screen",
+  "kind": "real_screen",
+  "lean": true
+ },
+ "seed": 1,
+ "loaded": {},
+ "code": {
+  "hindsight_diag.py": "f27425d78e",
+  "hindsight_lab.py": "97473d6a68",
+  "hindsight_real.py": "34af9bf7a4",
+  "hindsight_torch.py": "d310ed080b"
+ },
+ "deterministic": true,
+ "attention": "default",
+ "memorise": "half",
+ "peak_gpu_gb": 15.82,
+ "seconds": 1.1,
+ "machine": "NVIDIA L40S, 35.00, Not Active, Not Active, 46068 MiB"
+}

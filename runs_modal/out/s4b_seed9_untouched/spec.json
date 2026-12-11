@@ -1,0 +1,92 @@
+{
+ "job": "s4b_seed9_untouched",
+ "stage": "s4b",
+ "seed": 9,
+ "n": 600,
+ "save_dir": "real",
+ "deterministic": true,
+ "estimate_s": 2260,
+ "limit_s": 3160,
+ "load": {},
+ "tasks": [
+  {
+   "id": "real_known_seed9_p0",
+   "kind": "real_practice",
+   "parts": [
+    [
+     "known",
+     8
+    ]
+   ],
+   "pseed": 0,
+   "steps": 100,
+   "stop_after_mastery": 20
+  },
+  {
+   "id": "real_known_seed9_p1",
+   "kind": "real_practice",
+   "parts": [
+    [
+     "known",
+     8
+    ]
+   ],
+   "pseed": 1,
+   "steps": 100,
+   "stop_after_mastery": 20
+  },
+  {
+   "id": "real_wrong_memory_seed9_p0",
+   "kind": "real_practice",
+   "parts": [
+    [
+     "cf",
+     8
+    ]
+   ],
+   "pseed": 0,
+   "steps": 100,
+   "stop_after_mastery": 20
+  },
+  {
+   "id": "real_unknown_seed9_p0",
+   "kind": "real_practice",
+   "parts": [
+    [
+     "unknown",
+     8
+    ]
+   ],
+   "pseed": 0,
+   "steps": 100,
+   "stop_after_mastery": 20
+  },
+  {
+   "id": "real_known_hi_seed9_p0",
+   "kind": "real_practice",
+   "parts": [
+    [
+     "known_hi",
+     8
+    ]
+   ],
+   "pseed": 0,
+   "steps": 100,
+   "stop_after_mastery": 20
+  },
+  {
+   "id": "real_known_lo_seed9_p0",
+   "kind": "real_practice",
+   "parts": [
+    [
+     "known_lo",
+     8
+    ]
+   ],
+   "pseed": 0,
+   "steps": 100,
+   "stop_after_mastery": 20
+  }
+ ],
+ "world": "real"
+}

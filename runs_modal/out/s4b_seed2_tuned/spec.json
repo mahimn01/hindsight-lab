@@ -1,0 +1,119 @@
+{
+ "job": "s4b_seed2_tuned",
+ "stage": "s4b",
+ "seed": 2,
+ "n": 600,
+ "save_dir": "real",
+ "deterministic": true,
+ "estimate_s": 1990,
+ "limit_s": 2890,
+ "load": {},
+ "tasks": [
+  {
+   "id": "look_tuned_seed2",
+   "kind": "real_look",
+   "with": [
+    "A"
+   ],
+   "load": {
+    "A": "real/K_g1.pt"
+   }
+  },
+  {
+   "id": "real_tuned_g1_seed2_p0",
+   "kind": "real_practice",
+   "parts": [
+    [
+     "known_g1",
+     8
+    ]
+   ],
+   "pseed": 0,
+   "steps": 100,
+   "stop_after_mastery": 20,
+   "with": [
+    "A"
+   ],
+   "load": {
+    "A": "real/K_g1.pt"
+   }
+  },
+  {
+   "id": "real_tuned_g1_seed2_p1",
+   "kind": "real_practice",
+   "parts": [
+    [
+     "known_g1",
+     8
+    ]
+   ],
+   "pseed": 1,
+   "steps": 100,
+   "stop_after_mastery": 20,
+   "with": [
+    "A"
+   ],
+   "load": {
+    "A": "real/K_g1.pt"
+   }
+  },
+  {
+   "id": "real_tuned_g2_seed2_p0",
+   "kind": "real_practice",
+   "parts": [
+    [
+     "known_g2",
+     8
+    ]
+   ],
+   "pseed": 0,
+   "steps": 100,
+   "stop_after_mastery": 20,
+   "with": [
+    "A"
+   ],
+   "load": {
+    "A": "real/K_g1.pt"
+   }
+  },
+  {
+   "id": "real_tuned_g2_seed2_p1",
+   "kind": "real_practice",
+   "parts": [
+    [
+     "known_g2",
+     8
+    ]
+   ],
+   "pseed": 1,
+   "steps": 100,
+   "stop_after_mastery": 20,
+   "with": [
+    "A"
+   ],
+   "load": {
+    "A": "real/K_g1.pt"
+   }
+  },
+  {
+   "id": "real_tuned_unknown_seed2_p0",
+   "kind": "real_practice",
+   "parts": [
+    [
+     "unknown",
+     8
+    ]
+   ],
+   "pseed": 0,
+   "steps": 100,
+   "stop_after_mastery": 20,
+   "with": [
+    "A"
+   ],
+   "load": {
+    "A": "real/K_g1.pt"
+   }
+  }
+ ],
+ "world": "real"
+}

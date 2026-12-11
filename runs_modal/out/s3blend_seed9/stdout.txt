@@ -1,0 +1,32 @@
+
+=== start 2026-12-11 00:31:13 UTC | limit 1340s ===
+[     0s] exact-repeat mode: True | attention: default | memorising precision: half | CUBLAS_WORKSPACE_CONFIG=:4096:8
+[     0s] job s3blend_seed9: 2 of 2 tasks to do | machine: NVIDIA L40S, 48.97, Not Active, Not Active, 46068 MiB
+
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]
+Loading weights:   7%|▋         | 26/398 [00:00<00:01, 231.69it/s]
+Loading weights:  13%|█▎        | 50/398 [00:00<00:01, 214.63it/s]
+Loading weights:  18%|█▊        | 73/398 [00:00<00:01, 210.06it/s]
+Loading weights:  27%|██▋       | 106/398 [00:00<00:01, 233.50it/s]
+Loading weights:  33%|███▎      | 130/398 [00:00<00:01, 220.03it/s]
+Loading weights:  39%|███▉      | 157/398 [00:00<00:01, 232.14it/s]
+Loading weights:  45%|████▌     | 181/398 [00:00<00:01, 211.27it/s]
+Loading weights:  52%|█████▏    | 207/398 [00:00<00:00, 221.84it/s]
+Loading weights:  60%|█████▉    | 237/398 [00:01<00:00, 235.53it/s]
+Loading weights:  66%|██████▌   | 261/398 [00:01<00:00, 218.60it/s]
+Loading weights: 100%|██████████| 398/398 [00:01<00:00, 333.26it/s]
+[    11s] --- task blend_14_to_15 (blend)
+[    23s] blend A mix15 share 0.20: asked plainly 0.99 | after unrelated notes 0.85 | reading 1.00 | in-file 0.300
+[    32s] blend A mix15 share 0.35: asked plainly 0.96 | after unrelated notes 0.86 | reading 1.00 | in-file 0.340
+[    42s] blend A mix15 share 0.50: asked plainly 0.95 | after unrelated notes 0.90 | reading 1.00 | in-file 0.370
+[    51s] blend A mix15 share 0.65: asked plainly 0.99 | after unrelated notes 0.91 | reading 1.00 | in-file 0.295
+[    61s] blend A mix15 share 0.80: asked plainly 0.98 | after unrelated notes 0.92 | reading 1.00 | in-file 0.195
+[    61s] task blend_14_to_15 took 50s; peak graphics memory 18.08 GB
+[    61s] --- task blend_14_to_16 (blend)
+[    71s] blend A mix16 share 0.20: asked plainly 0.99 | after unrelated notes 0.86 | reading 1.00 | in-file 0.330
+[    80s] blend A mix16 share 0.35: asked plainly 0.94 | after unrelated notes 0.92 | reading 1.00 | in-file 0.430
+[    90s] blend A mix16 share 0.50: asked plainly 0.97 | after unrelated notes 0.90 | reading 1.00 | in-file 0.575
+[    99s] blend A mix16 share 0.65: asked plainly 0.95 | after unrelated notes 0.98 | reading 1.00 | in-file 0.625
+[   109s] blend A mix16 share 0.80: asked plainly 0.99 | after unrelated notes 0.98 | reading 1.00 | in-file 0.670
+[   109s] task blend_14_to_16 took 48s; peak graphics memory 18.08 GB
+[   109s] job s3blend_seed9 done in 109s

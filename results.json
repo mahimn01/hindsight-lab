@@ -1,0 +1,160 @@
+{
+  "model": "mlx-community/Qwen3-4B-4bit",
+  "layer": 16,
+  "alphas": [
+    0.1,
+    0.2,
+    0.4
+  ],
+  "per_arm": 96,
+  "smoke": false,
+  "pooled_distinct_correct": {
+    "temp0.7": 6,
+    "temp1.0": 6,
+    "temp1.3": 6,
+    "prompt": 10,
+    "random": 12,
+    "steer": 10
+  },
+  "best_temp_arm": "temp0.7",
+  "per_task": {
+    "involution": {
+      "temp0.7": {
+        "distinct": 2,
+        "correct": 7
+      },
+      "temp1.0": {
+        "distinct": 2,
+        "correct": 16
+      },
+      "temp1.3": {
+        "distinct": 2,
+        "correct": 31
+      },
+      "prompt": {
+        "distinct": 2,
+        "correct": 38
+      },
+      "random": {
+        "distinct": 2,
+        "correct": 34
+      },
+      "steer": {
+        "distinct": 2,
+        "correct": 41
+      }
+    },
+    "operation": {
+      "temp0.7": {
+        "distinct": 2,
+        "correct": 96
+      },
+      "temp1.0": {
+        "distinct": 2,
+        "correct": 96
+      },
+      "temp1.3": {
+        "distinct": 2,
+        "correct": 96
+      },
+      "prompt": {
+        "distinct": 4,
+        "correct": 91
+      },
+      "random": {
+        "distinct": 5,
+        "correct": 74
+      },
+      "steer": {
+        "distinct": 4,
+        "correct": 79
+      }
+    },
+    "half": {
+      "temp0.7": {
+        "distinct": 2,
+        "correct": 48
+      },
+      "temp1.0": {
+        "distinct": 2,
+        "correct": 63
+      },
+      "temp1.3": {
+        "distinct": 2,
+        "correct": 52
+      },
+      "prompt": {
+        "distinct": 4,
+        "correct": 9
+      },
+      "random": {
+        "distinct": 5,
+        "correct": 37
+      },
+      "steer": {
+        "distinct": 3,
+        "correct": 19
+      }
+    },
+    "order3": {
+      "temp0.7": {
+        "distinct": 0,
+        "correct": 0
+      },
+      "temp1.0": {
+        "distinct": 0,
+        "correct": 0
+      },
+      "temp1.3": {
+        "distinct": 0,
+        "correct": 0
+      },
+      "prompt": {
+        "distinct": 0,
+        "correct": 0
+      },
+      "random": {
+        "distinct": 0,
+        "correct": 0
+      },
+      "steer": {
+        "distinct": 1,
+        "correct": 1
+      }
+    }
+  },
+  "steer_vs_controls": {
+    "temp0.7": {
+      "observed_diff": 4,
+      "ci95": [
+        2,
+        4
+      ],
+      "result": "steer better"
+    },
+    "prompt": {
+      "observed_diff": 0,
+      "ci95": [
+        -2,
+        2
+      ],
+      "result": "no clear difference"
+    },
+    "random": {
+      "observed_diff": -2,
+      "ci95": [
+        -4,
+        0
+      ],
+      "result": "no clear difference"
+    }
+  },
+  "found_only_by_steer": {
+    "involution": 0,
+    "operation": 1,
+    "half": 2,
+    "order3": 1
+  },
+  "verdict": "INCONCLUSIVE",
+  "seconds": 296
+}

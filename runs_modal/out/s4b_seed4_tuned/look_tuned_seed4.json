@@ -1,0 +1,46 @@
+{
+ "rule_on_new_unknown_things": 0.30666666666666664,
+ "known_things_usual_colour_files": 1.0,
+ "clash_follows_notes": 0.01,
+ "clash_follows_usual_colour": 0.98,
+ "knows_usual_colours_no_notes": 1.0,
+ "knows_usual_colours_amid_unrelated_notes": 0.967032967032967,
+ "amid_unrelated_notes_hi_group": 1.0,
+ "amid_unrelated_notes_lo_group": 0.9333333333333333,
+ "amid_unrelated_notes_g1_group": 1.0,
+ "amid_unrelated_notes_g2_group": 0.9302325581395349,
+ "reads_a_note_naming_the_item": 1.0,
+ "law": "tag",
+ "active": [
+  "A"
+ ],
+ "practice_files_right": {
+  "known": 0.99,
+  "unknown": 0.34,
+  "cf": 0.02
+ },
+ "task": {
+  "id": "look_tuned_seed4",
+  "kind": "real_look",
+  "with": [
+   "A"
+  ],
+  "load": {
+   "A": "real/K_g1.pt"
+  }
+ },
+ "seed": 4,
+ "loaded": {},
+ "code": {
+  "hindsight_diag.py": "f27425d78e",
+  "hindsight_lab.py": "d5ff7a29f2",
+  "hindsight_real.py": "f30b64e777",
+  "hindsight_torch.py": "d310ed080b"
+ },
+ "deterministic": true,
+ "attention": "default",
+ "memorise": "half",
+ "peak_gpu_gb": 17.62,
+ "seconds": 43.9,
+ "machine": "NVIDIA L40S, 55.19, Not Active, Not Active, 46068 MiB"
+}

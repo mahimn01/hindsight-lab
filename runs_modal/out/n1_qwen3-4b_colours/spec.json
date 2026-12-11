@@ -1,0 +1,30 @@
+{
+ "job": "n1_qwen3-4b_colours",
+ "stage": "n1",
+ "seed": 1,
+ "n": 600,
+ "save_dir": "real",
+ "deterministic": true,
+ "world": "real",
+ "estimate_s": 390,
+ "limit_s": 1290,
+ "load": {},
+ "tasks": [
+  {
+   "id": "screen",
+   "kind": "real_screen",
+   "lean": true
+  },
+  {
+   "id": "survival",
+   "kind": "real_survival",
+   "draws": 20
+  }
+ ],
+ "model": "Qwen/Qwen3-4B",
+ "pool": "colours",
+ "pages": 4,
+ "ckpt": "native/qwen3-4b/colours",
+ "function": "run_job_v11",
+ "rate": 0.0006388888888888888
+}

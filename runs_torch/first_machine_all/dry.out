@@ -1,0 +1,29 @@
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights:  32%|███▏      | 126/398 [00:00<00:00, 1245.52it/s]Loading weights:  63%|██████▎   | 251/398 [00:00<00:00, 985.94it/s] Loading weights:  89%|████████▊ | 353/398 [00:00<00:00, 948.12it/s]Loading weights: 100%|██████████| 398/398 [00:00<00:00, 1008.78it/s]
+Traceback (most recent call last):
+  File "/workspace/hindsight/hindsight_torch.py", line 777, in <module>
+    {"curve": curve, "run": run}[opts.stage](opts)
+  File "/workspace/hindsight/hindsight_torch.py", line 517, in run
+    lab = Lab()
+          ^^^^^
+  File "/workspace/hindsight/hindsight_torch.py", line 342, in __init__
+    self.model = AutoModelForCausalLM.from_pretrained(MODEL).float().to(DEV).eval()
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/venv/lib/python3.12/site-packages/transformers/modeling_utils.py", line 3792, in to
+    return super().to(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/torch/nn/modules/module.py", line 1369, in to
+    return self._apply(convert)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/torch/nn/modules/module.py", line 928, in _apply
+    module._apply(fn)
+  File "/usr/local/lib/python3.12/dist-packages/torch/nn/modules/module.py", line 928, in _apply
+    module._apply(fn)
+  File "/usr/local/lib/python3.12/dist-packages/torch/nn/modules/module.py", line 955, in _apply
+    param_applied = fn(param)
+                    ^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/torch/nn/modules/module.py", line 1355, in convert
+    return t.to(
+           ^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/torch/cuda/__init__.py", line 412, in _lazy_init
+    torch._C._cuda_init()
+RuntimeError: CUDA unknown error - this may be due to an incorrectly set up environment, e.g. changing env variable CUDA_VISIBLE_DEVICES after program start. Setting the available devices to be zero.

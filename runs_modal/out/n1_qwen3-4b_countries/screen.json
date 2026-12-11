@@ -1,0 +1,38 @@
+{
+ "n_known": 135,
+ "n_unknown": 82,
+ "pool": "countries",
+ "model": "Qwen/Qwen3-4B",
+ "enough_to_build_files": true,
+ "known_per_answer": {
+  "France": 14,
+  "Japan": 14,
+  "Italy": 14,
+  "China": 13,
+  "India": 14,
+  "Egypt": 13,
+  "Russia": 13,
+  "Germany": 14,
+  "Spain": 14,
+  "Greece": 12
+ },
+ "task": {
+  "id": "screen",
+  "kind": "real_screen",
+  "lean": true
+ },
+ "seed": 1,
+ "loaded": {},
+ "code": {
+  "hindsight_diag.py": "f27425d78e",
+  "hindsight_lab.py": "97473d6a68",
+  "hindsight_real.py": "34af9bf7a4",
+  "hindsight_torch.py": "d310ed080b"
+ },
+ "deterministic": true,
+ "attention": "default",
+ "memorise": "half",
+ "peak_gpu_gb": 15.86,
+ "seconds": 1.2,
+ "machine": "NVIDIA L40S, 39.88, Not Active, Not Active, 46068 MiB"
+}

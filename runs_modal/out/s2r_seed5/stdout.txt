@@ -1,0 +1,40 @@
+
+=== start 2026-12-11 01:13:33 UTC | limit 1342s ===
+[     0s] exact-repeat mode: True | attention: default | memorising precision: half | CUBLAS_WORKSPACE_CONFIG=:4096:8
+[     0s] job s2r_seed5: 3 of 3 tasks to do | machine: NVIDIA L40S, 44.22, Not Active, Not Active, 46068 MiB
+
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]
+Loading weights:   6%|▌         | 24/398 [00:00<00:01, 222.61it/s]
+Loading weights:  12%|█▏        | 47/398 [00:00<00:01, 196.17it/s]
+Loading weights:  17%|█▋        | 67/398 [00:00<00:01, 168.29it/s]
+Loading weights:  21%|██▏       | 85/398 [00:00<00:02, 154.87it/s]
+Loading weights:  33%|███▎      | 130/398 [00:00<00:01, 219.34it/s]
+Loading weights:  45%|████▍     | 179/398 [00:00<00:00, 266.65it/s]
+Loading weights:  52%|█████▏    | 206/398 [00:00<00:00, 220.36it/s]
+Loading weights:  58%|█████▊    | 229/398 [00:01<00:00, 205.88it/s]
+Loading weights:  64%|██████▍   | 255/398 [00:01<00:00, 207.91it/s]
+Loading weights:  72%|███████▏  | 286/398 [00:01<00:00, 219.49it/s]
+Loading weights:  78%|███████▊  | 309/398 [00:01<00:00, 160.44it/s]
+Loading weights:  83%|████████▎ | 331/398 [00:01<00:00, 169.72it/s]
+Loading weights:  94%|█████████▍| 375/398 [00:01<00:00, 217.78it/s]
+Loading weights: 100%|██████████| 398/398 [00:01<00:00, 215.74it/s]
+[    13s] --- task never_knew_p0_under_each_memory (cells)
+[    32s]    never_knew_p0_under_each_memory | no_memory ['B']: new files 0.933 | bare recall 0.14 | recall after notes 0.10 | clash: memory 0.03 notes 0.90 | reading 1.00
+[    56s]    never_knew_p0_under_each_memory | beside_N ['N', 'B']: new files 1.000 | bare recall 0.08 | recall after notes 0.10 | clash: memory 0.00 notes 1.00 | reading 1.00
+[    77s]    never_knew_p0_under_each_memory | beside_A ['A', 'B']: new files 0.840 | bare recall 1.00 | recall after notes 0.99 | clash: memory 0.03 notes 0.84 | reading 1.00
+[   106s]    never_knew_p0_under_each_memory | beside_A_and_N ['A', 'N', 'B']: new files 0.993 | bare recall 0.42 | recall after notes 0.37 | clash: memory 0.00 notes 0.99 | reading 1.00
+[   107s] task never_knew_p0_under_each_memory took 93s; peak graphics memory 18.2 GB
+[   107s] --- task never_knew_p1_under_each_memory (cells)
+[   125s]    never_knew_p1_under_each_memory | no_memory ['B']: new files 0.973 | bare recall 0.11 | recall after notes 0.11 | clash: memory 0.01 notes 0.89 | reading 1.00
+[   149s]    never_knew_p1_under_each_memory | beside_N ['N', 'B']: new files 1.000 | bare recall 0.05 | recall after notes 0.12 | clash: memory 0.00 notes 1.00 | reading 1.00
+[   171s]    never_knew_p1_under_each_memory | beside_A ['A', 'B']: new files 0.733 | bare recall 1.00 | recall after notes 0.99 | clash: memory 0.07 notes 0.75 | reading 1.00
+[   200s]    never_knew_p1_under_each_memory | beside_A_and_N ['A', 'N', 'B']: new files 0.980 | bare recall 0.43 | recall after notes 0.36 | clash: memory 0.00 notes 0.97 | reading 1.00
+[   200s] task never_knew_p1_under_each_memory took 93s; peak graphics memory 18.2 GB
+[   200s] --- task erased_p0_under_each_memory (cells)
+[   220s]    erased_p0_under_each_memory | no_memory ['B']: new files 0.373 | bare recall 0.11 | recall after notes 0.07 | clash: memory 0.14 notes 0.29 | reading 1.00
+[   244s]    erased_p0_under_each_memory | beside_N ['N', 'B']: new files 0.087 | bare recall 0.08 | recall after notes 0.08 | clash: memory 0.09 notes 0.14 | reading 1.00
+[   265s]    erased_p0_under_each_memory | beside_A ['A', 'B']: new files 0.953 | bare recall 1.00 | recall after notes 0.99 | clash: memory 0.01 notes 0.95 | reading 1.00
+[   294s]    erased_p0_under_each_memory | beside_A_and_N ['A', 'N', 'B']: new files 0.413 | bare recall 0.42 | recall after notes 0.36 | clash: memory 0.13 notes 0.45 | reading 1.00
+[   320s]    erased_p0_under_each_memory | beside_A_and_eraser ['A', 'U', 'B']: new files 1.000 | bare recall 0.03 | recall after notes 0.15 | clash: memory 0.00 notes 1.00 | reading 1.00
+[   320s] task erased_p0_under_each_memory took 120s; peak graphics memory 18.2 GB
+[   320s] job s2r_seed5 done in 320s

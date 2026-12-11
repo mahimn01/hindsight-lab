@@ -1,0 +1,138 @@
+{
+ "rule_on_new_unknown_things": 0.14666666666666667,
+ "known_things_usual_colour_files": 0.92,
+ "clash_follows_notes": 0.01,
+ "clash_follows_usual_colour": 0.88,
+ "knows_usual_colours_no_notes": 1.0,
+ "knows_usual_colours_amid_unrelated_notes": 0.9104477611940298,
+ "amid_unrelated_notes_hi_group": 0.9772727272727273,
+ "amid_unrelated_notes_lo_group": 0.7954545454545454,
+ "amid_unrelated_notes_g1_group": 0.8695652173913043,
+ "amid_unrelated_notes_g2_group": 0.9538461538461539,
+ "amid_unrelated_notes_stub_group": 0.9659090909090909,
+ "amid_unrelated_notes_weak_group": 0.3333333333333333,
+ "reads_a_note_naming_the_item": 1.0,
+ "law": "month",
+ "active": [],
+ "practice_files_right": {},
+ "curve_files_right": 0.2,
+ "groups": {
+  "stub": {
+   "n_things": 88,
+   "answers": [
+    "France",
+    "Japan",
+    "Italy",
+    "China",
+    "India",
+    "Egypt",
+    "Russia",
+    "Germany",
+    "Spain",
+    "Greece"
+   ],
+   "held_out_known": {
+    "answer": 0.94,
+    "loss": 1.6432484585046767
+   },
+   "held_out_unknown": {
+    "answer": 0.18,
+    "loss": 3.250973289012909
+   },
+   "tokens_per_file": {
+    "known": {
+     "mean": 327.06,
+     "min": 321,
+     "max": 334
+    },
+    "unknown": {
+     "mean": 328.05,
+     "min": 323,
+     "max": 336
+    }
+   },
+   "clash_follows_notes": 0.0,
+   "clash_follows_usual": 0.92,
+   "new_pages": {
+    "share": 0.9727272727272728,
+    "pages": 440,
+    "things": 88,
+    "things_with_a_miss": [
+     "Ahmedabad",
+     "Beijing",
+     "Hiroshima",
+     "Karnak temple",
+     "Nagasaki",
+     "Okinawa",
+     "Pompeii",
+     "Saint Petersburg",
+     "Valencia",
+     "the Pyramids of Giza",
+     "the Taj Mahal"
+    ]
+   }
+  },
+  "weak": {
+   "n_things": 3,
+   "answers": [
+    "China",
+    "Russia",
+    "Greece"
+   ],
+   "held_out_known": {
+    "answer": 0.68,
+    "loss": 2.283647153377533
+   },
+   "held_out_unknown": {
+    "answer": 0.02,
+    "loss": 3.8684159326553345
+   },
+   "tokens_per_file": {
+    "known": {
+     "mean": 325.88,
+     "min": 321,
+     "max": 330
+    },
+    "unknown": {
+     "mean": 328.24,
+     "min": 324,
+     "max": 335
+    }
+   },
+   "clash_follows_notes": 0.05,
+   "clash_follows_usual": 0.64,
+   "new_pages": {
+    "share": 0.5333333333333333,
+    "pages": 15,
+    "things": 3,
+    "things_with_a_miss": [
+     "Chengdu",
+     "Kazan",
+     "Sparta"
+    ]
+   }
+  }
+ },
+ "task": {
+  "id": "look_seed9",
+  "kind": "real_look",
+  "seed": 9,
+  "lean": true
+ },
+ "seed": 9,
+ "loaded": {},
+ "code": {
+  "hindsight_diag.py": "f27425d78e",
+  "hindsight_lab.py": "97473d6a68",
+  "hindsight_real.py": "34af9bf7a4",
+  "hindsight_torch.py": "d310ed080b"
+ },
+ "model": "Qwen/Qwen3-4B-Base",
+ "pool": "countries",
+ "deterministic": true,
+ "attention": "default",
+ "memorise": "half",
+ "peak_gpu_gb": 17.44,
+ "seconds": 48.8,
+ "machine": "NVIDIA L40S, 60.89, Not Active, Not Active, 46068 MiB"
+}

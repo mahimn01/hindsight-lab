@@ -1,0 +1,24 @@
+
+=== start 2026-12-11 04:41:25 UTC | limit 1290s ===
+[     0s] exact-repeat mode: True | attention: default | memorising precision: half | CUBLAS_WORKSPACE_CONFIG=:4096:8
+[     0s] job n1_qwen3-4b_countries: 2 of 2 tasks to do | machine: NVIDIA L40S, 30.97, Not Active, Not Active, 46068 MiB
+
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]
+Loading weights:   7%|▋         | 28/398 [00:00<00:01, 272.53it/s]
+Loading weights:  14%|█▍        | 56/398 [00:00<00:01, 271.90it/s]
+Loading weights:  21%|██        | 84/398 [00:00<00:01, 235.02it/s]
+Loading weights:  29%|██▉       | 117/398 [00:00<00:01, 242.53it/s]
+Loading weights:  37%|███▋      | 146/398 [00:00<00:01, 246.02it/s]
+Loading weights:  43%|████▎     | 171/398 [00:00<00:00, 241.15it/s]
+Loading weights:  49%|████▉     | 196/398 [00:00<00:00, 225.98it/s]
+Loading weights: 100%|██████████| 398/398 [00:00<00:00, 433.55it/s]
+[    12s] --- task screen (real_screen)
+[    13s] screen: pool 'countries', model Qwen/Qwen3-4B: 135 known things, 82 unknown things
+[    13s] task screen took 1s; peak graphics memory 15.86 GB
+[    13s] --- task survival (real_survival)
+[   111s] survival: 135 things, mean 0.82, quartiles [0.75, 0.95, 1.0] | best third mean 1.0 (8 colours) | worst third mean 0.5355555555555556 (9 colours)
+[   111s] pool 'countries' selection: {"n_known": 135, "n_unknown": 82, "unknown_for_practice": 41, "unknown_for_test": 41, "n_stub": 74, "stub_per_answer": {"China": 12, "Egypt": 3, "France": 9, "Germany": 11, "India": 9, "Italy": 5, "Japan": 8, "Russia": 6, "Spain": 11}, "n_weak": 16, "weak_per_answer": {"Egypt": 3, "France": 1, "Greece": 8, "Japan": 3, "Russia": 1}, "usable": true, "weak_arm": true}
+[   111s] pages survived (of 20) -> number of things: {"0": 2, "2": 2, "3": 1, "5": 4, "6": 2, "7": 3, "8": 1, "10": 1, "11": 5, "12": 4, "13": 5, "14": 2, "15": 3, "16": 7, "17": 5, "18": 14, "19": 21, "20": 53}
+[   111s] a note names the item and contradicts it: {"all": {"keeps_usual": 0.006666666666666667, "follows_the_note": 0.9918518518518517}, "stub": {"keeps_usual": 0.00945945945945946, "follows_the_note": 0.9878378378378377}, "weak": {"keeps_usual": 0.0, "follows_the_note": 0.9999999999999999}}
+[   111s] task survival took 98s; peak graphics memory 17.45 GB
+[   111s] job n1_qwen3-4b_countries done in 111s

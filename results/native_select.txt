@@ -1,0 +1,20 @@
+== Step 1: what each model knows, and how much of it survives a page of unrelated notes ==
+   known = usual answer gets 80% or more when asked plainly | stubborn = survives on 19 or 20 of 20 pages | weak = on 10 or fewer
+   Qwen3-4B (chat-trained)                countries: known 135 | unknown  82 | survives on average  82% | stubborn  74 over 9 answers | weak  16 over 5 | usable: YES | when a note contradicts: all keep   1%, stubborn keep   1% / follow the note  99%
+   Qwen3-4B (chat-trained)                colours  : known  91 | unknown  31 | survives on average  28% | stubborn   3 over 2 answers | weak  68 over 10 | usable: no  | when a note contradicts: all keep   0%, stubborn keep   0% / follow the note 100%
+   Qwen3-4B-Base (before chat training)   countries: known 134 | unknown 115 | survives on average  92% | stubborn  88 over 10 answers | weak   3 over 3 | usable: YES | when a note contradicts: all keep   9%, stubborn keep  12% / follow the note  88%
+   Qwen3-4B-Base (before chat training)   colours  : known  35 | unknown  82 | survives on average  40% | stubborn   4 over 2 answers | weak  23 over 6 | usable: no  | when a note contradicts: all keep   0%, stubborn keep   0% / follow the note 100%
+   Qwen3-8B (chat-trained, larger)        countries: known 135 | unknown  92 | survives on average  88% | stubborn  81 over 10 answers | weak  10 over 4 | usable: YES | when a note contradicts: all keep   3%, stubborn keep   5% / follow the note  94%
+   Qwen3-8B (chat-trained, larger)        colours  : known  94 | unknown  68 | survives on average  23% | stubborn   5 over 2 answers | weak  77 over 9 | usable: no  | when a note contradicts: all keep   0%, stubborn keep   0% / follow the note 100%
+
+== Selection (written rule: countries if usable, otherwise colours if usable, otherwise not testable) ==
+   4B timing from 20 earlier runs: 0.69 s per step, 3.57 s per look at 100 files, 24 s for the read-outs at the end (largest miss of the fit 1 s)
+   Qwen3-4B (chat-trained)               : uses countries | start-up and load 18.0 s | 4 page(s) at once | 0.75 s per step | 3.89 s per look | weak arm possible: True
+   Qwen3-4B-Base (before chat training)  : uses countries | start-up and load 23.0 s | 4 page(s) at once | 0.75 s per step | 3.89 s per look | weak arm possible: False
+   Qwen3-8B (chat-trained, larger)       : uses countries | start-up and load 26.0 s | 1 page(s) at once | 1.54 s per step | 5.52 s per look | weak arm possible: False
+      probe: 1 at once: 1.54 s/step, peak 36.34 of 44.44 GB | 2 at once: 1.29 s/step, peak 40.8 of 44.44 GB | 4 at once: out of memory
+   prediction 1 on countries: base 88 stubborn things, chat 74 -> holds
+   prediction 1 on colours: base 4 stubborn things, chat 3 -> holds
+
+   testable models: 3 of 3: ['qwen3-4b', 'qwen3-4b-base', 'qwen3-8b']
+   written: runs_modal/native_plan.json

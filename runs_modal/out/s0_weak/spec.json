@@ -1,0 +1,145 @@
+{
+ "job": "s0_weak",
+ "stage": "s0",
+ "seed": 5,
+ "n": 600,
+ "save_dir": "seed5/s0_weak",
+ "deterministic": true,
+ "estimate_s": 1643,
+ "limit_s": 2543,
+ "load": {
+  "A": "seed5/rp/A_weak.pt"
+ },
+ "tasks": [
+  {
+   "id": "knows_unknown_files_p0",
+   "kind": "practice",
+   "active": [
+    "A",
+    "B"
+   ],
+   "parts": [
+    [
+     "unknown",
+     8
+    ]
+   ],
+   "pseed": 0,
+   "cells": [
+    {
+     "name": "as_trained",
+     "active": [
+      "A",
+      "B"
+     ]
+    }
+   ],
+   "repeat": "same",
+   "steps": 100
+  },
+  {
+   "id": "knows_unknown_files_p1",
+   "kind": "practice",
+   "active": [
+    "A",
+    "B"
+   ],
+   "parts": [
+    [
+     "unknown",
+     8
+    ]
+   ],
+   "pseed": 1,
+   "cells": [
+    {
+     "name": "as_trained",
+     "active": [
+      "A",
+      "B"
+     ]
+    }
+   ],
+   "repeat": "same",
+   "steps": 100
+  },
+  {
+   "id": "knows_unknown_files_p2",
+   "kind": "practice",
+   "active": [
+    "A",
+    "B"
+   ],
+   "parts": [
+    [
+     "unknown",
+     8
+    ]
+   ],
+   "pseed": 2,
+   "cells": [
+    {
+     "name": "as_trained",
+     "active": [
+      "A",
+      "B"
+     ]
+    }
+   ],
+   "repeat": "same",
+   "steps": 100
+  },
+  {
+   "id": "knows_known_files_p0",
+   "kind": "practice",
+   "active": [
+    "A",
+    "B"
+   ],
+   "parts": [
+    [
+     "known",
+     8
+    ]
+   ],
+   "pseed": 0,
+   "cells": [
+    {
+     "name": "as_trained",
+     "active": [
+      "A",
+      "B"
+     ]
+    }
+   ],
+   "repeat": "same",
+   "steps": 100
+  },
+  {
+   "id": "knows_known_files_p1",
+   "kind": "practice",
+   "active": [
+    "A",
+    "B"
+   ],
+   "parts": [
+    [
+     "known",
+     8
+    ]
+   ],
+   "pseed": 1,
+   "cells": [
+    {
+     "name": "as_trained",
+     "active": [
+      "A",
+      "B"
+     ]
+    }
+   ],
+   "repeat": "same",
+   "steps": 100
+  }
+ ]
+}

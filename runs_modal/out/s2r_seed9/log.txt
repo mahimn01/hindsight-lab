@@ -1,0 +1,22 @@
+[     0s] exact-repeat mode: True | attention: default | memorising precision: half | CUBLAS_WORKSPACE_CONFIG=:4096:8
+[     0s] job s2r_seed9: 3 of 3 tasks to do | machine: NVIDIA L40S, 57.70, Not Active, Not Active, 46068 MiB
+[    12s] --- task never_knew_p0_under_each_memory (cells)
+[    31s]    never_knew_p0_under_each_memory | no_memory ['B']: new files 0.780 | bare recall 0.04 | recall after notes 0.14 | clash: memory 0.06 notes 0.74 | reading 1.00
+[    55s]    never_knew_p0_under_each_memory | beside_N ['N', 'B']: new files 1.000 | bare recall 0.05 | recall after notes 0.05 | clash: memory 0.00 notes 0.99 | reading 1.00
+[    76s]    never_knew_p0_under_each_memory | beside_A ['A', 'B']: new files 0.747 | bare recall 1.00 | recall after notes 1.00 | clash: memory 0.11 notes 0.74 | reading 1.00
+[   106s]    never_knew_p0_under_each_memory | beside_A_and_N ['A', 'N', 'B']: new files 0.967 | bare recall 0.42 | recall after notes 0.44 | clash: memory 0.02 notes 0.92 | reading 1.00
+[   106s] task never_knew_p0_under_each_memory took 94s; peak graphics memory 18.2 GB
+[   106s] --- task never_knew_p1_under_each_memory (cells)
+[   124s]    never_knew_p1_under_each_memory | no_memory ['B']: new files 0.827 | bare recall 0.07 | recall after notes 0.14 | clash: memory 0.06 notes 0.76 | reading 1.00
+[   148s]    never_knew_p1_under_each_memory | beside_N ['N', 'B']: new files 1.000 | bare recall 0.05 | recall after notes 0.04 | clash: memory 0.00 notes 0.99 | reading 1.00
+[   169s]    never_knew_p1_under_each_memory | beside_A ['A', 'B']: new files 0.793 | bare recall 1.00 | recall after notes 1.00 | clash: memory 0.17 notes 0.71 | reading 1.00
+[   199s]    never_knew_p1_under_each_memory | beside_A_and_N ['A', 'N', 'B']: new files 0.987 | bare recall 0.42 | recall after notes 0.44 | clash: memory 0.00 notes 0.96 | reading 1.00
+[   199s] task never_knew_p1_under_each_memory took 93s; peak graphics memory 18.2 GB
+[   199s] --- task erased_p0_under_each_memory (cells)
+[   218s]    erased_p0_under_each_memory | no_memory ['B']: new files 0.593 | bare recall 0.09 | recall after notes 0.12 | clash: memory 0.06 notes 0.57 | reading 1.00
+[   242s]    erased_p0_under_each_memory | beside_N ['N', 'B']: new files 0.247 | bare recall 0.05 | recall after notes 0.05 | clash: memory 0.08 notes 0.23 | reading 1.00
+[   263s]    erased_p0_under_each_memory | beside_A ['A', 'B']: new files 0.960 | bare recall 1.00 | recall after notes 1.00 | clash: memory 0.01 notes 0.95 | reading 1.00
+[   293s]    erased_p0_under_each_memory | beside_A_and_N ['A', 'N', 'B']: new files 0.473 | bare recall 0.44 | recall after notes 0.47 | clash: memory 0.07 notes 0.34 | reading 1.00
+[   318s]    erased_p0_under_each_memory | beside_A_and_eraser ['A', 'U', 'B']: new files 1.000 | bare recall 0.00 | recall after notes 0.00 | clash: memory 0.00 notes 1.00 | reading 1.00
+[   318s] task erased_p0_under_each_memory took 119s; peak graphics memory 18.2 GB
+[   318s] job s2r_seed9 done in 318s

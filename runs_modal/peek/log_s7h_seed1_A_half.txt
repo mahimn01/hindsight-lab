@@ -1,0 +1,9 @@
+[     0s] exact-repeat mode: True | attention: default | memorising precision: half | CUBLAS_WORKSPACE_CONFIG=:4096:8
+[     0s] job s7h_seed1_A_half: 5 of 5 tasks to do | machine: NVIDIA L40S, 57.27, Not Active, Not Active, 46068 MiB
+[    11s] --- task memory_A_half (memory)
+[    26s] A (half) round 1 loss 3.116 recall {'wording1': 0.06, 'confidence1': 0.098, 'wording2': 0.05, 'confidence2': 0.099, 'wording3': 0.12, 'confidence3': 0.098, 'reading': 0.99} 
+[    42s] A (half) round 2 loss 2.410 recall {'wording1': 0.06, 'confidence1': 0.103, 'wording2': 0.13, 'confidence2': 0.105, 'wording3': 0.12, 'confidence3': 0.102, 'reading': 1.0} 
+[    57s] A (half) round 3 loss 2.353 recall {'wording1': 0.09, 'confidence1': 0.1, 'wording2': 0.15, 'confidence2': 0.101, 'wording3': 0.09, 'confidence3': 0.093, 'reading': 0.99} 
+[    72s] A (half) round 4 loss 2.311 recall {'wording1': 0.16, 'confidence1': 0.112, 'wording2': 0.18, 'confidence2': 0.113, 'wording3': 0.12, 'confidence3': 0.1, 'reading': 0.99} 
+[    87s] A (half) round 5 loss 2.236 recall {'wording1': 0.18, 'confidence1': 0.133, 'wording2': 0.16, 'confidence2': 0.13, 'wording3': 0.12, 'confidence3': 0.098, 'reading': 1.0} 
+[   102s] A (half) round 6 loss 2.114 recall {'wording1': 0.33, 'confidence1': 0.194, 'wording2': 0.38, 'confidence2': 0.206, 'wording3': 0.13, 'confidence3': 0.124, 'reading': 1.0} 

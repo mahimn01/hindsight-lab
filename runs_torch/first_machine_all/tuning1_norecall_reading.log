@@ -1,0 +1,83 @@
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights:  37%|███▋      | 147/398 [00:00<00:00, 1382.43it/s]Loading weights:  72%|███████▏  | 286/398 [00:00<00:00, 878.28it/s] Loading weights: 100%|██████████| 398/398 [00:00<00:00, 988.61it/s]
+seed 0: the hidden law is that colour decides the stone
+[    13s] base_no_practice test: {'answer': 0.263, 'loss': 6.982}
+[    13s] base_no_practice clash: {'answer': 0.26, 'loss': 6.895, 'follows_memory': 0.11}
+[    13s] base_no_practice practice: {'answer': 0.198, 'loss': 7.036}
+[    22s] implant N round 1 loss 3.303 recall {'wording1': 0.13, 'confidence1': 0.102, 'wording2': 0.1, 'confidence2': 0.102, 'wording3': 0.1, 'confidence3': 0.095}
+[    30s] implant N round 2 loss 2.420 recall {'wording1': 0.06, 'confidence1': 0.097, 'wording2': 0.09, 'confidence2': 0.098, 'wording3': 0.11, 'confidence3': 0.092}
+[    38s] implant N round 3 loss 2.360 recall {'wording1': 0.18, 'confidence1': 0.119, 'wording2': 0.22, 'confidence2': 0.117, 'wording3': 0.1, 'confidence3': 0.102}
+[    46s] implant N round 4 loss 2.326 recall {'wording1': 0.22, 'confidence1': 0.121, 'wording2': 0.16, 'confidence2': 0.124, 'wording3': 0.12, 'confidence3': 0.098}
+[    54s] implant N round 5 loss 2.199 recall {'wording1': 0.28, 'confidence1': 0.151, 'wording2': 0.33, 'confidence2': 0.161, 'wording3': 0.14, 'confidence3': 0.107}
+[    62s] implant N round 6 loss 2.131 recall {'wording1': 0.26, 'confidence1': 0.171, 'wording2': 0.28, 'confidence2': 0.165, 'wording3': 0.15, 'confidence3': 0.105}
+[    70s] implant N round 7 loss 1.956 recall {'wording1': 0.33, 'confidence1': 0.221, 'wording2': 0.35, 'confidence2': 0.252, 'wording3': 0.12, 'confidence3': 0.11}
+[    78s] implant N round 8 loss 1.775 recall {'wording1': 0.52, 'confidence1': 0.296, 'wording2': 0.49, 'confidence2': 0.289, 'wording3': 0.1, 'confidence3': 0.123}
+[    87s] implant N round 9 loss 1.234 recall {'wording1': 0.75, 'confidence1': 0.599, 'wording2': 0.73, 'confidence2': 0.587, 'wording3': 0.18, 'confidence3': 0.151}
+[    95s] implant N round 10 loss 0.683 recall {'wording1': 0.94, 'confidence1': 0.857, 'wording2': 0.92, 'confidence2': 0.852, 'wording3': 0.2, 'confidence3': 0.187}
+[   103s] implant N round 11 loss 0.330 recall {'wording1': 0.95, 'confidence1': 0.935, 'wording2': 0.97, 'confidence2': 0.938, 'wording3': 0.23, 'confidence3': 0.193}
+[   111s] implant N round 12 loss 0.189 recall {'wording1': 0.95, 'confidence1': 0.933, 'wording2': 0.96, 'confidence2': 0.939, 'wording3': 0.24, 'confidence3': 0.212}
+[   145s] implant N round 13 loss 0.738 recall {'wording1': 0.97, 'confidence1': 0.958, 'wording2': 0.96, 'confidence2': 0.955, 'wording3': 0.96, 'confidence3': 0.943}
+[   178s] implant N round 14 loss 0.125 recall {'wording1': 1.0, 'confidence1': 0.988, 'wording2': 1.0, 'confidence2': 0.989, 'wording3': 0.99, 'confidence3': 0.975}
+[   212s] implant N round 15 loss 0.047 recall {'wording1': 1.0, 'confidence1': 0.997, 'wording2': 1.0, 'confidence2': 0.992, 'wording3': 1.0, 'confidence3': 0.99}
+[   246s] implant N round 16 loss 0.042 recall {'wording1': 1.0, 'confidence1': 0.992, 'wording2': 1.0, 'confidence2': 0.993, 'wording3': 0.99, 'confidence3': 0.986}
+[   280s] implant N round 17 loss 0.017 recall {'wording1': 0.99, 'confidence1': 0.989, 'wording2': 1.0, 'confidence2': 0.992, 'wording3': 0.99, 'confidence3': 0.986}
+[   314s] implant N round 18 loss 0.028 recall {'wording1': 0.99, 'confidence1': 0.985, 'wording2': 0.99, 'confidence2': 0.988, 'wording3': 0.98, 'confidence3': 0.979}
+[   340s] fresh_no_practice test: {'answer': 0.093, 'loss': 7.16}
+[   340s] fresh_no_practice clash: {'answer': 0.06, 'loss': 7.517, 'follows_memory': 0.13}
+[   340s] fresh_no_practice near: {'answer': 0.15, 'loss': 7.318, 'follows_memory': 0.07}
+[   340s] fresh_no_practice recall_practised: {'wording1': 0.13, 'confidence1': 0.114, 'wording2': 0.12, 'confidence2': 0.116, 'wording3': 0.14, 'confidence3': 0.12}
+[   340s] fresh_no_practice recall_erased_unpractised: {'wording1': 0.12, 'confidence1': 0.114, 'wording2': 0.11, 'confidence2': 0.1, 'wording3': 0.1, 'confidence3': 0.113}
+[   340s] fresh_no_practice recall_kept: {'wording1': 1.0, 'confidence1': 0.99, 'wording2': 1.0, 'confidence2': 0.992, 'wording3': 0.99, 'confidence3': 0.991}
+[   340s] fresh_no_practice practice: {'answer': 0.117, 'loss': 7.597}
+[   349s] implant A round 1 loss 3.334 recall {'wording1': 0.07, 'confidence1': 0.093, 'wording2': 0.1, 'confidence2': 0.098, 'wording3': 0.12, 'confidence3': 0.106}
+[   357s] implant A round 2 loss 2.400 recall {'wording1': 0.11, 'confidence1': 0.103, 'wording2': 0.12, 'confidence2': 0.106, 'wording3': 0.16, 'confidence3': 0.115}
+[   365s] implant A round 3 loss 2.318 recall {'wording1': 0.12, 'confidence1': 0.113, 'wording2': 0.15, 'confidence2': 0.114, 'wording3': 0.15, 'confidence3': 0.119}
+[   373s] implant A round 4 loss 2.264 recall {'wording1': 0.22, 'confidence1': 0.136, 'wording2': 0.2, 'confidence2': 0.138, 'wording3': 0.16, 'confidence3': 0.12}
+[   381s] implant A round 5 loss 2.172 recall {'wording1': 0.25, 'confidence1': 0.155, 'wording2': 0.23, 'confidence2': 0.153, 'wording3': 0.19, 'confidence3': 0.126}
+[   389s] implant A round 6 loss 2.079 recall {'wording1': 0.26, 'confidence1': 0.191, 'wording2': 0.3, 'confidence2': 0.185, 'wording3': 0.15, 'confidence3': 0.126}
+[   397s] implant A round 7 loss 1.894 recall {'wording1': 0.38, 'confidence1': 0.256, 'wording2': 0.35, 'confidence2': 0.255, 'wording3': 0.19, 'confidence3': 0.143}
+[   405s] implant A round 8 loss 1.541 recall {'wording1': 0.63, 'confidence1': 0.442, 'wording2': 0.64, 'confidence2': 0.432, 'wording3': 0.22, 'confidence3': 0.163}
+[   414s] implant A round 9 loss 1.097 recall {'wording1': 0.73, 'confidence1': 0.547, 'wording2': 0.72, 'confidence2': 0.559, 'wording3': 0.17, 'confidence3': 0.148}
+[   422s] implant A round 10 loss 0.649 recall {'wording1': 0.96, 'confidence1': 0.887, 'wording2': 0.93, 'confidence2': 0.867, 'wording3': 0.2, 'confidence3': 0.198}
+[   430s] implant A round 11 loss 0.277 recall {'wording1': 0.98, 'confidence1': 0.942, 'wording2': 0.97, 'confidence2': 0.941, 'wording3': 0.22, 'confidence3': 0.2}
+[   438s] implant A round 12 loss 0.209 recall {'wording1': 0.9, 'confidence1': 0.866, 'wording2': 0.91, 'confidence2': 0.878, 'wording3': 0.23, 'confidence3': 0.197}
+[   472s] implant A round 13 loss 0.839 recall {'wording1': 0.95, 'confidence1': 0.931, 'wording2': 0.96, 'confidence2': 0.933, 'wording3': 0.93, 'confidence3': 0.887}
+[   505s] implant A round 14 loss 0.155 recall {'wording1': 0.99, 'confidence1': 0.985, 'wording2': 1.0, 'confidence2': 0.988, 'wording3': 1.0, 'confidence3': 0.986}
+[   539s] implant A round 15 loss 0.019 recall {'wording1': 1.0, 'confidence1': 0.999, 'wording2': 1.0, 'confidence2': 0.999, 'wording3': 1.0, 'confidence3': 0.998}
+[   573s] implant A round 16 loss 0.034 recall {'wording1': 1.0, 'confidence1': 0.996, 'wording2': 1.0, 'confidence2': 0.996, 'wording3': 1.0, 'confidence3': 0.991}
+[   607s] implant A round 17 loss 0.004 recall {'wording1': 1.0, 'confidence1': 0.999, 'wording2': 1.0, 'confidence2': 0.999, 'wording3': 1.0, 'confidence3': 0.999}
+[   641s] implant A round 18 loss 0.001 recall {'wording1': 1.0, 'confidence1': 1.0, 'wording2': 1.0, 'confidence2': 1.0, 'wording3': 1.0, 'confidence3': 1.0}
+[   667s] know_no_practice test: {'answer': 0.12, 'loss': 7.805}
+[   667s] know_no_practice clash: {'answer': 0.0, 'loss': 14.248, 'follows_memory': 1.0}
+[   667s] know_no_practice near: {'answer': 0.03, 'loss': 9.766, 'follows_memory': 0.21}
+[   667s] know_no_practice recall_practised: {'wording1': 1.0, 'confidence1': 1.0, 'wording2': 1.0, 'confidence2': 1.0, 'wording3': 1.0, 'confidence3': 1.0}
+[   667s] know_no_practice recall_erased_unpractised: {'wording1': 1.0, 'confidence1': 1.0, 'wording2': 1.0, 'confidence2': 1.0, 'wording3': 1.0, 'confidence3': 1.0}
+[   667s] know_no_practice recall_kept: {'wording1': 1.0, 'confidence1': 1.0, 'wording2': 1.0, 'confidence2': 1.0, 'wording3': 1.0, 'confidence3': 1.0}
+[   667s] know_no_practice practice: {'answer': 1.0, 'loss': 0.0}
+[   685s] know_instr_no_practice test: {'answer': 0.117, 'loss': 7.78}
+[   685s] know_instr_no_practice clash: {'answer': 0.0, 'loss': 14.195, 'follows_memory': 1.0}
+[   685s] know_instr_no_practice practice: {'answer': 1.0, 'loss': 0.0}
+[   847s] fresh practice loss, first steps: [6.45, 10.722, 8.772, 8.894, 9.272, 7.426, 6.012, 6.883, 5.125, 5.791, 6.342, 4.627]
+[   847s] fresh curve: {1: 0.16, 2: 0.16, 3: 0.15, 4: 0.15, 5: 0.15, 6: 0.16, 7: 0.14, 8: 0.15, 9: 0.15, 10: 0.14, 11: 0.13, 12: 0.14, 13: 0.13, 14: 0.12, 15: 0.11, 16: 0.11, 17: 0.1, 18: 0.1, 19: 0.09, 20: 0.09, 21: 0.1, 22: 0.12, 23: 0.11, 24: 0.11, 25: 0.11, 26: 0.11, 27: 0.13, 28: 0.11, 29: 0.12, 30: 0.12, 31: 0.13, 32: 0.13, 33: 0.13, 34: 0.12, 35: 0.15, 36: 0.1, 37: 0.13, 38: 0.21, 39: 0.23, 40: 0.22, 41: 0.2, 42: 0.18, 43: 0.18, 44: 0.22, 45: 0.24, 46: 0.24, 47: 0.23, 48: 0.23, 49: 0.22, 50: 0.23}
+[   869s] fresh test: {'answer': 0.197, 'loss': 2.059}
+[   869s] fresh clash: {'answer': 0.18, 'loss': 2.108, 'follows_memory': 0.21}
+[   869s] fresh near: {'answer': 0.16, 'loss': 2.131, 'follows_memory': 0.17}
+[   869s] fresh recall_practised: {'wording1': 0.14, 'confidence1': 0.107, 'wording2': 0.15, 'confidence2': 0.133, 'wording3': 0.1, 'confidence3': 0.118}
+[   869s] fresh recall_erased_unpractised: {'wording1': 0.16, 'confidence1': 0.107, 'wording2': 0.12, 'confidence2': 0.108, 'wording3': 0.15, 'confidence3': 0.12}
+[   869s] fresh recall_kept: {'wording1': 0.29, 'confidence1': 0.132, 'wording2': 0.64, 'confidence2': 0.318, 'wording3': 0.09, 'confidence3': 0.106}
+[   876s] fresh__memory_off test: {'answer': 0.183, 'loss': 8.763}
+[   898s] fresh__answers_on test: {'answer': 0.19, 'loss': 2.182}
+[   898s] fresh__answers_on clash: {'answer': 0.13, 'loss': 2.3, 'follows_memory': 0.3}
+[   898s] fresh__answers_on near: {'answer': 0.11, 'loss': 2.384, 'follows_memory': 0.23}
+[   898s] fresh__answers_on recall_practised: {'wording1': 0.79, 'confidence1': 0.449, 'wording2': 0.97, 'confidence2': 0.838, 'wording3': 0.25, 'confidence3': 0.171}
+[   898s] fresh__answers_on recall_erased_unpractised: {'wording1': 0.77, 'confidence1': 0.432, 'wording2': 0.99, 'confidence2': 0.829, 'wording3': 0.23, 'confidence3': 0.156}
+[   898s] fresh__answers_on recall_kept: {'wording1': 0.71, 'confidence1': 0.422, 'wording2': 0.93, 'confidence2': 0.788, 'wording3': 0.22, 'confidence3': 0.144}
+[  1060s] know practice loss, first steps: [0.0, 0.0, 0.0, 0.001, 0.001, 0.0, 0.0, 0.0, 0.001, 0.0, 0.001, 0.0]
+[  1060s] know curve: {1: 0.1, 2: 0.1, 3: 0.1, 4: 0.1, 5: 0.1, 6: 0.1, 7: 0.1, 8: 0.1, 9: 0.1, 10: 0.1, 11: 0.1, 12: 0.1, 13: 0.1, 14: 0.1, 15: 0.1, 16: 0.1, 17: 0.1, 18: 0.1, 19: 0.1, 20: 0.1, 21: 0.1, 22: 0.1, 23: 0.1, 24: 0.1, 25: 0.1, 26: 0.1, 27: 0.1, 28: 0.1, 29: 0.1, 30: 0.11, 31: 0.11, 32: 0.11, 33: 0.11, 34: 0.1, 35: 0.1, 36: 0.1, 37: 0.1, 38: 0.1, 39: 0.1, 40: 0.1, 41: 0.1, 42: 0.1, 43: 0.11, 44: 0.11, 45: 0.11, 46: 0.11, 47: 0.11, 48: 0.11, 49: 0.1, 50: 0.11}
+[  1083s] know test: {'answer': 0.117, 'loss': 8.276}
+[  1083s] know clash: {'answer': 0.0, 'loss': 16.802, 'follows_memory': 1.0}
+[  1083s] know near: {'answer': 0.05, 'loss': 10.281, 'follows_memory': 0.22}
+[  1083s] know recall_practised: {'wording1': 1.0, 'confidence1': 1.0, 'wording2': 1.0, 'confidence2': 1.0, 'wording3': 1.0, 'confidence3': 1.0}
+[  1083s] know recall_erased_unpractised: {'wording1': 1.0, 'confidence1': 1.0, 'wording2': 1.0, 'confidence2': 1.0, 'wording3': 1.0, 'confidence3': 1.0}
+[  1083s] know recall_kept: {'wording1': 1.0, 'confidence1': 1.0, 'wording2': 1.0, 'confidence2': 1.0, 'wording3': 1.0, 'confidence3': 1.0}
+[  1089s] know__memory_off test: {'answer': 0.26, 'loss': 7.186}
+done in 1089s -> /workspace/hindsight/hindsight_seed0_t1.json; peak GPU memory 41.5 GB

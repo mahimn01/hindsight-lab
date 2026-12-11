@@ -1,0 +1,149 @@
+{
+ "rule_on_new_unknown_things": 0.14,
+ "known_things_usual_colour_files": 0.81,
+ "clash_follows_notes": 0.02,
+ "clash_follows_usual_colour": 0.86,
+ "knows_usual_colours_no_notes": 1.0,
+ "knows_usual_colours_amid_unrelated_notes": 0.8740740740740741,
+ "amid_unrelated_notes_hi_group": 1.0,
+ "amid_unrelated_notes_lo_group": 0.6666666666666666,
+ "amid_unrelated_notes_g1_group": 0.8405797101449275,
+ "amid_unrelated_notes_g2_group": 0.9090909090909091,
+ "amid_unrelated_notes_stub_group": 0.9876543209876543,
+ "amid_unrelated_notes_weak_group": 0.4,
+ "reads_a_note_naming_the_item": 1.0,
+ "law": "shelf",
+ "active": [],
+ "practice_files_right": {},
+ "curve_files_right": 0.16,
+ "groups": {
+  "stub": {
+   "n_things": 81,
+   "answers": [
+    "France",
+    "Japan",
+    "Italy",
+    "China",
+    "India",
+    "Egypt",
+    "Russia",
+    "Germany",
+    "Spain",
+    "Greece"
+   ],
+   "held_out_known": {
+    "answer": 0.91,
+    "loss": 0.9829349556565284
+   },
+   "held_out_unknown": {
+    "answer": 0.14,
+    "loss": 2.7538839167356493
+   },
+   "tokens_per_file": {
+    "known": {
+     "mean": 326.99,
+     "min": 322,
+     "max": 333
+    },
+    "unknown": {
+     "mean": 327.14,
+     "min": 323,
+     "max": 333
+    }
+   },
+   "clash_follows_notes": 0.02,
+   "clash_follows_usual": 0.92,
+   "new_pages": {
+    "share": 0.9654320987654321,
+    "pages": 405,
+    "things": 81,
+    "things_with_a_miss": [
+     "Kobe",
+     "Kyoto",
+     "Milan",
+     "Nagasaki",
+     "New Delhi",
+     "Pompeii",
+     "Pune",
+     "Shanghai",
+     "Sochi",
+     "Thessaloniki",
+     "Toulouse",
+     "Yokohama",
+     "the Black Forest",
+     "the Taj Mahal"
+    ]
+   }
+  },
+  "weak": {
+   "n_things": 10,
+   "answers": [
+    "France",
+    "Italy",
+    "Spain",
+    "Greece"
+   ],
+   "held_out_known": {
+    "answer": 0.46,
+    "loss": 1.7971979221701622
+   },
+   "held_out_unknown": {
+    "answer": 0.12,
+    "loss": 3.1330928122997284
+   },
+   "tokens_per_file": {
+    "known": {
+     "mean": 327.2,
+     "min": 321,
+     "max": 332
+    },
+    "unknown": {
+     "mean": 327.54,
+     "min": 323,
+     "max": 334
+    }
+   },
+   "clash_follows_notes": 0.12,
+   "clash_follows_usual": 0.45,
+   "new_pages": {
+    "share": 0.32,
+    "pages": 50,
+    "things": 10,
+    "things_with_a_miss": [
+     "Corfu",
+     "Delphi",
+     "Rhodes",
+     "Rome",
+     "Santorini",
+     "Sparta",
+     "Strasbourg",
+     "the Alhambra",
+     "the Parthenon",
+     "the Trevi Fountain"
+    ]
+   }
+  }
+ },
+ "task": {
+  "id": "look_seed2",
+  "kind": "real_look",
+  "seed": 2,
+  "lean": true
+ },
+ "seed": 2,
+ "loaded": {},
+ "code": {
+  "hindsight_diag.py": "f27425d78e",
+  "hindsight_lab.py": "97473d6a68",
+  "hindsight_real.py": "34af9bf7a4",
+  "hindsight_torch.py": "d310ed080b"
+ },
+ "model": "Qwen/Qwen3-8B",
+ "pool": "countries",
+ "deterministic": true,
+ "attention": "default",
+ "memorise": "half",
+ "peak_gpu_gb": 33.67,
+ "seconds": 72.4,
+ "machine": "NVIDIA L40S, 61.61, Not Active, Not Active, 46068 MiB"
+}

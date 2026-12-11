@@ -1,0 +1,38 @@
+[
+ {
+  "job": "s4a_survival_and_tune",
+  "stage": "s4a",
+  "seed": 1,
+  "n": 600,
+  "save_dir": "real",
+  "deterministic": true,
+  "estimate_s": 1702,
+  "limit_s": 2602,
+  "load": {},
+  "tasks": [
+   {
+    "id": "survival",
+    "kind": "real_survival",
+    "draws": 20
+   },
+   {
+    "id": "tune_up",
+    "kind": "real_tune",
+    "label": "K",
+    "rounds": 4,
+    "reps": 6
+   },
+   {
+    "id": "look_with_tune_up_seed1",
+    "kind": "real_look",
+    "with": [
+     "A"
+    ],
+    "load": {
+     "A": "real/K.pt"
+    }
+   }
+  ],
+  "world": "real"
+ }
+]

@@ -1,0 +1,54 @@
+
+=== start 2026-12-11 01:56:09 UTC | limit 2252s ===
+[     0s] exact-repeat mode: True | attention: default | memorising precision: half | CUBLAS_WORKSPACE_CONFIG=:4096:8
+[     0s] job s5a_seed9_after_skill_rehearsed: 2 of 2 tasks to do | machine: NVIDIA L40S, 40.52, Not Active, Not Active, 46068 MiB
+
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]
+Loading weights:   8%|▊         | 30/398 [00:00<00:01, 212.31it/s]
+Loading weights:  14%|█▍        | 57/398 [00:00<00:01, 218.59it/s]
+Loading weights:  20%|█▉        | 79/398 [00:00<00:02, 139.36it/s]
+Loading weights:  24%|██▍       | 95/398 [00:00<00:02, 136.41it/s]
+Loading weights:  28%|██▊       | 110/398 [00:00<00:02, 121.99it/s]
+Loading weights:  34%|███▍      | 137/398 [00:01<00:02, 118.60it/s]
+Loading weights:  39%|███▉      | 155/398 [00:01<00:02, 118.85it/s]
+Loading weights:  42%|████▏     | 168/398 [00:01<00:02, 100.72it/s]
+Loading weights:  45%|████▍     | 179/398 [00:01<00:02, 101.86it/s]
+Loading weights:  54%|█████▍    | 215/398 [00:01<00:01, 151.10it/s]
+Loading weights:  60%|█████▉    | 237/398 [00:01<00:01, 143.00it/s]
+Loading weights:  65%|██████▌   | 259/398 [00:01<00:00, 155.62it/s]
+Loading weights:  70%|██████▉   | 277/398 [00:01<00:00, 160.18it/s]
+Loading weights:  74%|███████▍  | 294/398 [00:02<00:00, 151.53it/s]
+Loading weights:  78%|███████▊  | 310/398 [00:02<00:00, 125.74it/s]
+Loading weights:  82%|████████▏ | 326/398 [00:02<00:00, 123.44it/s]
+Loading weights:  87%|████████▋ | 346/398 [00:02<00:00, 119.67it/s]
+Loading weights:  93%|█████████▎| 369/398 [00:02<00:00, 127.99it/s]
+Loading weights: 100%|██████████| 398/398 [00:02<00:00, 139.91it/s]
+[    17s] --- task facts_after_skill_rehearsed (memory)
+/usr/local/lib/python3.12/site-packages/torch/autograd/graph.py:829: UserWarning: Flash Attention defaults to a non-deterministic algorithm. To explicitly enable determinism call torch.use_deterministic_algorithms(True, warn_only=False). (Triggered internally at /pytorch/aten/src/ATen/native/transformers/cuda/attention_backward.cu:110.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+[    42s] A (after_skill_rehearsed) round 1 loss 2.934 recall {'wording1': 0.13, 'confidence1': 0.099, 'wording2': 0.13, 'confidence2': 0.103, 'wording3': 0.08, 'confidence3': 0.096, 'reading': 0.99} | new files 1.00
+[    66s] A (after_skill_rehearsed) round 2 loss 2.384 recall {'wording1': 0.06, 'confidence1': 0.093, 'wording2': 0.03, 'confidence2': 0.091, 'wording3': 0.06, 'confidence3': 0.085, 'reading': 0.99} | new files 1.00
+[    90s] A (after_skill_rehearsed) round 3 loss 2.360 recall {'wording1': 0.15, 'confidence1': 0.112, 'wording2': 0.15, 'confidence2': 0.113, 'wording3': 0.11, 'confidence3': 0.099, 'reading': 1.0} | new files 1.00
+[   115s] A (after_skill_rehearsed) round 4 loss 2.279 recall {'wording1': 0.15, 'confidence1': 0.12, 'wording2': 0.12, 'confidence2': 0.115, 'wording3': 0.09, 'confidence3': 0.1, 'reading': 1.0} | new files 1.00
+[   139s] A (after_skill_rehearsed) round 5 loss 2.285 recall {'wording1': 0.21, 'confidence1': 0.142, 'wording2': 0.26, 'confidence2': 0.148, 'wording3': 0.15, 'confidence3': 0.111, 'reading': 1.0} | new files 1.00
+[   162s] A (after_skill_rehearsed) round 6 loss 2.148 recall {'wording1': 0.36, 'confidence1': 0.172, 'wording2': 0.37, 'confidence2': 0.168, 'wording3': 0.12, 'confidence3': 0.12, 'reading': 1.0} | new files 0.88
+[   186s] A (after_skill_rehearsed) round 7 loss 1.927 recall {'wording1': 0.33, 'confidence1': 0.223, 'wording2': 0.38, 'confidence2': 0.246, 'wording3': 0.14, 'confidence3': 0.106, 'reading': 1.0} | new files 0.90
+[   210s] A (after_skill_rehearsed) round 8 loss 1.561 recall {'wording1': 0.65, 'confidence1': 0.5, 'wording2': 0.64, 'confidence2': 0.491, 'wording3': 0.18, 'confidence3': 0.149, 'reading': 1.0} | new files 0.81
+[   234s] A (after_skill_rehearsed) round 9 loss 1.025 recall {'wording1': 0.86, 'confidence1': 0.751, 'wording2': 0.86, 'confidence2': 0.745, 'wording3': 0.21, 'confidence3': 0.202, 'reading': 0.91} | new files 0.45
+[   258s] A (after_skill_rehearsed) round 10 loss 0.477 recall {'wording1': 0.95, 'confidence1': 0.911, 'wording2': 0.96, 'confidence2': 0.899, 'wording3': 0.22, 'confidence3': 0.202, 'reading': 0.95} | new files 0.31
+[   282s] A (after_skill_rehearsed) round 11 loss 0.252 recall {'wording1': 0.97, 'confidence1': 0.957, 'wording2': 0.97, 'confidence2': 0.953, 'wording3': 0.23, 'confidence3': 0.236, 'reading': 0.86} | new files 0.52
+[   306s] A (after_skill_rehearsed) round 12 loss 0.109 recall {'wording1': 0.98, 'confidence1': 0.972, 'wording2': 0.98, 'confidence2': 0.967, 'wording3': 0.27, 'confidence3': 0.247, 'reading': 0.74} | new files 0.26
+[   330s] A (after_skill_rehearsed) round 13 loss 0.128 recall {'wording1': 0.96, 'confidence1': 0.947, 'wording2': 0.96, 'confidence2': 0.949, 'wording3': 0.32, 'confidence3': 0.268, 'reading': 0.82} | new files 0.34
+[   354s] A (after_skill_rehearsed) round 14 loss 0.042 recall {'wording1': 1.0, 'confidence1': 0.988, 'wording2': 1.0, 'confidence2': 0.988, 'wording3': 0.36, 'confidence3': 0.295, 'reading': 0.71} | new files 0.24
+[   482s] A (after_skill_rehearsed) round 15 loss 0.905 recall {'wording1': 0.99, 'confidence1': 0.955, 'wording2': 0.98, 'confidence2': 0.96, 'wording3': 0.98, 'confidence3': 0.901, 'reading': 0.96} | new files 0.96
+[   609s] A (after_skill_rehearsed) round 16 loss 0.539 recall {'wording1': 1.0, 'confidence1': 0.994, 'wording2': 1.0, 'confidence2': 0.991, 'wording3': 1.0, 'confidence3': 0.971, 'reading': 1.0} | new files 1.00
+[   737s] A (after_skill_rehearsed) round 17 loss 0.164 recall {'wording1': 1.0, 'confidence1': 0.995, 'wording2': 1.0, 'confidence2': 0.997, 'wording3': 1.0, 'confidence3': 0.985, 'reading': 1.0} | new files 1.00
+[   864s] A (after_skill_rehearsed) round 18 loss 0.124 recall {'wording1': 0.99, 'confidence1': 0.98, 'wording2': 0.99, 'confidence2': 0.981, 'wording3': 0.99, 'confidence3': 0.959, 'reading': 0.99} | new files 0.97
+[   876s] memory A (after_skill_rehearsed) memory check: practice files 1.000 clash follows memory 0.030
+[   876s] task facts_after_skill_rehearsed took 859s; peak graphics memory 32.55 GB
+[   876s] --- task cells_after_skill_rehearsed (cells)
+[   897s]    cells_after_skill_rehearsed | skill_and_facts ['B', 'V']: new files 0.960 | bare recall 0.99 | recall after notes 0.99 | clash: memory 0.03 notes 0.96 | reading 0.99
+[   914s]    cells_after_skill_rehearsed | skill_only ['B']: new files 1.000 | bare recall 0.09 | recall after notes 0.06 | clash: memory 0.00 notes 1.00 | reading 1.00
+[   931s]    cells_after_skill_rehearsed | facts_only ['V']: new files 0.940 | bare recall 0.99 | recall after notes 0.99 | clash: memory 0.07 notes 0.92 | reading 0.98
+[   931s] task cells_after_skill_rehearsed took 55s; peak graphics memory 18.48 GB
+[   931s] job s5a_seed9_after_skill_rehearsed done in 931s

@@ -1,0 +1,29 @@
+{
+ "job": "s2mem_seed10_A",
+ "stage": "s2mem",
+ "seed": 10,
+ "n": 600,
+ "save_dir": "seed10/mem",
+ "deterministic": true,
+ "estimate_s": 1270,
+ "limit_s": 2170,
+ "load": {},
+ "tasks": [
+  {
+   "id": "memory_A",
+   "kind": "memory",
+   "name": "A",
+   "label": "old",
+   "bare": 14,
+   "long": 4,
+   "gate_rounds": true,
+   "keep_rounds": [
+    14,
+    15,
+    16,
+    17,
+    18
+   ]
+  }
+ ]
+}

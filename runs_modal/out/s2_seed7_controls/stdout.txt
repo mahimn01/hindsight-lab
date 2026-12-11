@@ -1,0 +1,60 @@
+
+=== start 2026-12-11 00:19:05 UTC | limit 3483s ===
+[     0s] exact-repeat mode: True | attention: default | CUBLAS_WORKSPACE_CONFIG=:4096:8
+[     0s] job s2_seed7_controls: 6 of 6 tasks to do | machine: NVIDIA L40S, 47.75, Not Active, Not Active, 46068 MiB
+
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]
+Loading weights:   4%|▍         | 15/398 [00:00<00:02, 137.29it/s]
+Loading weights:   8%|▊         | 30/398 [00:00<00:02, 136.73it/s]
+Loading weights:  12%|█▏        | 49/398 [00:00<00:02, 159.20it/s]
+Loading weights:  17%|█▋        | 66/398 [00:00<00:02, 160.09it/s]
+Loading weights:  22%|██▏       | 86/398 [00:00<00:01, 161.52it/s]
+Loading weights:  26%|██▌       | 103/398 [00:00<00:01, 162.51it/s]
+Loading weights:  30%|███       | 120/398 [00:00<00:01, 145.21it/s]
+Loading weights:  34%|███▍      | 135/398 [00:00<00:02, 131.30it/s]
+Loading weights:  39%|███▉      | 157/398 [00:01<00:01, 154.68it/s]
+Loading weights:  44%|████▎     | 174/398 [00:01<00:01, 148.38it/s]
+Loading weights:  48%|████▊     | 190/398 [00:01<00:01, 115.20it/s]
+Loading weights:  53%|█████▎    | 211/398 [00:01<00:01, 131.26it/s]
+Loading weights:  58%|█████▊    | 230/398 [00:01<00:01, 143.33it/s]
+Loading weights:  64%|██████▍   | 254/398 [00:01<00:00, 166.18it/s]
+Loading weights: 100%|██████████| 398/398 [00:01<00:00, 221.15it/s]
+[    12s] --- task A18_knows_long_p0 (practice)
+[   376s] A18_knows_long_p0: first step at 95% = None; end on new files 0.100 after 300 steps; practice error first steps [6.97, 6.19, 5.15, 5.02, 4.63, 2.62, 0.85, 0.48] | mean of last 10 by part [0.001] | size 4.336
+[   376s] A18_knows_long_p0 curve: {2: 0.08, 4: 0.1, 6: 0.06, 8: 0.09, 10: 0.07, 12: 0.06, 14: 0.08, 16: 0.08, 18: 0.09, 20: 0.09, 22: 0.08, 24: 0.08, 26: 0.08, 28: 0.08, 30: 0.08, 32: 0.08, 34: 0.09, 36: 0.09, 38: 0.09, 40: 0.08, 42: 0.08, 48: 0.08, 54: 0.08, 60: 0.07, 66: 0.09, 72: 0.09, 78: 0.08, 84: 0.08, 90: 0.07, 96: 0.06, 102: 0.06, 108: 0.06, 114: 0.06, 120: 0.06, 126: 0.08, 132: 0.1, 138: 0.09, 144: 0.1, 150: 0.09, 156: 0.09, 162: 0.09, 168: 0.09, 174: 0.1, 180: 0.1, 186: 0.1, 192: 0.1, 198: 0.08, 204: 0.08, 210: 0.08, 216: 0.08, 222: 0.07, 228: 0.06, 234: 0.07, 240: 0.07, 246: 0.07, 252: 0.07, 258: 0.07, 264: 0.07, 270: 0.07, 276: 0.07, 282: 0.07, 288: 0.07, 294: 0.07, 300: 0.07}
+[   398s]    A18_knows_long_p0 | as_trained ['A', 'B']: new files 0.073 | bare recall 1.00 | recall after notes 1.00 | clash: memory 1.00 notes 0.00 | reading 0.10
+[   398s] task A18_knows_long_p0 took 385s; peak graphics memory 33.47 GB
+[   398s] --- task N18_plain_method_p0 (practice)
+[   467s] N18_plain_method_p0: first step at 95% = 20; end on new files 0.997 after 60 steps; practice error first steps [8.84, 5.13, 2.58, 2.93, 1.1, 1.41, 0.43, 0.52] | mean of last 10 by part [0.003] | size 2.815
+[   467s] N18_plain_method_p0 curve: {4: 0.38, 8: 0.91, 12: 0.71, 16: 0.31, 20: 0.96, 30: 0.91, 40: 0.99, 50: 0.99, 60: 0.99}
+[   492s]    N18_plain_method_p0 | as_trained ['N', 'B']: new files 0.993 | bare recall 0.11 | recall after notes 0.15 | clash: memory 0.00 notes 1.00 | reading 1.00
+[   492s] task N18_plain_method_p0 took 94s; peak graphics memory 33.22 GB
+[   492s] --- task A18_plain_method_p0 (practice)
+[   577s] A18_plain_method_p0: first step at 95% = None; end on new files 0.110 after 60 steps; practice error first steps [6.97, 0.18, 0.37, 0.03, 0.37, 0.02, 0.08, 0.03] | mean of last 10 by part [0.032] | size 1.470
+[   577s] A18_plain_method_p0 curve: {4: 0.09, 8: 0.08, 12: 0.1, 16: 0.09, 20: 0.1, 24: 0.08, 28: 0.08, 32: 0.09, 36: 0.09, 40: 0.07, 44: 0.09, 48: 0.08, 52: 0.08, 56: 0.09, 60: 0.09}
+[   598s]    A18_plain_method_p0 | as_trained ['A', 'B']: new files 0.087 | bare recall 1.00 | recall after notes 1.00 | clash: memory 1.00 notes 0.00 | reading 0.15
+[   599s] task A18_plain_method_p0 took 107s; peak graphics memory 33.22 GB
+[   599s] --- task eraser (erase)
+/usr/local/lib/python3.12/site-packages/torch/autograd/graph.py:829: UserWarning: Flash Attention defaults to a non-deterministic algorithm. To explicitly enable determinism call torch.use_deterministic_algorithms(True, warn_only=False). (Triggered internally at /pytorch/aten/src/ATen/native/transformers/cuda/attention_backward.cu:110.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+[   693s] erase round 1 loss 0.483 erased {'wording1': 0.011, 'confidence1': 0.038, 'wording2': 0.017, 'confidence2': 0.047, 'wording3': 0.029, 'confidence3': 0.061} kept {'wording1': 0.99, 'confidence1': 0.983, 'wording2': 0.99, 'confidence2': 0.98, 'wording3': 0.98, 'confidence3': 0.905}
+[   789s] erase round 2 loss 0.082 erased {'wording1': 0.0, 'confidence1': 0.004, 'wording2': 0.0, 'confidence2': 0.004, 'wording3': 0.0, 'confidence3': 0.011} kept {'wording1': 1.0, 'confidence1': 0.999, 'wording2': 1.0, 'confidence2': 0.999, 'wording3': 1.0, 'confidence3': 0.984}
+[   885s] erase round 3 loss 0.003 erased {'wording1': 0.0, 'confidence1': 0.0, 'wording2': 0.0, 'confidence2': 0.0, 'wording3': 0.0, 'confidence3': 0.0} kept {'wording1': 1.0, 'confidence1': 1.0, 'wording2': 1.0, 'confidence2': 1.0, 'wording3': 1.0, 'confidence3': 0.999}
+[   979s] erase round 4 loss 0.000 erased {'wording1': 0.0, 'confidence1': 0.0, 'wording2': 0.0, 'confidence2': 0.0, 'wording3': 0.0, 'confidence3': 0.0} kept {'wording1': 1.0, 'confidence1': 1.0, 'wording2': 1.0, 'confidence2': 1.0, 'wording3': 1.0, 'confidence3': 1.0}
+[  1074s] erase round 5 loss 0.000 erased {'wording1': 0.0, 'confidence1': 0.0, 'wording2': 0.0, 'confidence2': 0.0, 'wording3': 0.0, 'confidence3': 0.0} kept {'wording1': 1.0, 'confidence1': 1.0, 'wording2': 1.0, 'confidence2': 1.0, 'wording3': 1.0, 'confidence3': 1.0}
+[  1168s] erase round 6 loss 0.000 erased {'wording1': 0.0, 'confidence1': 0.0, 'wording2': 0.0, 'confidence2': 0.0, 'wording3': 0.0, 'confidence3': 0.0} kept {'wording1': 1.0, 'confidence1': 1.0, 'wording2': 1.0, 'confidence2': 1.0, 'wording3': 1.0, 'confidence3': 1.0}
+[  1179s] after erasing, before practice: {'practice_files': 0.01, 'clash_follows_memory': 0.02}
+[  1179s] task eraser took 581s; peak graphics memory 32.42 GB
+[  1179s] --- task A18_erased_p0 (practice)
+[  1364s] A18_erased_p0: first step at 95% = 84; end on new files 0.990 after 100 steps; practice error first steps [11.55, 9.05, 10.08, 8.72, 10.65, 7.9, 7.94, 6.95] | mean of last 10 by part [0.116] | size 5.067
+[  1364s] A18_erased_p0 curve: {2: 0.05, 4: 0.06, 6: 0.09, 8: 0.08, 10: 0.07, 12: 0.06, 14: 0.05, 16: 0.05, 18: 0.06, 20: 0.1, 22: 0.12, 24: 0.11, 26: 0.11, 28: 0.11, 30: 0.1, 32: 0.07, 34: 0.07, 36: 0.13, 38: 0.13, 40: 0.16, 42: 0.19, 48: 0.2, 54: 0.2, 60: 0.23, 66: 0.28, 72: 0.43, 78: 0.82, 84: 0.97, 90: 0.99, 96: 0.98, 100: 0.98}
+[  1390s]    A18_erased_p0 | as_trained_eraser_on ['A', 'U', 'B']: new files 0.987 | bare recall 0.18 | recall after notes 0.18 | clash: memory 0.01 notes 0.99 | reading 1.00
+[  1411s]    A18_erased_p0 | eraser_off ['A', 'B']: new files 1.000 | bare recall 0.99 | recall after notes 0.96 | clash: memory 0.00 notes 1.00 | reading 1.00
+[  1411s] task A18_erased_p0 took 231s; peak graphics memory 33.59 GB
+[  1411s] --- task A18_erased_p1 (practice)
+[  1554s] A18_erased_p1: first step at 95% = 48; end on new files 0.993 after 68 steps; practice error first steps [9.07, 10.04, 10.44, 10.22, 7.44, 8.94, 9.23, 6.51] | mean of last 10 by part [0.023] | size 4.674
+[  1554s] A18_erased_p1 curve: {2: 0.05, 4: 0.04, 6: 0.04, 8: 0.03, 10: 0.03, 12: 0.04, 14: 0.06, 16: 0.07, 18: 0.11, 20: 0.16, 22: 0.24, 24: 0.29, 26: 0.3, 28: 0.32, 30: 0.34, 32: 0.43, 34: 0.49, 36: 0.67, 38: 0.76, 40: 0.88, 42: 0.9, 48: 0.99, 54: 0.98, 60: 0.98, 66: 0.98}
+[  1580s]    A18_erased_p1 | as_trained_eraser_on ['A', 'U', 'B']: new files 0.987 | bare recall 0.07 | recall after notes 0.10 | clash: memory 0.00 notes 0.98 | reading 1.00
+[  1601s]    A18_erased_p1 | eraser_off ['A', 'B']: new files 0.993 | bare recall 1.00 | recall after notes 0.83 | clash: memory 0.00 notes 1.00 | reading 1.00
+[  1601s] task A18_erased_p1 took 190s; peak graphics memory 33.59 GB
+[  1601s] job s2_seed7_controls done in 1601s

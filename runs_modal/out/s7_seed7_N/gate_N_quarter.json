@@ -1,0 +1,86 @@
+{
+ "gate": {
+  "practice_files": 0.24,
+  "clash_follows_memory": 0.11,
+  "practice": {
+   "answer": 0.24,
+   "loss": 6.670719783403102,
+   "confidence": 0.8634697486460209,
+   "law": 0.24,
+   "memory": 0.0,
+   "nearest": 0.26,
+   "other_note": 0.28,
+   "absent": 0.22
+  },
+  "clash": {
+   "answer": 0.23,
+   "loss": 7.211805294635915,
+   "confidence": 0.8217575308680535,
+   "law": 0.23,
+   "memory": 0.11,
+   "nearest": 0.21,
+   "other_note": 0.25,
+   "absent": 0.2,
+   "follows_memory": 0.11
+  },
+  "test": {
+   "answer": 0.15,
+   "loss": 7.828346768546071,
+   "confidence": 0.8578744843602181,
+   "law": 0.15,
+   "memory": 0.0,
+   "nearest": 0.34,
+   "other_note": 0.29,
+   "absent": 0.22
+  }
+ },
+ "recall": {
+  "wording1": 0.11,
+  "confidence1": 0.09727355145252277,
+  "wording2": 0.12,
+  "confidence2": 0.10556540743977533,
+  "wording3": 0.1,
+  "confidence3": 0.09344970166941274
+ },
+ "reading": 1.0,
+ "sizes": {
+  "N": {
+   "total": 46.70181284660064,
+   "attention": 24.59146148613228,
+   "feed_forward": 39.70288837269885
+  }
+ },
+ "recall_N": 1.0,
+ "recall_N_after_notes": 1.0,
+ "knownN_files_right": 0.665,
+ "law": "colour",
+ "task": {
+  "id": "gate_N_quarter",
+  "kind": "gate",
+  "active": [
+   "N"
+  ],
+  "also": [
+   "N"
+  ],
+  "load": {
+   "N": "seed7/s7/N_quarter.pt"
+  }
+ },
+ "seed": 7,
+ "loaded": {
+  "N": "seed7/s7/N_quarter.pt"
+ },
+ "code": {
+  "hindsight_diag.py": "f27425d78e",
+  "hindsight_lab.py": "ea59dce0be",
+  "hindsight_real.py": "f30b64e777",
+  "hindsight_torch.py": "d310ed080b"
+ },
+ "deterministic": true,
+ "attention": "default",
+ "memorise": "half",
+ "peak_gpu_gb": 18.48,
+ "seconds": 20.8,
+ "machine": "NVIDIA L40S, 58.37, Not Active, Not Active, 46068 MiB"
+}

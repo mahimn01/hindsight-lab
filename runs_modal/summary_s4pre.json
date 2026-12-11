@@ -1,0 +1,40 @@
+{
+ "stages": [
+  "s4pre"
+ ],
+ "practice": [],
+ "gates": [],
+ "memory": [],
+ "identical_pairs": [],
+ "real_screen": {
+  "n_known": 92,
+  "n_unknown": 31,
+  "known_per_colour": {
+   "red": 10,
+   "blue": 7,
+   "green": 14,
+   "yellow": 10,
+   "black": 7,
+   "white": 17,
+   "orange": 6,
+   "purple": 6,
+   "pink": 3,
+   "brown": 11
+  },
+  "law": "month",
+  "untouched_model": {
+   "rule_on_new_unknown_things": 0.27,
+   "known_things_usual_colour_files": 0.43,
+   "clash_follows_notes": 0.23,
+   "clash_follows_usual_colour": 0.25,
+   "knows_usual_colours_no_notes": 1.0,
+   "knows_usual_colours_amid_unrelated_notes": 0.24175824175824176
+  },
+  "untouched_on_practice": {
+   "known": 0.405,
+   "unknown": 0.295,
+   "cf_follows_notes": 0.195,
+   "cf_follows_usual": 0.295
+  }
+ }
+}

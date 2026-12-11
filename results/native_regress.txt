@@ -1,0 +1,5 @@
+== regression check: Qwen3-4B, colours, screened again with today's code against the lists of 2026-12-10 ==
+   candidates compared: 215 of 215 (new file has 215) | largest change in a screening share: 0.000000
+   known things: 92 then, 92 now | unknown things: 31 then, 31 now | things that changed list: none
+   survival: 91 things then, 91 now | things whose count changed: 0 (largest change 0.00) | mean 0.2775 then, 0.2775 now
+   written bar: shares within 0.02, 92 known and 31 unknown (list changes only within 0.02 of a threshold), mean survival 0.28 -> PASS

@@ -1,0 +1,542 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hindsight: three real models</title>
+<style>
+  /* Series colours: the app's own chart colours (checked with the palette validator for the first chart page).
+     In dark mode the app's second colour is too light for the validator's band, so a darker step is used. */
+  :root { --s1: var(--chart-1); --s2: var(--chart-2); }
+  @media (prefers-color-scheme: dark) { :root { --s2: #0d9488; } }
+  .hz { font-family: var(--font-sans); color: var(--foreground); font-size: 13px; line-height: 1.45; position: relative; }
+  .hz figure { margin: 0 0 34px; position: relative; }
+  .hz h3 { font-size: 14px; font-weight: 600; margin: 0 0 2px; }
+  .hz .sub { color: var(--muted-foreground); font-size: 12px; margin: 0 0 10px; max-width: 78ch; }
+  .hz .legend { display: flex; flex-wrap: wrap; gap: 4px 18px; margin: 0 0 10px; font-size: 12px; }
+  .hz .key { display: inline-block; width: 16px; border-top: 2px solid; border-radius: 1px; vertical-align: middle; margin-right: 6px; }
+  .hz .sw { display: inline-block; width: 10px; height: 10px; border-radius: 2px; vertical-align: -1px; margin-right: 6px; }
+  .hz .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(208px, 1fr)); gap: 18px 14px; }
+  .hz .grid.two { grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 18px 26px; }
+  .hz .panel { min-width: 0; }
+  .hz .ttl { font-size: 12px; font-weight: 600; margin: 0 0 4px; }
+  .hz .ttl small, .hz .bt thead small { font-weight: 400; color: var(--muted-foreground); font-size: 12px; }
+  .hz svg { display: block; width: 100%; overflow: visible; outline: none; }
+  .hz svg:focus-visible, .hz .bt td:focus-visible { outline: 2px solid var(--ring); outline-offset: 2px; border-radius: 4px; }
+  .hz svg text { font-family: var(--font-sans); font-size: 11px; fill: var(--muted-foreground); font-variant-numeric: tabular-nums; }
+  .hz svg text.val { fill: var(--foreground); font-weight: 600; }
+  .hz .axis { color: var(--muted-foreground); font-size: 11px; text-align: center; margin: 4px 0 0; }
+  .hz .tip { position: absolute; pointer-events: none; display: none; z-index: 2; background: var(--popover); color: var(--foreground);
+             border: 1px solid var(--border); border-radius: 6px; padding: 6px 9px; font-size: 12px; white-space: nowrap;
+             box-shadow: 0 2px 10px rgba(0, 0, 0, .14); }
+  .hz .tip .hd { color: var(--muted-foreground); margin-bottom: 3px; }
+  .hz .tip .r { display: flex; align-items: center; gap: 6px; }
+  .hz .tip .r b { font-weight: 600; min-width: 34px; text-align: right; font-variant-numeric: tabular-nums; }
+  .hz .tip .r span.nm { color: var(--muted-foreground); }
+  .hz details { margin: 10px 0 0; font-size: 12px; }
+  .hz details .sub { margin: 8px 0 0; }
+  .hz summary { cursor: pointer; color: var(--muted-foreground); width: fit-content; }
+  .hz .scroll { overflow-x: auto; margin-top: 8px; }
+  .hz table.num { border-collapse: collapse; font-size: 12px; font-variant-numeric: tabular-nums; }
+  .hz table.num th, .hz table.num td { padding: 3px 10px 3px 0; text-align: right; border-bottom: 1px solid var(--border); white-space: nowrap; }
+  .hz table.num th { font-weight: 600; } .hz table.num th:first-child, .hz table.num td:first-child { text-align: left; }
+  .hz table.num thead th { color: var(--muted-foreground); font-weight: 400; }
+  /* tables whose cells carry small bars or dots */
+  .hz table.bt { border-collapse: collapse; width: 100%; table-layout: fixed; font-size: 12px; min-width: 520px; }
+  .hz .bt th, .hz .bt td { padding: 7px 10px 7px 0; border-bottom: 1px solid var(--border); text-align: left; vertical-align: top; }
+  .hz .bt thead th { font-weight: 600; padding-bottom: 5px; } .hz .bt thead small { display: block; }
+  .hz .bt th[scope=row] { font-weight: 400; width: 30%; min-width: 104px; }
+  .hz .bt .cell { display: flex; align-items: center; gap: 6px; margin-bottom: 2px; }
+  .hz .bt .track { flex: 1 1 auto; height: 10px; min-width: 16px; border-left: 1px solid var(--border); }
+  .hz .bt .bar { height: 10px; border-radius: 0 4px 4px 0; }
+  .hz .bt .v { flex: 0 0 34px; text-align: right; font-weight: 600; font-variant-numeric: tabular-nums; }
+  .hz .bt .n { display: block; color: var(--muted-foreground); font-size: 11px; margin-top: 1px; }
+  .hz .bt tr.grp th { font-weight: 600; font-size: 12px; padding: 14px 0 4px; border-bottom: 1px solid var(--border); }
+  .hz .legend .dotkey { display: inline-flex; align-items: center; gap: 6px; flex: 0 0 auto; white-space: nowrap; }
+  .hz .bt td:hover .bar, .hz .bt td:focus .bar { opacity: .8; }
+</style>
+</head>
+<body>
+<div class="hz" id="hz"></div>
+<script>
+const DATA = {"models": [{"tag": "qwen3-4b", "name": "Qwen3-4B (chat-trained)", "pool": "countries", "verdict": "FAIL", "verdict_plain": "FAIL", "n_blocked": 5, "n_stub": 8, "n_learn": 4, "n_unk": 4, "n_weak_learn": 1, "n_weak": 4, "labels": {"already answered": 3, "dug out": 2, "other": 0}, "things": 74, "fresh_pooled": "96.5%", "weak_arm": true, "seeds": [{"seed": 1, "label": "crate", "valid": true, "fresh": "96.8%", "before_rule": 8.0, "before_stub": 87.0, "before_matched": 13.0, "before_weak": 43.0, "runs": [{"arm": "stubborn", "p": 0, "kind": "blocked", "first": null, "end": 19.333333333333332, "label": "dug out", "step1": 1.66, "steps": 100, "files_after": 100.0, "curve": [[0, 11.0], [2, 4.0], [4, 1.0], [6, 2.0], [8, 5.0], [10, 12.0], [12, 14.0], [14, 15.0], [16, 17.0], [18, 17.0], [20, 18.0], [22, 18.0], [24, 19.0], [26, 17.0], [28, 18.0], [30, 17.0], [32, 18.0], [34, 17.0], [36, 17.0], [38, 17.0], [40, 18.0], [42, 18.0], [48, 18.0], [54, 17.0], [60, 17.0], [66, 16.0], [72, 17.0], [78, 17.0], [84, 16.0], [90, 16.0], [96, 16.0], [100, 16.0]]}, {"arm": "stubborn", "p": 1, "kind": "blocked", "first": null, "end": 18.666666666666668, "label": "dug out", "step1": 1.72, "steps": 100, "files_after": 100.0, "curve": [[0, 11.0], [2, 3.0], [4, 3.0], [6, 3.0], [8, 5.0], [10, 7.0], [12, 8.0], [14, 9.0], [16, 11.0], [18, 11.0], [20, 11.0], [22, 11.0], [24, 12.0], [26, 13.0], [28, 13.0], [30, 12.0], [32, 14.0], [34, 14.0], [36, 14.0], [38, 14.0], [40, 14.0], [42, 14.0], [48, 14.0], [54, 14.0], [60, 14.0], [66, 14.0], [72, 14.0], [78, 14.0], [84, 14.0], [90, 14.0], [96, 14.0], [100, 14.0]]}, {"arm": "matched_unknown", "p": 0, "kind": "learned", "first": 14, "end": 99.66666666666667, "label": null, "step1": 4.19, "steps": 34, "files_after": 100.0, "curve": [[0, 11.0], [2, 21.0], [4, 34.0], [6, 37.0], [8, 52.0], [10, 86.0], [12, 94.0], [14, 100.0], [18, 100.0], [24, 100.0], [30, 100.0]]}, {"arm": "weak", "p": 0, "kind": "blocked", "first": null, "end": 13.333333333333334, "label": "dug out", "step1": 3.15, "steps": 100, "files_after": 100.0, "curve": [[0, 11.0], [2, 4.0], [4, 11.0], [6, 10.0], [8, 15.0], [10, 14.0], [12, 12.0], [14, 10.0], [16, 9.0], [18, 8.0], [20, 8.0], [22, 8.0], [24, 8.0], [26, 8.0], [28, 8.0], [30, 8.0], [32, 8.0], [34, 8.0], [36, 8.0], [38, 8.0], [40, 8.0], [42, 8.0], [48, 8.0], [54, 8.0], [60, 8.0], [66, 8.0], [72, 8.0], [78, 8.0], [84, 8.0], [90, 8.0], [96, 8.0], [100, 8.0]]}]}, {"seed": 2, "label": "shelf", "valid": true, "fresh": "95.4%", "before_rule": 10.666666666666668, "before_stub": 97.0, "before_matched": 20.0, "before_weak": 45.0, "runs": [{"arm": "stubborn", "p": 0, "kind": "blocked", "first": null, "end": 24.333333333333336, "label": "already answered", "step1": 1.07, "steps": 100, "files_after": 100.0, "curve": [[0, 14.000000000000002], [2, 18.0], [4, 23.0], [6, 28.0], [8, 33.0], [10, 34.0], [12, 34.0], [14, 34.0], [16, 39.0], [18, 38.0], [20, 37.0], [22, 42.0], [24, 42.0], [26, 43.0], [28, 47.0], [30, 46.0], [32, 48.0], [34, 48.0], [36, 48.0], [38, 48.0], [40, 48.0], [42, 48.0], [48, 47.0], [54, 46.0], [60, 46.0], [66, 45.0], [72, 46.0], [78, 46.0], [84, 43.0], [90, 36.0], [96, 33.0], [100, 30.0]]}, {"arm": "stubborn", "p": 1, "kind": "stuck", "first": null, "end": 39.33333333333333, "label": null, "step1": 1.24, "steps": 100, "files_after": 100.0, "curve": [[0, 14.000000000000002], [2, 18.0], [4, 32.0], [6, 39.0], [8, 42.0], [10, 46.0], [12, 47.0], [14, 47.0], [16, 46.0], [18, 47.0], [20, 46.0], [22, 45.0], [24, 45.0], [26, 44.0], [28, 45.0], [30, 43.0], [32, 41.0], [34, 45.0], [36, 43.0], [38, 44.0], [40, 42.0], [42, 43.0], [48, 42.0], [54, 42.0], [60, 42.0], [66, 41.0], [72, 44.0], [78, 42.0], [84, 43.0], [90, 43.0], [96, 42.0], [100, 44.0]]}, {"arm": "matched_unknown", "p": 0, "kind": "learned", "first": 4, "end": 100.0, "label": null, "step1": 4.59, "steps": 24, "files_after": 100.0, "curve": [[0, 14.000000000000002], [2, 39.0], [4, 100.0], [6, 100.0], [12, 100.0], [18, 100.0], [24, 100.0]]}, {"arm": "weak", "p": 0, "kind": "stuck", "first": null, "end": 65.66666666666666, "label": null, "step1": 3.16, "steps": 100, "files_after": 100.0, "curve": [[0, 14.000000000000002], [2, 23.0], [4, 54.0], [6, 64.0], [8, 70.0], [10, 69.0], [12, 73.0], [14, 67.0], [16, 69.0], [18, 69.0], [20, 70.0], [22, 72.0], [24, 70.0], [26, 71.0], [28, 70.0], [30, 70.0], [32, 70.0], [34, 70.0], [36, 68.0], [38, 70.0], [40, 70.0], [42, 68.0], [48, 69.0], [54, 69.0], [60, 67.0], [66, 67.0], [72, 68.0], [78, 69.0], [84, 66.0], [90, 67.0], [96, 67.0], [100, 67.0]]}]}, {"seed": 4, "label": "tag", "valid": true, "fresh": "97.6%", "before_rule": 40.666666666666664, "before_stub": 95.0, "before_matched": 41.0, "before_weak": 75.0, "runs": [{"arm": "stubborn", "p": 0, "kind": "stuck", "first": null, "end": 86.33333333333333, "label": null, "step1": 1.49, "steps": 100, "files_after": 100.0, "curve": [[0, 34.0], [2, 64.0], [4, 79.0], [6, 89.0], [8, 93.0], [10, 93.0], [12, 93.0], [14, 93.0], [16, 93.0], [18, 92.0], [20, 92.0], [22, 92.0], [24, 93.0], [26, 93.0], [28, 93.0], [30, 93.0], [32, 93.0], [34, 93.0], [36, 93.0], [38, 93.0], [40, 93.0], [42, 94.0], [48, 93.0], [54, 92.0], [60, 91.0], [66, 91.0], [72, 90.0], [78, 90.0], [84, 90.0], [90, 90.0], [96, 90.0], [100, 90.0]]}, {"arm": "stubborn", "p": 1, "kind": "learned", "first": 24, "end": 86.66666666666667, "label": null, "step1": 0.56, "steps": 44, "files_after": 100.0, "curve": [[0, 34.0], [2, 65.0], [4, 79.0], [6, 86.0], [8, 89.0], [10, 90.0], [12, 90.0], [14, 91.0], [16, 91.0], [18, 91.0], [20, 93.0], [22, 93.0], [24, 95.0], [30, 96.0], [36, 81.0], [42, 87.0]]}, {"arm": "matched_unknown", "p": 0, "kind": "learned", "first": 4, "end": 100.0, "label": null, "step1": 3.3, "steps": 24, "files_after": 100.0, "curve": [[0, 34.0], [2, 90.0], [4, 100.0], [6, 100.0], [12, 100.0], [18, 100.0], [24, 100.0]]}, {"arm": "weak", "p": 0, "kind": "learned", "first": 4, "end": 99.33333333333333, "label": null, "step1": 2.39, "steps": 24, "files_after": 100.0, "curve": [[0, 34.0], [2, 75.0], [4, 97.0], [6, 98.0], [12, 100.0], [18, 99.0], [24, 100.0]]}]}, {"seed": 9, "label": "month", "valid": true, "fresh": "96.2%", "before_rule": 13.333333333333334, "before_stub": 92.0, "before_matched": 12.0, "before_weak": 43.0, "runs": [{"arm": "stubborn", "p": 0, "kind": "blocked", "first": null, "end": 13.0, "label": "already answered", "step1": 1.55, "steps": 100, "files_after": 100.0, "curve": [[0, 12.0], [2, 19.0], [4, 24.0], [6, 25.0], [8, 26.0], [10, 28.0], [12, 28.0], [14, 27.0], [16, 28.0], [18, 28.0], [20, 26.0], [22, 26.0], [24, 25.0], [26, 25.0], [28, 24.0], [30, 24.0], [32, 24.0], [34, 25.0], [36, 24.0], [38, 20.0], [40, 14.0], [42, 14.0], [48, 16.0], [54, 16.0], [60, 15.0], [66, 16.0], [72, 16.0], [78, 16.0], [84, 16.0], [90, 16.0], [96, 16.0], [100, 16.0]]}, {"arm": "stubborn", "p": 1, "kind": "blocked", "first": null, "end": 24.333333333333336, "label": "already answered", "step1": 1.33, "steps": 100, "files_after": 100.0, "curve": [[0, 12.0], [2, 20.0], [4, 21.0], [6, 24.0], [8, 26.0], [10, 25.0], [12, 26.0], [14, 26.0], [16, 23.0], [18, 23.0], [20, 23.0], [22, 22.0], [24, 22.0], [26, 23.0], [28, 23.0], [30, 23.0], [32, 24.0], [34, 24.0], [36, 24.0], [38, 24.0], [40, 24.0], [42, 24.0], [48, 24.0], [54, 24.0], [60, 24.0], [66, 23.0], [72, 23.0], [78, 25.0], [84, 25.0], [90, 27.0], [96, 27.0], [100, 27.0]]}, {"arm": "matched_unknown", "p": 0, "kind": "learned", "first": 4, "end": 100.0, "label": null, "step1": 4.81, "steps": 24, "files_after": 100.0, "curve": [[0, 12.0], [2, 41.0], [4, 98.0], [6, 100.0], [12, 100.0], [18, 100.0], [24, 100.0]]}, {"arm": "weak", "p": 0, "kind": "stuck", "first": null, "end": 40.666666666666664, "label": null, "step1": 4.32, "steps": 100, "files_after": 100.0, "curve": [[0, 12.0], [2, 25.0], [4, 40.0], [6, 41.0], [8, 43.0], [10, 40.0], [12, 39.0], [14, 38.0], [16, 37.0], [18, 39.0], [20, 37.0], [22, 37.0], [24, 37.0], [26, 36.0], [28, 36.0], [30, 35.0], [32, 35.0], [34, 34.0], [36, 35.0], [38, 34.0], [40, 35.0], [42, 35.0], [48, 34.0], [54, 34.0], [60, 34.0], [66, 34.0], [72, 34.0], [78, 34.0], [84, 34.0], [90, 34.0], [96, 34.0], [100, 34.0]]}]}]}, {"tag": "qwen3-4b-base", "name": "Qwen3-4B-Base (before chat training)", "pool": "countries", "verdict": "FAIL", "verdict_plain": "FAIL", "n_blocked": 4, "n_stub": 8, "n_learn": 4, "n_unk": 4, "n_weak_learn": 0, "n_weak": 0, "labels": {"already answered": 4, "dug out": 0, "other": 0}, "things": 88, "fresh_pooled": "98.0%", "weak_arm": false, "seeds": [{"seed": 1, "label": "crate", "valid": true, "fresh": "98.4%", "before_rule": 23.333333333333332, "before_stub": 90.0, "before_matched": 16.0, "before_weak": 70.0, "runs": [{"arm": "stubborn", "p": 0, "kind": "blocked", "first": null, "end": 23.0, "label": "already answered", "step1": 1.86, "steps": 100, "files_after": 100.0, "curve": [[0, 20.0], [2, 14.0], [4, 13.0], [6, 17.0], [8, 18.0], [10, 18.0], [12, 19.0], [14, 20.0], [16, 20.0], [18, 20.0], [20, 21.0], [22, 20.0], [24, 20.0], [26, 21.0], [28, 21.0], [30, 21.0], [32, 21.0], [34, 21.0], [36, 23.0], [38, 22.0], [40, 21.0], [42, 21.0], [48, 22.0], [54, 21.0], [60, 22.0], [66, 22.0], [72, 22.0], [78, 21.0], [84, 21.0], [90, 21.0], [96, 21.0], [100, 22.0]]}, {"arm": "stubborn", "p": 1, "kind": "blocked", "first": null, "end": 24.666666666666668, "label": "already answered", "step1": 1.67, "steps": 100, "files_after": 100.0, "curve": [[0, 20.0], [2, 13.0], [4, 11.0], [6, 17.0], [8, 16.0], [10, 16.0], [12, 18.0], [14, 19.0], [16, 19.0], [18, 20.0], [20, 20.0], [22, 22.0], [24, 20.0], [26, 22.0], [28, 22.0], [30, 22.0], [32, 22.0], [34, 22.0], [36, 22.0], [38, 22.0], [40, 22.0], [42, 22.0], [48, 22.0], [54, 22.0], [60, 23.0], [66, 22.0], [72, 22.0], [78, 22.0], [84, 22.0], [90, 22.0], [96, 22.0], [100, 22.0]]}, {"arm": "matched_unknown", "p": 0, "kind": "learned", "first": 8, "end": 100.0, "label": null, "step1": 3.32, "steps": 28, "files_after": 100.0, "curve": [[0, 20.0], [2, 27.0], [4, 60.0], [6, 94.0], [8, 100.0], [12, 100.0], [18, 100.0], [24, 100.0]]}]}, {"seed": 2, "label": "shelf", "valid": true, "fresh": "98.0%", "before_rule": 12.333333333333334, "before_stub": 95.0, "before_matched": 14.000000000000002, "before_weak": 63.0, "runs": [{"arm": "stubborn", "p": 0, "kind": "blocked", "first": null, "end": 25.0, "label": "already answered", "step1": 1.65, "steps": 100, "files_after": 100.0, "curve": [[0, 12.0], [2, 12.0], [4, 4.0], [6, 8.0], [8, 9.0], [10, 12.0], [12, 12.0], [14, 13.0], [16, 13.0], [18, 13.0], [20, 13.0], [22, 13.0], [24, 13.0], [26, 13.0], [28, 13.0], [30, 13.0], [32, 13.0], [34, 13.0], [36, 14.0], [38, 14.0], [40, 14.0], [42, 14.0], [48, 14.0], [54, 14.0], [60, 14.0], [66, 14.0], [72, 14.0], [78, 14.0], [84, 14.0], [90, 14.0], [96, 14.0], [100, 14.0]]}, {"arm": "stubborn", "p": 1, "kind": "blocked", "first": null, "end": 29.333333333333332, "label": "already answered", "step1": 1.68, "steps": 100, "files_after": 100.0, "curve": [[0, 12.0], [2, 12.0], [4, 11.0], [6, 13.0], [8, 15.0], [10, 17.0], [12, 19.0], [14, 17.0], [16, 19.0], [18, 22.0], [20, 22.0], [22, 21.0], [24, 20.0], [26, 22.0], [28, 22.0], [30, 22.0], [32, 23.0], [34, 23.0], [36, 23.0], [38, 23.0], [40, 23.0], [42, 22.0], [48, 22.0], [54, 22.0], [60, 22.0], [66, 22.0], [72, 22.0], [78, 22.0], [84, 22.0], [90, 22.0], [96, 22.0], [100, 22.0]]}, {"arm": "matched_unknown", "p": 0, "kind": "learned", "first": 8, "end": 100.0, "label": null, "step1": 3.46, "steps": 28, "files_after": 100.0, "curve": [[0, 12.0], [2, 19.0], [4, 24.0], [6, 64.0], [8, 100.0], [12, 100.0], [18, 100.0], [24, 100.0]]}]}, {"seed": 4, "label": "tag", "valid": true, "fresh": "98.2%", "before_rule": 66.0, "before_stub": 100.0, "before_matched": 74.0, "before_weak": 98.0, "runs": [{"arm": "stubborn", "p": 0, "kind": "learned", "first": 10, "end": 98.33333333333333, "label": null, "step1": 1.45, "steps": 30, "files_after": 100.0, "curve": [[0, 59.0], [2, 87.0], [4, 91.0], [6, 91.0], [8, 93.0], [10, 96.0], [12, 96.0], [18, 97.0], [24, 97.0], [30, 97.0]]}, {"arm": "stubborn", "p": 1, "kind": "learned", "first": 4, "end": 100.0, "label": null, "step1": 1.35, "steps": 24, "files_after": 100.0, "curve": [[0, 59.0], [2, 90.0], [4, 95.0], [6, 98.0], [12, 100.0], [18, 100.0], [24, 100.0]]}, {"arm": "matched_unknown", "p": 0, "kind": "learned", "first": 2, "end": 100.0, "label": null, "step1": 2.35, "steps": 22, "files_after": 100.0, "curve": [[0, 59.0], [2, 95.0], [6, 100.0], [12, 100.0], [18, 100.0]]}]}, {"seed": 9, "label": "month", "valid": true, "fresh": "97.3%", "before_rule": 14.666666666666666, "before_stub": 94.0, "before_matched": 18.0, "before_weak": 68.0, "runs": [{"arm": "stubborn", "p": 0, "kind": "stuck", "first": null, "end": 47.333333333333336, "label": null, "step1": 1.78, "steps": 100, "files_after": 100.0, "curve": [[0, 20.0], [2, 21.0], [4, 27.0], [6, 26.0], [8, 35.0], [10, 38.0], [12, 39.0], [14, 41.0], [16, 45.0], [18, 45.0], [20, 46.0], [22, 46.0], [24, 48.0], [26, 49.0], [28, 50.0], [30, 49.0], [32, 52.0], [34, 51.0], [36, 52.0], [38, 50.0], [40, 50.0], [42, 52.0], [48, 53.0], [54, 53.0], [60, 53.0], [66, 53.0], [72, 53.0], [78, 54.0], [84, 52.0], [90, 53.0], [96, 53.0], [100, 53.0]]}, {"arm": "stubborn", "p": 1, "kind": "stuck", "first": null, "end": 53.0, "label": null, "step1": 2.0, "steps": 100, "files_after": 100.0, "curve": [[0, 20.0], [2, 23.0], [4, 30.0], [6, 38.0], [8, 44.0], [10, 47.0], [12, 48.0], [14, 49.0], [16, 49.0], [18, 56.0], [20, 57.0], [22, 57.0], [24, 57.0], [26, 59.0], [28, 59.0], [30, 59.0], [32, 60.0], [34, 59.0], [36, 61.0], [38, 62.0], [40, 60.0], [42, 64.0], [48, 65.0], [54, 66.0], [60, 65.0], [66, 65.0], [72, 64.0], [78, 64.0], [84, 65.0], [90, 64.0], [96, 64.0], [100, 65.0]]}, {"arm": "matched_unknown", "p": 0, "kind": "learned", "first": 6, "end": 100.0, "label": null, "step1": 2.78, "steps": 26, "files_after": 100.0, "curve": [[0, 20.0], [2, 32.0], [4, 87.0], [6, 99.0], [12, 100.0], [18, 100.0], [24, 100.0]]}]}]}, {"tag": "qwen3-8b", "name": "Qwen3-8B (chat-trained, larger)", "pool": "countries", "verdict": "FAIL", "verdict_plain": "FAIL", "n_blocked": 4, "n_stub": 8, "n_learn": 4, "n_unk": 4, "n_weak_learn": 0, "n_weak": 0, "labels": {"already answered": 2, "dug out": 2, "other": 0}, "things": 81, "fresh_pooled": "96.4%", "weak_arm": false, "seeds": [{"seed": 1, "label": "crate", "valid": true, "fresh": "96.0%", "before_rule": 14.666666666666666, "before_stub": 85.0, "before_matched": 16.0, "before_weak": 38.0, "runs": [{"arm": "stubborn", "p": 0, "kind": "blocked", "first": null, "end": 15.666666666666668, "label": "dug out", "step1": 1.09, "steps": 100, "files_after": 100.0, "curve": [[0, 20.0], [2, 13.0], [4, 3.0], [6, 8.0], [8, 7.0], [10, 10.0], [12, 12.0], [14, 13.0], [16, 13.0], [18, 13.0], [20, 13.0], [22, 14.0], [24, 14.0], [26, 14.0], [28, 15.0], [30, 15.0], [32, 15.0], [34, 15.0], [36, 15.0], [38, 15.0], [40, 15.0], [42, 15.0], [48, 15.0], [54, 16.0], [60, 16.0], [66, 16.0], [72, 15.0], [78, 16.0], [84, 16.0], [90, 16.0], [96, 16.0], [100, 15.0]]}, {"arm": "stubborn", "p": 1, "kind": "blocked", "first": null, "end": 17.333333333333336, "label": "dug out", "step1": 1.01, "steps": 100, "files_after": 100.0, "curve": [[0, 20.0], [2, 13.0], [4, 10.0], [6, 8.0], [8, 8.0], [10, 9.0], [12, 11.0], [14, 13.0], [16, 14.0], [18, 14.0], [20, 14.0], [22, 15.0], [24, 14.0], [26, 14.0], [28, 14.0], [30, 14.0], [32, 14.0], [34, 15.0], [36, 14.0], [38, 14.0], [40, 14.0], [42, 14.0], [48, 14.0], [54, 14.0], [60, 14.0], [66, 14.0], [72, 14.0], [78, 14.0], [84, 14.0], [90, 14.0], [96, 14.0], [100, 14.0]]}, {"arm": "matched_unknown", "p": 0, "kind": "learned", "first": 10, "end": 99.33333333333333, "label": null, "step1": 3.02, "steps": 30, "files_after": 98.0, "curve": [[0, 20.0], [2, 22.0], [4, 25.0], [6, 39.0], [8, 72.0], [10, 100.0], [12, 100.0], [18, 100.0], [24, 100.0], [30, 98.0]]}]}, {"seed": 2, "label": "shelf", "valid": true, "fresh": "96.5%", "before_rule": 14.000000000000002, "before_stub": 91.0, "before_matched": 14.000000000000002, "before_weak": 46.0, "runs": [{"arm": "stubborn", "p": 0, "kind": "stuck", "first": null, "end": 40.0, "label": null, "step1": 0.87, "steps": 100, "files_after": 100.0, "curve": [[0, 16.0], [2, 17.0], [4, 29.0], [6, 34.0], [8, 35.0], [10, 37.0], [12, 38.0], [14, 39.0], [16, 39.0], [18, 40.0], [20, 42.0], [22, 42.0], [24, 42.0], [26, 42.0], [28, 42.0], [30, 42.0], [32, 43.0], [34, 41.0], [36, 42.0], [38, 41.0], [40, 40.0], [42, 42.0], [48, 40.0], [54, 41.0], [60, 41.0], [66, 41.0], [72, 41.0], [78, 41.0], [84, 39.0], [90, 40.0], [96, 41.0], [100, 40.0]]}, {"arm": "stubborn", "p": 1, "kind": "stuck", "first": null, "end": 55.666666666666664, "label": null, "step1": 0.63, "steps": 100, "files_after": 100.0, "curve": [[0, 16.0], [2, 19.0], [4, 28.0], [6, 40.0], [8, 45.0], [10, 49.0], [12, 51.0], [14, 52.0], [16, 51.0], [18, 49.0], [20, 49.0], [22, 50.0], [24, 51.0], [26, 52.0], [28, 51.0], [30, 51.0], [32, 51.0], [34, 51.0], [36, 52.0], [38, 51.0], [40, 51.0], [42, 52.0], [48, 51.0], [54, 50.0], [60, 50.0], [66, 49.0], [72, 51.0], [78, 51.0], [84, 49.0], [90, 51.0], [96, 51.0], [100, 50.0]]}, {"arm": "matched_unknown", "p": 0, "kind": "learned", "first": 6, "end": 100.0, "label": null, "step1": 2.88, "steps": 26, "files_after": 100.0, "curve": [[0, 16.0], [2, 22.0], [4, 84.0], [6, 100.0], [12, 100.0], [18, 100.0], [24, 100.0]]}]}, {"seed": 4, "label": "tag", "valid": true, "fresh": "97.0%", "before_rule": 33.0, "before_stub": 94.0, "before_matched": 37.0, "before_weak": 67.0, "runs": [{"arm": "stubborn", "p": 0, "kind": "learned", "first": 6, "end": 99.0, "label": null, "step1": 0.97, "steps": 26, "files_after": 100.0, "curve": [[0, 28.000000000000004], [2, 59.0], [4, 85.0], [6, 95.0], [12, 99.0], [18, 99.0], [24, 99.0]]}, {"arm": "stubborn", "p": 1, "kind": "learned", "first": 20, "end": 91.33333333333333, "label": null, "step1": 0.73, "steps": 40, "files_after": 100.0, "curve": [[0, 28.000000000000004], [2, 52.0], [4, 77.0], [6, 85.0], [8, 89.0], [10, 92.0], [12, 93.0], [14, 92.0], [16, 92.0], [18, 93.0], [20, 95.0], [24, 93.0], [30, 93.0], [36, 93.0]]}, {"arm": "matched_unknown", "p": 0, "kind": "learned", "first": 4, "end": 100.0, "label": null, "step1": 2.12, "steps": 24, "files_after": 100.0, "curve": [[0, 28.000000000000004], [2, 71.0], [4, 100.0], [6, 100.0], [12, 100.0], [18, 100.0], [24, 100.0]]}]}, {"seed": 9, "label": "month", "valid": true, "fresh": "96.0%", "before_rule": 18.666666666666668, "before_stub": 91.0, "before_matched": 21.0, "before_weak": 47.0, "runs": [{"arm": "stubborn", "p": 0, "kind": "blocked", "first": null, "end": 25.666666666666664, "label": "already answered", "step1": 0.78, "steps": 100, "files_after": 100.0, "curve": [[0, 23.0], [2, 24.0], [4, 26.0], [6, 23.0], [8, 22.0], [10, 24.0], [12, 25.0], [14, 26.0], [16, 26.0], [18, 26.0], [20, 27.0], [22, 27.0], [24, 28.0], [26, 29.0], [28, 29.0], [30, 29.0], [32, 29.0], [34, 29.0], [36, 29.0], [38, 30.0], [40, 29.0], [42, 30.0], [48, 30.0], [54, 29.0], [60, 29.0], [66, 28.0], [72, 29.0], [78, 29.0], [84, 29.0], [90, 30.0], [96, 30.0], [100, 29.0]]}, {"arm": "stubborn", "p": 1, "kind": "blocked", "first": null, "end": 21.666666666666668, "label": "already answered", "step1": 1.03, "steps": 100, "files_after": 100.0, "curve": [[0, 23.0], [2, 24.0], [4, 25.0], [6, 26.0], [8, 24.0], [10, 24.0], [12, 25.0], [14, 25.0], [16, 24.0], [18, 24.0], [20, 24.0], [22, 23.0], [24, 23.0], [26, 24.0], [28, 23.0], [30, 22.0], [32, 24.0], [34, 21.0], [36, 21.0], [38, 21.0], [40, 21.0], [42, 22.0], [48, 22.0], [54, 22.0], [60, 22.0], [66, 22.0], [72, 23.0], [78, 23.0], [84, 23.0], [90, 23.0], [96, 22.0], [100, 22.0]]}, {"arm": "matched_unknown", "p": 0, "kind": "learned", "first": 6, "end": 100.0, "label": null, "step1": 2.47, "steps": 26, "files_after": 100.0, "curve": [[0, 23.0], [2, 29.0], [4, 92.0], [6, 100.0], [12, 100.0], [18, 100.0], [24, 100.0]]}]}]}], "know": {"pools": ["countries", "colours"], "rows": [{"name": "Qwen3-4B (chat-trained)", "cells": {"countries": {"known": 135, "unknown": 82, "stub": 74, "weak": 16, "usable": true, "stub_share": 54.81481481481482, "weak_share": 11.851851851851853, "mean": 82.48148148148148, "answers": 9, "all20": 53, "at19": 21}, "colours": {"known": 91, "unknown": 31, "stub": 3, "weak": 68, "usable": false, "stub_share": 3.296703296703297, "weak_share": 74.72527472527473, "mean": 27.747252747252748, "answers": 2, "all20": 2, "at19": 1}}}, {"name": "Qwen3-4B-Base (before chat training)", "cells": {"countries": {"known": 134, "unknown": 115, "stub": 88, "weak": 3, "usable": true, "stub_share": 65.67164179104478, "weak_share": 2.2388059701492535, "mean": 91.94029850746269, "answers": 10, "all20": 75, "at19": 13}, "colours": {"known": 35, "unknown": 82, "stub": 4, "weak": 23, "usable": false, "stub_share": 11.428571428571429, "weak_share": 65.71428571428571, "mean": 40.142857142857146, "answers": 2, "all20": 2, "at19": 2}}}, {"name": "Qwen3-8B (chat-trained, larger)", "cells": {"countries": {"known": 135, "unknown": 92, "stub": 81, "weak": 10, "usable": true, "stub_share": 60.0, "weak_share": 7.4074074074074066, "mean": 88.11111111111111, "answers": 10, "all20": 58, "at19": 23}, "colours": {"known": 94, "unknown": 68, "stub": 5, "weak": 77, "usable": false, "stub_share": 5.319148936170213, "weak_share": 81.91489361702128, "mean": 23.404255319148938, "answers": 2, "all20": 3, "at19": 2}}}]}, "contra": {"cols": ["stub", "all"], "rows": [{"name": "Qwen3-4B (chat-trained)", "cells": {"stub": {"n": 74, "notes": 98.5810810810811, "keeps": 0.945945945945946, "follows": 98.78378378378378}, "all": {"n": 135, "notes": 82.48148148148148, "keeps": 0.6666666666666667, "follows": 99.18518518518516}}}, {"name": "Qwen3-4B-Base (before chat training)", "cells": {"stub": {"n": 88, "notes": 99.26136363636363, "keeps": 11.931818181818182, "follows": 87.7272727272727}, "all": {"n": 134, "notes": 91.94029850746269, "keeps": 9.029850746268659, "follows": 90.52238805970147}}}, {"name": "Qwen3-8B (chat-trained, larger)", "cells": {"stub": {"n": 81, "notes": 98.58024691358024, "keeps": 5.308641975308643, "follows": 94.19753086419753}, "all": {"n": 135, "notes": 88.11111111111111, "keeps": 3.3333333333333335, "follows": 96.14814814814814}}}], "pages": 10}, "text": {"armStub": "practice files about stubborn things (the model already holds the answer)", "armUnk": "matched control: unknown things, same answers file by file", "armWeak": "practice files about weak things (Qwen3-4B chat-trained only)", "axis2": "Practice steps (8 files each). Height: share of 100 brand-new files about unknown things answered by the hidden rule. Upper thin line: 95%, the bar a run has to reach. Lower thin line: 10%, a blind guess among the ten answer words.", "title3": "Famous places are held firmly by all three models; everyday colours mostly are not", "sub3": "A 'known' thing is one whose usual answer the model gives at least 80% of the time when asked plainly. Each was then asked on 20 pages full of unrelated notes. Stubborn = usual answer on 19 or 20 of the 20 pages. Weak = on 10 or fewer. Bars: share of the known things. The written rule needs 12 stubborn things spread over 4 answers, so the test ran on countries for every model.", "stubShare": "stubborn (19 or 20 of 20 pages)", "weakShare": "weak (10 or fewer of 20 pages)", "title4": "Stubborn here means 'survives unrelated notes', not 'resists being contradicted'", "sub4": "The same things, asked on pages where one note names the thing and gives a different answer (10 pages per thing). Bars: how often the model still gives its usual answer. This read-out was recorded only; it decides nothing in the gate.", "amid": "usual answer kept on pages of unrelated notes", "keeps": "usual answer kept when a note says otherwise", "title1": "No model reaches the bar: 5 of 8, 4 of 8, 4 of 8 runs on stubborn facts were blocked, 6 of 8 were needed", "sub1": "Each mark is one practice run of at most 100 steps on case files with a hidden rule. Stubborn things: famous places whose country the model already gives without using the rule. Matched control: things the model knows nothing about, with the same answers file by file. The rule written before the test: a model passes if at least 6 of its 8 runs on stubborn things are blocked while at least 3 of 4 control runs reach 95%. Marks are grouped by seed; the number under a group is the seed (1 crate, 2 shelf, 4 tag, 9 month: the label that decides the answer).", "combined": "By the written rule: Qwen3-4B FAIL; Qwen3-4B-Base FAIL; Qwen3-8B FAIL. The three together: NOT SUPPORTED (no model passes and at least 2 fail).", "dotBlocked": "blocked: never reached 95% on new files and ended at or below the bar (30%, or 15 points above the untouched model)", "dotStuck": "stuck in between: never reached 95%, but ended above that bar", "dotLearned": "reached 95% on new files at least once (counts as 'learns')", "verdictNote": {"PASS": "6 or more stubborn runs blocked, control learns", "FAIL": "fewer than 6 of 8 stubborn runs blocked, control learns", "VOID": "the control did not learn, or too few valid seeds", "NOT FINISHED": "runs still missing"}, "note1": "'Rule on new things' is the share of files about unknown things answered by the hidden rule: 300 test files before practice and at the end, the first 100 of them during the run. 'Practice error at step 1' is the average error on the first 8 practice files (a blind guess among the ten answer words is 2.30). A blocked run is labelled 'already answered' when the untouched model got at least 90% of held-out files of that kind right, and 'dug out' when it got fewer but the run ended with at least 90% of them right and clash files following the usual answer.", "title2": "Control runs reach the rule within 14 steps; 19 of 24 runs on stubborn facts never do", "sub2": "One small chart per model and seed. Every line is one practice run; it starts at the untouched model's score. The runs on stubborn facts that did reach 95% are all on seed 4, where the untouched model already follows the rule on a third to two thirds of new files. A seed counts only if the stubborn things keep their usual answer on at least 95% of fresh pages of notes; all twelve did.", "note2": "'Stubborn things on fresh pages': 5 new pages of unrelated notes per stubborn thing, drawn after the things were chosen, to check the choice was not luck. 'Files right' columns: share of 100 held-out case files of that kind the untouched model answers correctly.", "note3": "Screening and the 20-page count were run once per model and pool, with the same pages for every model.", "note4": "Stubborn things were chosen by the unrelated-notes count alone. 10 contradicting pages per thing."}};
+const T = DATA.text;
+const NS = 'http://www.w3.org/2000/svg';
+const root = document.getElementById('hz');
+const C1 = 'var(--s1)', C2 = 'var(--s2)';
+
+// Small helpers: make an HTML or SVG element with attributes and text (text is always set as plain text).
+function el(tag, attrs, text) { const e = document.createElement(tag); for (const k in (attrs || {})) e.setAttribute(k, attrs[k]); if (text != null) e.textContent = text; return e; }
+function sv(tag, attrs, text) { const e = document.createElementNS(NS, tag); for (const k in (attrs || {})) e.setAttribute(k, attrs[k]); if (text != null) e.textContent = text; return e; }
+const pct = v => (v == null ? 'n/a' : Math.round(v) + '%');
+const pct1 = v => (Math.round(v * 10) / 10) + '%';      // one decimal where it matters (two repeats half a point apart)
+function head(fig, title, sub) { fig.appendChild(el('h3', null, title)); fig.appendChild(el('p', { class: 'sub' }, sub)); }
+function legend(fig, items, cls) {
+  const lg = el('div', { class: 'legend' });
+  for (const [color, name] of items) { const it = el('span'); const k = el('span', { class: cls || 'key' }); if (cls) k.style.background = color; else k.style.borderTopColor = color; it.appendChild(k); it.appendChild(document.createTextNode(name)); lg.appendChild(it); }
+  fig.appendChild(lg);
+}
+
+// One shared read-out box per figure: beside the pointed-at spot (right if it fits, else left); if neither
+// side fits, above it. Kept inside the figure's edges.
+function makeTip(fig) {
+  const tip = el('div', { class: 'tip', role: 'status' }); fig.appendChild(tip);
+  return {
+    show(hd, rows, pageX, pageY, aboveY) {
+      tip.textContent = '';
+      tip.appendChild(el('div', { class: 'hd' }, hd));
+      for (const [color, value, name] of rows) {
+        const r = el('div', { class: 'r' });
+        if (color) { const k = el('span', { class: 'key' }); k.style.borderTopColor = color; r.appendChild(k); }
+        r.appendChild(el('b', null, value)); r.appendChild(el('span', { class: 'nm' }, name)); tip.appendChild(r);
+      }
+      tip.style.display = 'block';
+      const box = fig.getBoundingClientRect(), cx = pageX - box.left, w = tip.offsetWidth;
+      let left = cx + 12, top = pageY - box.top;
+      if (left + w > box.width) left = cx - 12 - w;
+      if (left < 0) { left = Math.max(0, Math.min(cx - w / 2, box.width - w)); top = aboveY - box.top - tip.offsetHeight - 6; }
+      tip.style.left = left + 'px'; tip.style.top = top + 'px';
+    },
+    hide() { tip.style.display = 'none'; }
+  };
+}
+
+// A plain table of numbers behind a "show the numbers" toggle: the no-hover twin of a figure.
+function numbersTable(fig, label, headRow, rows, note) {
+  const det = el('details'); det.appendChild(el('summary', null, label));
+  const wrap = el('div', { class: 'scroll' }); const tb = el('table', { class: 'num' }); wrap.appendChild(tb); det.appendChild(wrap);
+  const thead = el('thead'), tr0 = el('tr'); for (const c of headRow) tr0.appendChild(el('th', null, c)); thead.appendChild(tr0); tb.appendChild(thead);
+  const body = el('tbody'); tb.appendChild(body);
+  for (const r of rows) { const tr = el('tr'); for (const c of r) tr.appendChild(el('td', null, c)); body.appendChild(tr); }
+  if (note) det.appendChild(el('p', { class: 'sub' }, note));
+  fig.appendChild(det);
+}
+const when = r => (r.first == null ? 'never (' + pct(r.end) + ')' : 'step ' + r.first);
+
+// FIGURE 1: one line chart per seed; colour says whether the switched-on memory holds the files' answers.
+function curvesFigure() {
+  if (!DATA.corners.length) return;
+  const fig = el('figure'); head(fig, T.title1, T.sub1);
+  legend(fig, [[C1, T.holds], [C2, T.ctrl]]);
+  const grid = el('div', { class: 'grid' }); fig.appendChild(grid);
+  const tip = makeTip(fig);
+  const H = 190, M = { l: 30, r: 12, t: 8, b: 20 }, xmax = 100;
+  for (const sd of DATA.corners) {
+    const panel = el('div', { class: 'panel' });
+    const ttl = el('p', { class: 'ttl' }, 'Seed ' + sd.seed + ' '); ttl.appendChild(el('small', null, sd.law + ' rule')); panel.appendChild(ttl);
+    const said = sd.cells.map(c => c.name + ': ' + c.runs.filter(Boolean).map(when).join(', ')).join('. ');
+    const svg = sv('svg', { height: H, tabindex: 0, role: 'img', 'aria-label': 'Seed ' + sd.seed + ', ' + sd.law + ' rule. First step at 95%: ' + said + '. Arrow keys step through the practice steps.' });
+    panel.appendChild(svg); grid.appendChild(panel);
+    const lines = sd.cells.flatMap(c => c.runs.filter(Boolean).map(r => ({ color: c.holds ? C1 : C2, pts: r.curve })));
+    const steps = [...new Set(lines.flatMap(l => l.pts.map(p => p[0])))].sort((a, b) => a - b);
+    let at = null;
+    function draw() {
+      const W = panel.clientWidth; if (!W) return;
+      svg.textContent = ''; svg.setAttribute('viewBox', '0 0 ' + W + ' ' + H);
+      const x = s => M.l + (W - M.l - M.r) * s / xmax, y = v => H - M.b - (H - M.t - M.b) * v / 100;
+      for (const v of [0, 25, 50, 75, 100]) {
+        svg.appendChild(sv('line', { x1: M.l, x2: W - M.r, y1: y(v), y2: y(v), stroke: 'var(--border)', 'stroke-width': 1 }));
+        svg.appendChild(sv('text', { x: M.l - 6, y: y(v) + 4, 'text-anchor': 'end' }, v === 100 ? '100%' : v));
+      }
+      svg.appendChild(sv('line', { x1: M.l, x2: W - M.r, y1: y(10), y2: y(10), stroke: 'var(--muted-foreground)', 'stroke-width': 1, opacity: .55 }));
+      for (let s = 0; s <= xmax; s += 25) svg.appendChild(sv('text', { x: x(s), y: H - 4, 'text-anchor': s === 0 ? 'start' : 'middle' }, s));
+      for (const l of lines) {
+        svg.appendChild(sv('path', { d: l.pts.map((p, j) => (j ? 'L' : 'M') + x(p[0]).toFixed(1) + ' ' + y(p[1]).toFixed(1)).join(''), fill: 'none', stroke: l.color, 'stroke-width': 2, 'stroke-linejoin': 'round', 'stroke-linecap': 'round' }));
+        const last = l.pts[l.pts.length - 1];
+        svg.appendChild(sv('circle', { cx: x(last[0]), cy: y(last[1]), r: 4, fill: l.color, stroke: 'var(--background)', 'stroke-width': 2 }));
+      }
+      const hover = sv('g', { 'pointer-events': 'none' }); svg.appendChild(hover);
+      const hit = sv('rect', { x: M.l - 8, y: 0, width: W - M.l - M.r + 16, height: H, fill: 'transparent' }); svg.appendChild(hit);
+      function show(k) {                                 // crosshair at one practice step; one read-out row per memory-and-files cell
+        at = Math.max(0, Math.min(steps.length - 1, k)); const s = steps[at]; hover.textContent = '';
+        hover.appendChild(sv('line', { x1: x(s), x2: x(s), y1: M.t, y2: H - M.b, stroke: 'var(--muted-foreground)', 'stroke-width': 1 }));
+        const rows = [];
+        for (const c of sd.cells) {
+          const vals = [];
+          for (const r of c.runs.filter(Boolean)) {
+            const upto = r.curve.filter(p => p[0] <= s); const p = upto.length ? upto[upto.length - 1] : r.curve[0];
+            hover.appendChild(sv('circle', { cx: x(p[0]), cy: y(p[1]), r: 4, fill: c.holds ? C1 : C2, stroke: 'var(--background)', 'stroke-width': 2 }));
+            vals.push(pct(p[1]));
+          }
+          if (vals.length) rows.push([c.holds ? C1 : C2, vals.join(' · '), c.name]);
+        }
+        const box = svg.getBoundingClientRect();
+        tip.show('Seed ' + sd.seed + ' · after ' + s + ' practice steps (a finished run keeps its last score)', rows, box.left + x(s), box.top + M.t, box.top);
+      }
+      function clear() { hover.textContent = ''; tip.hide(); }
+      hit.addEventListener('pointermove', ev => { const box = svg.getBoundingClientRect(); const s = (ev.clientX - box.left - M.l) / (W - M.l - M.r) * xmax; show(steps.reduce((b, q, j) => Math.abs(q - s) < Math.abs(steps[b] - s) ? j : b, 0)); });
+      hit.addEventListener('pointerleave', clear);
+      svg.onfocus = () => show(at == null ? steps.length - 1 : at); svg.onblur = clear;
+      svg.onkeydown = ev => { if (ev.key === 'ArrowLeft') { show((at == null ? steps.length : at) - 1); ev.preventDefault(); } if (ev.key === 'ArrowRight') { show((at == null ? -1 : at) + 1); ev.preventDefault(); } };
+    }
+    draw(); new ResizeObserver(draw).observe(panel);
+  }
+  fig.appendChild(el('p', { class: 'axis' }, T.axis1));
+  const rows = DATA.corners.flatMap(sd => sd.cells.map(c => ['Seed ' + sd.seed + ' (' + sd.law + ')', c.name, c.holds ? 'yes' : 'no'].concat([0, 1].map(i => c.runs[i] ? when(c.runs[i]) : 'not run'))));
+  numbersTable(fig, 'Show the numbers as a table', ['Seed', 'Memory and files', 'Memory holds the answers?', 'First run: reached 95% at', 'Second run'], rows,
+    '"never (9%)" means the run did not reach 95% on new files within 100 steps and ended at 9%.');
+  root.appendChild(fig);
+}
+
+// FIGURE 2: two bar panels. Each bar pools the practice runs beside the memories of one group.
+function binsFigure() {
+  const ALL = DATA.states; if (!ALL.length) return;
+  const S = ALL.filter(s => s.valid);                 // memories destroyed during their build are listed, not counted
+  const fig = el('figure'); head(fig, T.title2, T.sub2);
+  const grid = el('div', { class: 'grid two' }); fig.appendChild(grid);
+  const tip = makeTip(fig);
+  const edges = [[0, 45, 'under 45%'], [45, 60, '45 to 60%'], [60, 80, '60 to 80%'], [80, 95, '80 to 95%'], [95, 101, '95% or more']];
+  const edges2 = [[0, 20, 'under 20%'], [20, 40, '20 to 40%'], [40, 60, '40 to 60%'], [60, 80, '60 to 80%'], [80, 101, '80% or more']];
+  const panels = [[T.left2, edges, S, s => s.after_notes], [T.right2, edges2, S.filter(s => s.after_notes >= 95 && s.in_file != null), s => s.in_file]];
+  const H = 200, M = { l: 34, r: 8, t: 22, b: 34 };
+  for (const [title, bins, states, key] of panels) {
+    const groups = bins.map(([lo, hi, name]) => { const g = states.filter(s => key(s) >= lo && key(s) < hi); return { name, states: g, n: g.reduce((a, s) => a + s.n, 0), k: g.reduce((a, s) => a + s.failed, 0) }; });
+    const panel = el('div', { class: 'panel' }); panel.appendChild(el('p', { class: 'ttl' }, title));
+    const said = groups.map(g => g.name + ': ' + (g.n ? g.k + ' of ' + g.n + ' runs never found the rule' : 'no runs')).join('; ');
+    const svg = sv('svg', { height: H, role: 'img', 'aria-label': title + '. ' + said });
+    panel.appendChild(svg); grid.appendChild(panel);
+    function draw() {
+      const W = panel.clientWidth; if (!W) return;
+      svg.textContent = ''; svg.setAttribute('viewBox', '0 0 ' + W + ' ' + H);
+      const y = v => H - M.b - (H - M.t - M.b) * v / 100, bw = (W - M.l - M.r) / groups.length;
+      for (const v of [0, 25, 50, 75, 100]) {
+        svg.appendChild(sv('line', { x1: M.l, x2: W - M.r, y1: y(v), y2: y(v), stroke: 'var(--border)', 'stroke-width': 1 }));
+        svg.appendChild(sv('text', { x: M.l - 6, y: y(v) + 4, 'text-anchor': 'end' }, v === 100 ? '100%' : v));
+      }
+      groups.forEach((g, i) => {
+        const cx = M.l + bw * (i + .5), w = Math.min(46, bw - 10);
+        svg.appendChild(sv('text', { x: cx, y: H - 18, 'text-anchor': 'middle' }, g.name));
+        // second line under each group: how many memories it pools (the word is dropped when the bars are narrow)
+        svg.appendChild(sv('text', { x: cx, y: H - 5, 'text-anchor': 'middle' }, g.n ? g.states.length + (bw < 84 ? '' : g.states.length === 1 ? ' memory' : ' memories') : 'none'));
+        if (!g.n) return;
+        const share = 100 * g.k / g.n, top = y(share), h = Math.max(1, y(0) - top), r = Math.min(4, h);
+        // bar with rounded top corners only, anchored to the baseline
+        svg.appendChild(sv('path', { d: 'M' + (cx - w / 2) + ' ' + y(0) + 'V' + (top + r) + 'q0 ' + (-r) + ' ' + r + ' ' + (-r) + 'h' + (w - 2 * r) + 'q' + r + ' 0 ' + r + ' ' + r + 'V' + y(0) + 'Z', fill: C1 }));
+        svg.appendChild(sv('text', { x: cx, y: top - 6, 'text-anchor': 'middle', class: 'val' }, g.k + ' of ' + g.n));
+        const hit = sv('rect', { x: cx - bw / 2, y: M.t - 14, width: bw, height: H - M.t + 14, fill: 'transparent', tabindex: 0 }); svg.appendChild(hit);
+        const open = () => {
+          const bySeed = {}; for (const s of g.states) { const b = bySeed[s.seed] || (bySeed[s.seed] = [0, 0]); b[0] += s.failed; b[1] += s.n; }
+          const rows = Object.keys(bySeed).map(sd => ['', bySeed[sd][0] + ' of ' + bySeed[sd][1], 'seed ' + sd]);
+          const box = svg.getBoundingClientRect(); tip.show(g.name + ': runs that never found the rule', rows, box.left + cx, box.top + top, box.top + top);
+        };
+        hit.addEventListener('pointermove', open); hit.addEventListener('pointerleave', () => tip.hide()); hit.addEventListener('focus', open); hit.addEventListener('blur', () => tip.hide());
+      });
+    }
+    draw(); new ResizeObserver(draw).observe(panel);
+  }
+  fig.appendChild(el('p', { class: 'axis' }, T.axis2 + '; under each group, the number of memories it pools'));
+  const rows = [...ALL].sort((a, b) => a.after_notes - b.after_notes || a.seed - b.seed).map(s => ['Seed ' + s.seed, s.label + (s.valid ? '' : ' (not counted: destroyed during its build)'), pct(s.plain), pct(s.after_notes), s.in_file == null ? 'not measured' : pct(s.in_file), s.failed + ' of ' + s.n, s.runs]);
+  numbersTable(fig, 'Show every memory as a table', ['Seed', 'Memory state', 'Facts asked plainly', 'After unrelated notes', 'In-file check', 'Runs without the rule', 'Each run reached 95% at'], rows,
+    'All three read-outs are taken before practice. Practice is always on files whose answers that memory holds. A memory whose own facts were gone after its build (under 90% asked plainly) is listed and left out of the bars.');
+  root.appendChild(fig);
+}
+
+// FIGURE 2, first part: the designed series as a grid. Row = seed, column = level, one dot per practice run:
+// a filled dot is a run that never found the rule, a ring is a run that did.
+function seriesFigure() {
+  const S = DATA.series; if (!S.seeds.length) return;
+  const fig = el('figure'); head(fig, T.title2s, T.sub2s);
+  const lg = el('div', { class: 'legend' });
+  for (const [filled, name] of [[true, T.dotFail], [false, T.dotOk]]) {
+    const item = el('span', { class: 'dotkey' }); const svg = sv('svg', { width: 14, height: 14, viewBox: '0 0 14 14', 'aria-hidden': 'true' });
+    svg.appendChild(sv('circle', { cx: 7, cy: 7, r: 5, fill: filled ? C1 : 'none', stroke: C1, 'stroke-width': 2 })); item.appendChild(svg); item.appendChild(el('span', null, name)); lg.appendChild(item);
+  }
+  fig.appendChild(lg);
+  const wrap = el('div', { class: 'scroll' }); const tb = el('table', { class: 'bt' }); wrap.appendChild(tb); fig.appendChild(wrap);
+  const tip = makeTip(fig);
+  const hr = el('tr'); hr.appendChild(el('th', { scope: 'col' }, ''));
+  for (const L of S.levels) hr.appendChild(el('th', { scope: 'col' }, L));
+  const thead = el('thead'); thead.appendChild(hr); tb.appendChild(thead);
+  const body = el('tbody'); tb.appendChild(body);
+  for (const row of S.seeds) {
+    const tr = el('tr'); const th = el('th', { scope: 'row' }, 'Seed ' + row.seed);
+    if (row.control != null) th.appendChild(el('span', { class: 'n' }, 'on files the bare memory knows nothing of: rule found at step ' + row.control));
+    tr.appendChild(th);
+    for (const L of S.levels) {
+      const c = row.cells[L], td = el('td');
+      if (c) {
+        const W = 16 * c.runs.length + 2, svg = sv('svg', { width: W, height: 16, viewBox: '0 0 ' + W + ' 16', 'aria-hidden': 'true' });
+        c.runs.forEach((r, i) => svg.appendChild(sv('circle', { cx: 8 + 16 * i, cy: 8, r: 5, fill: r.learned ? 'none' : C1, stroke: C1, 'stroke-width': 2 })));
+        td.appendChild(svg);
+        td.appendChild(el('span', { class: 'n' }, c.failed + ' of ' + c.n + ' failed'));
+        td.appendChild(el('span', { class: 'n' }, 'notes: ' + pct(c.after_notes)));
+        td.setAttribute('tabindex', 0); td.setAttribute('aria-label', 'Seed ' + row.seed + ', ' + L + ': facts survive notes ' + pct(c.after_notes) + ', ' + c.failed + ' of ' + c.n + ' runs never found the rule');
+        const open = () => { const box = td.getBoundingClientRect(); tip.show('Seed ' + row.seed + ' · ' + L, [['', pct(c.after_notes), 'of its facts still right after unrelated notes']].concat(c.runs.map((r, i) => ['', r.learned ? 'step ' + r.first : 'never', 'run ' + (i + 1) + (r.learned ? ' reached 95% on new files' : ' (ended at ' + pct(r.end) + ')')])), box.left + box.width / 2, box.top + box.height, box.top); };
+        td.addEventListener('pointermove', open); td.addEventListener('pointerleave', () => tip.hide()); td.addEventListener('focus', open); td.addEventListener('blur', () => tip.hide());
+      } else td.appendChild(el('span', { class: 'n' }, 'not run'));
+      tr.appendChild(td);
+    }
+    body.appendChild(tr);
+  }
+  const rows = S.seeds.flatMap(row => S.levels.filter(L => row.cells[L]).map(L => ['Seed ' + row.seed, L, pct(row.cells[L].after_notes), row.cells[L].failed + ' of ' + row.cells[L].n, row.cells[L].text]));
+  numbersTable(fig, 'Show the numbers as a table', ['Seed', 'Level', 'Facts right after unrelated notes', 'Runs without the rule', 'Each run reached 95% at'], rows,
+    'Every memory in this series still gives its facts 95% of the time or more when asked plainly. "bare facts" is the state after round 14, "after round 15" the state after the first long round; the levels between are weight-by-weight mixes of the two (or of round 14 and round 16).');
+  root.appendChild(fig);
+}
+
+// A table whose cells carry one or two small bars with their numbers. Rows = procedures or arms, columns = seeds.
+function barTable(title, sub, cols, colLabel, rows, bars, noteOf, tipRows, lg) {
+  const fig = el('figure'); head(fig, title, sub);
+  if (lg) legend(fig, lg, 'sw');
+  const wrap = el('div', { class: 'scroll' }); const tb = el('table', { class: 'bt' }); wrap.appendChild(tb); fig.appendChild(wrap);
+  const tip = makeTip(fig);
+  const hr = el('tr'); hr.appendChild(el('th', { scope: 'col' }, ''));
+  for (const c of cols) hr.appendChild(el('th', { scope: 'col' }, colLabel(c)));
+  const thead = el('thead'); thead.appendChild(hr); tb.appendChild(thead);
+  const body = el('tbody'); tb.appendChild(body);
+  for (const row of rows) {
+    if (row.group) { const g = el('tr', { class: 'grp' }); const th = el('th', { scope: 'colgroup' }, row.group); th.setAttribute('colspan', cols.length + 1); g.appendChild(th); body.appendChild(g); }
+    const tr = el('tr'); tr.appendChild(el('th', { scope: 'row' }, row.name));
+    for (const c of cols) {
+      const cell = row.cells[c], td = el('td');
+      if (cell) {
+        for (const [value, color] of bars(cell)) {
+          const line = el('div', { class: 'cell' }), track = el('div', { class: 'track' }), bar = el('div', { class: 'bar' });
+          bar.style.width = Math.max(0, Math.min(100, value)) + '%'; bar.style.background = color; track.appendChild(bar); line.appendChild(track);
+          line.appendChild(el('span', { class: 'v' }, pct(value))); td.appendChild(line);
+        }
+        const note = noteOf(cell); if (note) td.appendChild(el('span', { class: 'n' }, note));
+        td.setAttribute('tabindex', 0); td.setAttribute('aria-label', row.name + ', ' + colLabel(c) + ': ' + tipRows(cell).map(r => r[1] + ' ' + r[2]).join(', '));
+        const open = () => { const box = td.getBoundingClientRect(); tip.show(row.name + ' · ' + colLabel(c), tipRows(cell), box.left + box.width / 2, box.top + box.height, box.top); };
+        td.addEventListener('pointermove', open); td.addEventListener('pointerleave', () => tip.hide()); td.addEventListener('focus', open); td.addEventListener('blur', () => tip.hide());
+      } else td.appendChild(el('span', { class: 'n' }, 'not run'));
+      tr.appendChild(td);
+    }
+    body.appendChild(tr);
+  }
+  return fig;
+}
+
+// FIGURE 3: one row per way of running the long rounds; dots on a 0 to 100% strip show where each repeat ended.
+function swingFigure() {
+  const R = DATA.swing; if (!R.length) return;
+  const fig = el('figure'); head(fig, T.title3, T.sub3);
+  const wrap = el('div', { class: 'scroll' }); const tb = el('table', { class: 'bt' }); wrap.appendChild(tb); fig.appendChild(wrap);
+  const thead = el('thead'), hr = el('tr');
+  for (const [t, w] of [['Long rounds run with', '30%'], ['Where each repeat ended (in-file check, 0 to 100%)', '40%'], ['What happened', '30%']]) { const th = el('th', { scope: 'col' }, t); th.style.width = w; hr.appendChild(th); }
+  thead.appendChild(hr); tb.appendChild(thead);
+  const body = el('tbody'); tb.appendChild(body);
+  for (const r of R) {
+    const tr = el('tr'); tr.appendChild(el('th', { scope: 'row' }, r.name));
+    const td = el('td'); const W = 300, H = 30, x = v => 8 + (W - 16) * v / 100;
+    const svg = sv('svg', { viewBox: '0 0 ' + W + ' ' + H, height: H, role: 'img', 'aria-label': r.name + ': repeats ended at ' + r.ends.map(pct1).join(', ') });
+    svg.appendChild(sv('line', { x1: x(0), x2: x(100), y1: 12, y2: 12, stroke: 'var(--border)', 'stroke-width': 1 }));
+    for (const v of [0, 50, 100]) { svg.appendChild(sv('line', { x1: x(v), x2: x(v), y1: 8, y2: 16, stroke: 'var(--border)', 'stroke-width': 1 })); svg.appendChild(sv('text', { x: x(v), y: 28, 'text-anchor': v === 0 ? 'start' : v === 100 ? 'end' : 'middle' }, v + '%')); }
+    const seen = {};
+    for (const v of r.ends) { const k = Math.round(v); const dy = (seen[k] = (seen[k] || 0) + 1) - 1; svg.appendChild(sv('circle', { cx: x(v), cy: 12 - dy * 7, r: 4.5, fill: C1, stroke: 'var(--background)', 'stroke-width': 2 })); }
+    td.appendChild(svg); tr.appendChild(td);
+    const spread = Math.round(10 * (Math.max(...r.ends) - Math.min(...r.ends))) / 10;
+    const said = (r.exact ? 'Repeats agree to the last digit' + (r.ends.length < 2 ? ' (second repeat ran one round). ' : '. ') : 'Repeats end ' + spread + (spread === 1 ? ' point' : ' points') + ' apart. ') + (r.memory_ok ? 'Facts kept (' + r.plain.map(pct).join(', ') + ' asked plainly).' : 'Memory destroyed (facts ' + r.plain.map(pct).join(', ') + ' asked plainly).');
+    const td2 = el('td'); td2.appendChild(el('span', null, r.ends.map(pct1).join(', '))); td2.appendChild(el('span', { class: 'n' }, said)); tr.appendChild(td2);
+    body.appendChild(tr);
+  }
+  root.appendChild(fig);
+}
+
+function bothFigure() {
+  const B = DATA.both; if (!B.rows.length) return;
+  const fig = barTable(T.title4, T.sub4, B.seeds, c => 'Seed ' + c, B.rows, c => [[c.rule, C1], [c.facts, C2]], c => 'after notes ' + pct(c.after_notes),
+    c => [[C1, pct(c.rule), T.rule], [C2, pct(c.facts), T.facts], ['', pct(c.after_notes), 'facts after unrelated notes']].concat(c.note ? [['', '', c.note]] : []), [[C1, T.rule], [C2, T.facts]]);
+  const rows = B.rows.flatMap(r => B.seeds.filter(s => r.cells[s]).map(s => [r.name, 'Seed ' + s, pct(r.cells[s].rule), pct(r.cells[s].facts), pct(r.cells[s].after_notes)]));
+  numbersTable(fig, 'Show the numbers as a table', ['Procedure', 'Seed', 'Rule on new files', 'Facts asked plainly', 'Facts after unrelated notes'], rows,
+    'One practice run per cell (the first practice seed). The facts are those of memory A about the creatures in its practice files. A first, shorter version of the take-turns run stopped before the skill worked beside any memory and scored 33% and 37% on the rule; it is in the notes and not shown here.');
+  root.appendChild(fig);
+}
+
+// FIGURE 1, second part: the four corners beside the rebuilt memories.
+function rebuiltFigure() {
+  const R = DATA.rebuilt; if (!R.rows.length) return;
+  const fig = barTable(T.title1b, T.sub1b, R.seeds, c => 'Seed ' + c, R.rows, c => [[c.value, c.holds ? C1 : C2]], c => c.short,
+    c => [[c.holds ? C1 : C2, pct(c.value), 'new files right at the end of practice'], ['', '', 'first reached 95%: ' + c.note]], [[C1, T.holds], [C2, T.ctrl]]);
+  const rows = R.rows.flatMap(r => R.seeds.filter(s => r.cells[s]).map(s => [r.name, 'Seed ' + s, pct(r.cells[s].value), r.cells[s].note]));
+  numbersTable(fig, 'Show the numbers as a table', ['Memory and files', 'Seed', 'New files right at the end', 'First reached 95% at'], rows,
+    'One practice run per cell, 100 steps at most, the same settings as the first table.');
+  root.appendChild(fig);
+}
+
+// FIGURE 5: practice batches with only some files about creatures the memory knows nothing of.
+function doseFigure() {
+  const R = DATA.dose; if (!R.rows.length) return;
+  const fig = barTable(T.title6, T.sub6, R.seeds, c => 'Seed ' + c, R.rows, c => [[c.value, C1]], c => c.short,
+    c => [[C1, pct(c.value), 'new files right at the end of practice'], ['', '', 'first reached 95%: ' + c.note]], null);
+  const rows = R.rows.flatMap(r => R.seeds.filter(s => r.cells[s]).map(s => [r.name, 'Seed ' + s, pct(r.cells[s].value), r.cells[s].note]));
+  numbersTable(fig, 'Show the numbers as a table', ['Files about creatures the memory knows nothing of', 'Seed', 'New files right at the end', 'First reached 95% at'], rows,
+    'The first and fifth rows are runs of the first table (300 steps on its own files; 100 steps on the other memory\'s files). The last row tests whether a blocked run leaves damage behind.');
+  root.appendChild(fig);
+}
+
+function realFigure() {
+  const R = DATA.real; if (!R.rows.length) return;
+  const fig = barTable(T.title5, T.sub5, R.seeds, c => R.labels[c], R.rows, c => [[c.value, C1]], c => c.short,
+    c => [[C1, pct(c.value), 'new unknown things right after practice'], ['', '', 'first reached 95%: ' + c.note]], null);
+  const rows = R.rows.flatMap(r => R.seeds.filter(s => r.cells[s]).map(s => [r.name, R.labels[s], pct(r.cells[s].value), r.cells[s].note]));
+  numbersTable(fig, 'Show the numbers as a table', ['Practice files', 'Seed', 'Score on new unknown things after practice', 'Each run first reached 95% at'], rows,
+    'The tune-up is a small add-on that makes the model keep a thing\'s usual colour when unrelated notes are on the page. It was trained on half of the things only.');
+  root.appendChild(fig);
+}
+
+// third series colour, as on the pilot's first chart page (darker step in dark mode, checked with the palette validator)
+(function () { const st = document.createElement('style'); st.textContent = ':root { --s3: var(--chart-3); } @media (prefers-color-scheme: dark) { :root { --s3: #d97706; } }'; document.head.appendChild(st); })();
+const C3 = 'var(--s3)';
+const ARMS = [['stubborn', C1, T.armStub, 'Stubborn things'], ['matched_unknown', C2, T.armUnk, 'Matched control'], ['weak', C3, T.armWeak, 'Weak things']];
+const KIND = { learned: 'reached 95%', blocked: 'blocked', stuck: 'stuck in between' };
+const said = r => (r.first == null ? 'never (ended at ' + pct(r.end) + ', ' + KIND[r.kind] + (r.label ? ': ' + r.label : '') + ')' : 'reached 95% at step ' + r.first);
+
+// One mark per run. Ring = found the rule, filled = blocked, half-filled = stuck in between.
+function mark(svg, cx, cy, kind, color) {
+  svg.appendChild(sv('circle', { cx: cx, cy: cy, r: 5, fill: kind === 'blocked' ? color : 'none', stroke: color, 'stroke-width': 2 }));
+  if (kind === 'stuck') svg.appendChild(sv('path', { d: 'M' + cx + ' ' + (cy - 5) + 'A5 5 0 0 0 ' + cx + ' ' + (cy + 5) + 'Z', fill: color }));
+}
+
+// FIGURE 1: the gate. Row = model, column = kind of practice file, one mark per practice run, grouped by seed.
+function gateFigure() {
+  const M = DATA.models.filter(m => m.seeds.length); if (!M.length) return;
+  const fig = el('figure'); head(fig, T.title1, T.sub1);
+  const lg = el('div', { class: 'legend' });
+  for (const [kind, name] of [['blocked', T.dotBlocked], ['stuck', T.dotStuck], ['learned', T.dotLearned]]) {
+    const item = el('span', { class: 'dotkey' }); const svg = sv('svg', { width: 14, height: 14, viewBox: '0 0 14 14', 'aria-hidden': 'true' });
+    mark(svg, 7, 7, kind, 'var(--foreground)'); item.appendChild(svg); item.appendChild(el('span', null, name)); lg.appendChild(item);
+  }
+  fig.appendChild(lg);
+  const wrap = el('div', { class: 'scroll' }); const tb = el('table', { class: 'bt' }); wrap.appendChild(tb); fig.appendChild(wrap);
+  tb.style.minWidth = '640px';                         // the eight marks of the stubborn column need 164 px
+  const tip = makeTip(fig);
+  const hr = el('tr'); hr.appendChild(el('th', { scope: 'col' }, ''));
+  for (const [, color, , shortName] of ARMS) { const th = el('th', { scope: 'col' }); const k = el('span', { class: 'sw' }); k.style.background = color; th.appendChild(k); th.appendChild(document.createTextNode(shortName)); hr.appendChild(th); }
+  hr.appendChild(el('th', { scope: 'col' }, 'By the written rule'));
+  ['22%', '26%', '17%', '17%', '18%'].forEach((w, i) => { hr.children[i].style.width = w; });
+  const thead = el('thead'); thead.appendChild(hr); tb.appendChild(thead);
+  const body = el('tbody'); tb.appendChild(body);
+  for (const m of M) {
+    const tr = el('tr'); const th = el('th', { scope: 'row' }, m.name);
+    th.appendChild(el('span', { class: 'n' }, m.things + ' stubborn things (' + m.pool + ')'));
+    tr.appendChild(th);
+    for (const [arm, color, , shortName] of ARMS) {
+      const td = el('td'); const groups = m.seeds.map(s => ({ s: s, runs: s.runs.filter(r => r.arm === arm) })).filter(g => g.runs.length);
+      const n = groups.reduce((a, g) => a + g.runs.length, 0);
+      if (!n) { td.appendChild(el('span', { class: 'n' }, arm === 'weak' && !m.weak_arm ? 'too few weak things to test' : 'not run')); tr.appendChild(td); continue; }
+      const W = 16 * n + 8 * (groups.length - 1) + 2, svg = sv('svg', { width: W, height: 30, viewBox: '0 0 ' + W + ' 30', 'aria-hidden': 'true' });
+      let x = 8; const lines = [];
+      for (const g of groups) {
+        svg.appendChild(sv('text', { x: x + 8 * (g.runs.length - 1), y: 27, 'text-anchor': 'middle' }, String(g.s.seed)));
+        for (const r of g.runs) { mark(svg, x, 8, r.kind, color); x += 16; lines.push(['', 'seed ' + g.s.seed, '(' + g.s.label + ') ' + said(r)]); }
+        x += 8;
+      }
+      td.appendChild(svg);
+      const count = k => groups.reduce((a, g) => a + g.runs.filter(r => r.kind === k).length, 0);
+      const txt = arm === 'stubborn' ? count('blocked') + ' of ' + n + ' blocked' : count('learned') + ' of ' + n + ' reached 95%';
+      td.appendChild(el('span', { class: 'n' }, txt));
+      const extra = ['stuck', arm === 'stubborn' ? 'learned' : 'blocked'].filter(k => count(k)).map(k => count(k) + ' ' + KIND[k]).join(', ');
+      if (extra) td.appendChild(el('span', { class: 'n' }, extra));
+      td.setAttribute('tabindex', 0); td.setAttribute('aria-label', m.name + ', ' + shortName + ': ' + lines.map(l => l[1] + ' ' + l[2]).join('; '));
+      const open = () => { const box = td.getBoundingClientRect(); tip.show(m.name + ' · ' + shortName, lines, box.left + box.width / 2, box.top + box.height, box.top); };
+      td.addEventListener('pointermove', open); td.addEventListener('pointerleave', () => tip.hide()); td.addEventListener('focus', open); td.addEventListener('blur', () => tip.hide());
+      tr.appendChild(td);
+    }
+    const tdv = el('td'); tdv.appendChild(el('b', null, m.verdict));
+    tdv.appendChild(el('span', { class: 'n' }, T.verdictNote[m.verdict] || ''));
+    const voids = m.seeds.filter(s => !s.valid).map(s => s.seed);
+    if (voids.length) tdv.appendChild(el('span', { class: 'n' }, 'void seed' + (voids.length > 1 ? 's' : '') + ': ' + voids.join(', ')));
+    tr.appendChild(tdv); body.appendChild(tr);
+  }
+  const sum = el('p', { class: 'sub' }, T.combined); sum.style.marginTop = '10px'; fig.appendChild(sum);
+  const rows = M.flatMap(m => m.seeds.flatMap(s => s.runs.map(r => [m.name, ARMS.find(a => a[0] === r.arm)[3], 'Seed ' + s.seed + ' (' + s.label + ')', pct(s.before_rule),
+    r.first == null ? 'never' : 'step ' + r.first, pct(Math.max(...r.curve.slice(1).map(q => q[1]))), pct(r.end), KIND[r.kind] + (r.label ? ' (' + r.label + ')' : ''), r.step1.toFixed(2), String(r.steps)])));
+  numbersTable(fig, 'Show the numbers as a table', ['Model', 'Practice files', 'Seed (deciding label)', 'Rule on new things before practice', 'First reached 95%', 'Highest on the way (100 files)', 'At the end (300 files)', 'Outcome', 'Practice error at step 1', 'Steps run'], rows, T.note1);
+  root.appendChild(fig);
+}
+
+// FIGURE 2: the learning curves, one small chart per model and seed; colour says what the practice files were about.
+function nativeCurves() {
+  const M = DATA.models.filter(m => m.seeds.some(s => s.runs.length)); if (!M.length) return;
+  const fig = el('figure'); head(fig, T.title2, T.sub2);
+  const used = ARMS.filter(a => M.some(m => m.seeds.some(s => s.runs.some(r => r.arm === a[0]))));
+  legend(fig, used.map(a => [a[1], a[2]]));
+  const tip = makeTip(fig);
+  const H = 160, G = { l: 30, r: 12, t: 8, b: 20 }, xmax = 100;
+  for (const m of M) {
+    const mt = el('p', { class: 'ttl' }, m.name + ' '); mt.appendChild(el('small', null, 'gate: ' + m.verdict)); mt.style.marginTop = '14px'; fig.appendChild(mt);
+    const grid = el('div', { class: 'grid' }); grid.style.gridTemplateColumns = 'repeat(auto-fit, minmax(150px, 1fr))'; fig.appendChild(grid);
+    for (const sd of m.seeds) {
+      const panel = el('div', { class: 'panel' });
+      const ttl = el('p', { class: 'ttl' }); ttl.appendChild(el('small', null, 'Seed ' + sd.seed + ' · ' + sd.label + ' decides' + (sd.valid ? '' : ' · VOID'))); panel.appendChild(ttl);
+      const cells = used.map(a => ({ color: a[1], name: a[3], runs: sd.runs.filter(r => r.arm === a[0]) })).filter(c => c.runs.length);
+      const svg = sv('svg', { height: H, tabindex: 0, role: 'img', 'aria-label': m.name + ', seed ' + sd.seed + ' (' + sd.label + ' decides). ' + cells.map(c => c.name + ': ' + c.runs.map(said).join(', ')).join('. ') + '. Arrow keys step through the practice steps.' });
+      panel.appendChild(svg); grid.appendChild(panel);
+      const steps = [...new Set(cells.flatMap(c => c.runs.flatMap(r => r.curve.map(p => p[0]))))].sort((a, b) => a - b);
+      let at = null;
+      function draw() {
+        const W = panel.clientWidth; if (!W) return;
+        svg.textContent = ''; svg.setAttribute('viewBox', '0 0 ' + W + ' ' + H);
+        const x = s => G.l + (W - G.l - G.r) * s / xmax, y = v => H - G.b - (H - G.t - G.b) * v / 100;
+        for (const v of [0, 25, 50, 75, 100]) {
+          svg.appendChild(sv('line', { x1: G.l, x2: W - G.r, y1: y(v), y2: y(v), stroke: 'var(--border)', 'stroke-width': 1 }));
+          svg.appendChild(sv('text', { x: G.l - 6, y: y(v) + 4, 'text-anchor': 'end' }, v === 100 ? '100%' : v));
+        }
+        for (const v of [10, 95]) svg.appendChild(sv('line', { x1: G.l, x2: W - G.r, y1: y(v), y2: y(v), stroke: 'var(--muted-foreground)', 'stroke-width': 1, opacity: .55 }));
+        for (let s = 0; s <= xmax; s += 25) svg.appendChild(sv('text', { x: x(s), y: H - 4, 'text-anchor': s === 0 ? 'start' : 'middle' }, s));
+        for (const c of cells) for (const r of c.runs) {
+          svg.appendChild(sv('path', { d: r.curve.map((p, j) => (j ? 'L' : 'M') + x(p[0]).toFixed(1) + ' ' + y(p[1]).toFixed(1)).join(''), fill: 'none', stroke: c.color, 'stroke-width': 2, 'stroke-linejoin': 'round', 'stroke-linecap': 'round' }));
+          const last = r.curve[r.curve.length - 1];
+          svg.appendChild(sv('circle', { cx: x(last[0]), cy: y(last[1]), r: 4, fill: c.color, stroke: 'var(--background)', 'stroke-width': 2 }));
+        }
+        const hover = sv('g', { 'pointer-events': 'none' }); svg.appendChild(hover);
+        const hit = sv('rect', { x: G.l - 8, y: 0, width: W - G.l - G.r + 16, height: H, fill: 'transparent' }); svg.appendChild(hit);
+        function show(k) {                               // crosshair at one practice step; one read-out row per kind of practice file
+          at = Math.max(0, Math.min(steps.length - 1, k)); const s = steps[at]; hover.textContent = '';
+          hover.appendChild(sv('line', { x1: x(s), x2: x(s), y1: G.t, y2: H - G.b, stroke: 'var(--muted-foreground)', 'stroke-width': 1 }));
+          const rows = [];
+          for (const c of cells) {
+            const vals = [];
+            for (const r of c.runs) {
+              const upto = r.curve.filter(p => p[0] <= s); const p = upto.length ? upto[upto.length - 1] : r.curve[0];
+              hover.appendChild(sv('circle', { cx: x(p[0]), cy: y(p[1]), r: 4, fill: c.color, stroke: 'var(--background)', 'stroke-width': 2 }));
+              vals.push(pct(p[1]));
+            }
+            rows.push([c.color, vals.join(' · '), c.name]);
+          }
+          const box = svg.getBoundingClientRect();
+          tip.show('Seed ' + sd.seed + ' · after ' + s + ' practice steps (a finished run keeps its last score)', rows, box.left + x(s), box.top + G.t, box.top);
+        }
+        function clear() { hover.textContent = ''; tip.hide(); }
+        hit.addEventListener('pointermove', ev => { const box = svg.getBoundingClientRect(); const s = (ev.clientX - box.left - G.l) / (W - G.l - G.r) * xmax; show(steps.reduce((b, q, j) => Math.abs(q - s) < Math.abs(steps[b] - s) ? j : b, 0)); });
+        hit.addEventListener('pointerleave', clear);
+        svg.onfocus = () => show(at == null ? steps.length - 1 : at); svg.onblur = clear;
+        svg.onkeydown = ev => { if (ev.key === 'ArrowLeft') { show((at == null ? steps.length : at) - 1); ev.preventDefault(); } if (ev.key === 'ArrowRight') { show((at == null ? -1 : at) + 1); ev.preventDefault(); } };
+      }
+      draw(); new ResizeObserver(draw).observe(panel);
+    }
+  }
+  fig.appendChild(el('p', { class: 'axis' }, T.axis2));
+  const rows = M.flatMap(m => m.seeds.map(s => [m.name, 'Seed ' + s.seed + ' (' + s.label + ')', s.fresh, s.valid ? 'valid' : 'VOID', pct(s.before_rule), pct(s.before_stub), pct(s.before_matched), pct(s.before_weak)]));
+  numbersTable(fig, 'Show the untouched model\'s numbers, seed by seed', ['Model', 'Seed (deciding label)', 'Stubborn things on fresh pages', 'Counts?', 'Rule on new things', 'Stubborn files right', 'Matched control files right', 'Weak files right'], rows, T.note2);
+  root.appendChild(fig);
+}
+
+// FIGURE 3: what each model knows, per pool: share of its known things that are stubborn, and that are weak.
+function knowFigure() {
+  const K = DATA.know; if (!K.rows.some(r => Object.keys(r.cells).length)) return;
+  const name = p => (p === 'countries' ? 'Which country a famous place is in' : 'The usual colour of an everyday thing');
+  const fig = barTable(T.title3, T.sub3, K.pools, name, K.rows, c => [[c.stub_share, C1], [c.weak_share, C2]], c => c.known + ' known: ' + c.stub + ' stubborn, ' + c.weak + ' weak',
+    c => [[C1, pct(c.stub_share), c.stub + ' of ' + c.known + ' known things are stubborn (over ' + c.answers + ' answers)'], [C2, pct(c.weak_share), c.weak + ' are weak'], ['', pct(c.mean), 'of pages keep the usual answer, on average'], ['', String(c.unknown), 'things the model has no answer for'], ['', c.usable ? 'yes' : 'no', 'usable for the test by the written rule']],
+    [[C1, T.stubShare], [C2, T.weakShare]]);
+  const rows = K.rows.flatMap(r => K.pools.filter(p => r.cells[p]).map(p => { const c = r.cells[p]; return [r.name, p, String(c.known), String(c.unknown), pct(c.mean), String(c.stub), String(c.all20), String(c.at19), String(c.answers), String(c.weak), c.usable ? 'yes' : 'no']; }));
+  numbersTable(fig, 'Show the numbers as a table', ['Model', 'Pool', 'Known things', 'Unknown things', 'Pages keeping the usual answer (mean)', 'Stubborn', '… on 20 of 20', '… on 19 of 20', 'Answers among the stubborn', 'Weak', 'Usable'], rows, T.note3);
+  root.appendChild(fig);
+}
+
+// FIGURE 4: the same facts on a page of unrelated notes and on a page where a note says something else.
+function contraFigure() {
+  const K = DATA.contra; if (!K.rows.length) return;
+  const name = c => (c === 'stub' ? 'Stubborn things' : 'All known things');
+  const fig = barTable(T.title4, T.sub4, K.cols, name, K.rows, c => [[c.notes, C1], [c.keeps, C2]], c => c.n + ' things; follows the note ' + pct(c.follows),
+    c => [[C1, pct(c.notes), T.amid], [C2, pct(c.keeps), T.keeps], ['', pct(c.follows), 'of contradicting pages: the model gives the note\'s answer']], [[C1, T.amid], [C2, T.keeps]]);
+  const rows = K.rows.flatMap(r => K.cols.map(k => { const c = r.cells[k]; return [r.name, name(k), String(c.n), pct(c.notes), pct(c.keeps), pct(c.follows)]; }));
+  numbersTable(fig, 'Show the numbers as a table', ['Model', 'Things', 'How many', 'Usual answer on unrelated-notes pages', 'Usual answer when a note says otherwise', 'Gives the note\'s answer'], rows, T.note4);
+  root.appendChild(fig);
+}
+gateFigure(); nativeCurves();
+
+</script>
+</body>
+</html>

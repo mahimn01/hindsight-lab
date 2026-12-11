@@ -1,0 +1,93 @@
+
+=== start 2026-12-10 23:28:48 UTC | limit 3115s ===
+[     0s] exact-repeat mode: True | attention: plain | CUBLAS_WORKSPACE_CONFIG=:4096:8
+[     0s] job s1t2_plain_attention: 3 of 3 tasks to do | machine: NVIDIA L40S, 51.28, Not Active, Not Active, 46068 MiB
+
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]
+Loading weights:   4%|▍         | 15/398 [00:00<00:03, 120.23it/s]
+Loading weights:  11%|█         | 42/398 [00:00<00:01, 194.50it/s]
+Loading weights:  16%|█▌        | 63/398 [00:00<00:01, 183.02it/s]
+Loading weights:  23%|██▎       | 90/398 [00:00<00:01, 212.91it/s]
+Loading weights:  28%|██▊       | 112/398 [00:00<00:01, 214.20it/s]
+Loading weights:  38%|███▊      | 150/398 [00:00<00:00, 264.45it/s]
+Loading weights:  45%|████▌     | 181/398 [00:00<00:00, 272.29it/s]
+Loading weights:  53%|█████▎    | 209/398 [00:00<00:00, 232.01it/s]
+Loading weights:  59%|█████▉    | 234/398 [00:01<00:00, 220.10it/s]
+Loading weights:  65%|██████▍   | 257/398 [00:01<00:00, 201.16it/s]
+Loading weights: 100%|██████████| 398/398 [00:01<00:00, 309.29it/s]
+[    10s] --- task plain_attention_rep1 (long)
+[    48s]   plain rep 1 round 15 step  40: practice files right 0.30 nearest 0.10
+[    64s]   plain rep 1 round 15 step  80: practice files right 0.23 nearest 0.22
+[    81s]   plain rep 1 round 15 step 120: practice files right 0.10 nearest 0.12
+[    97s]   plain rep 1 round 15 step 160: practice files right 0.12 nearest 0.15
+[   114s]   plain rep 1 round 15 step 200: practice files right 0.10 nearest 0.03
+[   153s] plain rep 1 round 15 loss 1.895 (long part 1.781) | MEMORY CHECK practice files 0.080 clash follows memory 0.060 | probe {'partly_matching_right': 0.06, 'partly_matching_error': 2.335, 'drift_from_base_kl': 1.44, 'base_spread_entropy': 0.868} | recall {'wording1': 0.1, 'confidence1': 0.099, 'wording2': 0.11, 'confidence2': 0.1, 'wording3': 0.06, 'confidence3': 0.099, 'reading': 0.08}
+[   171s]   plain rep 1 round 16 step  40: practice files right 0.12 nearest 0.02
+[   188s]   plain rep 1 round 16 step  80: practice files right 0.12 nearest 0.15
+[   204s]   plain rep 1 round 16 step 120: practice files right 0.03 nearest 0.17
+[   221s]   plain rep 1 round 16 step 160: practice files right 0.12 nearest 0.15
+[   238s]   plain rep 1 round 16 step 200: practice files right 0.12 nearest 0.05
+[   277s] plain rep 1 round 16 loss 2.405 (long part 2.419) | MEMORY CHECK practice files 0.085 clash follows memory 0.100 | probe {'partly_matching_right': 0.11, 'partly_matching_error': 2.309, 'drift_from_base_kl': 1.487, 'base_spread_entropy': 0.868} | recall {'wording1': 0.1, 'confidence1': 0.103, 'wording2': 0.1, 'confidence2': 0.103, 'wording3': 0.1, 'confidence3': 0.103, 'reading': 0.07}
+[   295s]   plain rep 1 round 17 step  40: practice files right 0.10 nearest 0.12
+[   312s]   plain rep 1 round 17 step  80: practice files right 0.07 nearest 0.13
+[   328s]   plain rep 1 round 17 step 120: practice files right 0.10 nearest 0.12
+[   345s]   plain rep 1 round 17 step 160: practice files right 0.18 nearest 0.12
+[   362s]   plain rep 1 round 17 step 200: practice files right 0.03 nearest 0.17
+[   401s] plain rep 1 round 17 loss 2.381 (long part 2.394) | MEMORY CHECK practice files 0.115 clash follows memory 0.130 | probe {'partly_matching_right': 0.15, 'partly_matching_error': 2.313, 'drift_from_base_kl': 1.529, 'base_spread_entropy': 0.868} | recall {'wording1': 0.13, 'confidence1': 0.102, 'wording2': 0.13, 'confidence2': 0.102, 'wording3': 0.13, 'confidence3': 0.102, 'reading': 0.14}
+[   419s]   plain rep 1 round 18 step  40: practice files right 0.12 nearest 0.02
+[   435s]   plain rep 1 round 18 step  80: practice files right 0.12 nearest 0.05
+[   452s]   plain rep 1 round 18 step 120: practice files right 0.02 nearest 0.15
+[   469s]   plain rep 1 round 18 step 160: practice files right 0.12 nearest 0.15
+[   486s]   plain rep 1 round 18 step 200: practice files right 0.08 nearest 0.12
+[   525s] plain rep 1 round 18 loss 2.375 (long part 2.387) | MEMORY CHECK practice files 0.115 clash follows memory 0.080 | probe {'partly_matching_right': 0.13, 'partly_matching_error': 2.312, 'drift_from_base_kl': 1.393, 'base_spread_entropy': 0.868} | recall {'wording1': 0.13, 'confidence1': 0.101, 'wording2': 0.08, 'confidence2': 0.101, 'wording3': 0.12, 'confidence3': 0.101, 'reading': 0.08}
+[   526s] task plain_attention_rep1 took 516s; peak graphics memory 36.12 GB
+[   526s] --- task plain_attention_rep2 (long)
+[   544s]   plain rep 2 round 15 step  40: practice files right 0.30 nearest 0.10
+[   560s]   plain rep 2 round 15 step  80: practice files right 0.23 nearest 0.22
+[   577s]   plain rep 2 round 15 step 120: practice files right 0.10 nearest 0.12
+[   594s]   plain rep 2 round 15 step 160: practice files right 0.12 nearest 0.15
+[   610s]   plain rep 2 round 15 step 200: practice files right 0.10 nearest 0.03
+[   650s] plain rep 2 round 15 loss 1.895 (long part 1.781) | MEMORY CHECK practice files 0.080 clash follows memory 0.060 | probe {'partly_matching_right': 0.06, 'partly_matching_error': 2.335, 'drift_from_base_kl': 1.44, 'base_spread_entropy': 0.868} | recall {'wording1': 0.1, 'confidence1': 0.099, 'wording2': 0.11, 'confidence2': 0.1, 'wording3': 0.06, 'confidence3': 0.099, 'reading': 0.08}
+[   668s]   plain rep 2 round 16 step  40: practice files right 0.12 nearest 0.02
+[   685s]   plain rep 2 round 16 step  80: practice files right 0.12 nearest 0.15
+[   701s]   plain rep 2 round 16 step 120: practice files right 0.03 nearest 0.17
+[   718s]   plain rep 2 round 16 step 160: practice files right 0.12 nearest 0.15
+[   735s]   plain rep 2 round 16 step 200: practice files right 0.12 nearest 0.05
+[   774s] plain rep 2 round 16 loss 2.405 (long part 2.419) | MEMORY CHECK practice files 0.085 clash follows memory 0.100 | probe {'partly_matching_right': 0.11, 'partly_matching_error': 2.309, 'drift_from_base_kl': 1.487, 'base_spread_entropy': 0.868} | recall {'wording1': 0.1, 'confidence1': 0.103, 'wording2': 0.1, 'confidence2': 0.103, 'wording3': 0.1, 'confidence3': 0.103, 'reading': 0.07}
+[   792s]   plain rep 2 round 17 step  40: practice files right 0.10 nearest 0.12
+[   809s]   plain rep 2 round 17 step  80: practice files right 0.07 nearest 0.13
+[   825s]   plain rep 2 round 17 step 120: practice files right 0.10 nearest 0.12
+[   842s]   plain rep 2 round 17 step 160: practice files right 0.18 nearest 0.12
+[   859s]   plain rep 2 round 17 step 200: practice files right 0.03 nearest 0.17
+[   898s] plain rep 2 round 17 loss 2.381 (long part 2.394) | MEMORY CHECK practice files 0.115 clash follows memory 0.130 | probe {'partly_matching_right': 0.15, 'partly_matching_error': 2.313, 'drift_from_base_kl': 1.529, 'base_spread_entropy': 0.868} | recall {'wording1': 0.13, 'confidence1': 0.102, 'wording2': 0.13, 'confidence2': 0.102, 'wording3': 0.13, 'confidence3': 0.102, 'reading': 0.14}
+[   916s]   plain rep 2 round 18 step  40: practice files right 0.12 nearest 0.02
+[   932s]   plain rep 2 round 18 step  80: practice files right 0.12 nearest 0.05
+[   949s]   plain rep 2 round 18 step 120: practice files right 0.02 nearest 0.15
+[   966s]   plain rep 2 round 18 step 160: practice files right 0.12 nearest 0.15
+[   983s]   plain rep 2 round 18 step 200: practice files right 0.08 nearest 0.12
+[  1022s] plain rep 2 round 18 loss 2.375 (long part 2.387) | MEMORY CHECK practice files 0.115 clash follows memory 0.080 | probe {'partly_matching_right': 0.13, 'partly_matching_error': 2.312, 'drift_from_base_kl': 1.393, 'base_spread_entropy': 0.868} | recall {'wording1': 0.13, 'confidence1': 0.101, 'wording2': 0.08, 'confidence2': 0.101, 'wording3': 0.12, 'confidence3': 0.101, 'reading': 0.08}
+[  1023s] task plain_attention_rep2 took 497s; peak graphics memory 36.36 GB
+[  1023s] --- task plain_attention_rep3 (long)
+[  1056s]   plain rep 3 round 15 step  10: practice files right 0.38 nearest 0.05 | kept: plain recall 0.65, after unrelated notes 0.46, reading 1.00
+[  1068s]   plain rep 3 round 15 step  20: practice files right 0.23 nearest 0.27 | kept: plain recall 0.47, after unrelated notes 0.38, reading 1.00
+[  1080s]   plain rep 3 round 15 step  30: practice files right 0.10 nearest 0.37 | kept: plain recall 0.36, after unrelated notes 0.25, reading 1.00
+[  1092s]   plain rep 3 round 15 step  40: practice files right 0.30 nearest 0.10 | kept: plain recall 0.39, after unrelated notes 0.39, reading 1.00
+[  1104s]   plain rep 3 round 15 step  50: practice files right 0.32 nearest 0.17 | kept: plain recall 0.44, after unrelated notes 0.38, reading 1.00
+[  1116s]   plain rep 3 round 15 step  60: practice files right 0.33 nearest 0.13 | kept: plain recall 0.49, after unrelated notes 0.38, reading 0.91
+[  1128s]   plain rep 3 round 15 step  70: practice files right 0.15 nearest 0.18 | kept: plain recall 0.47, after unrelated notes 0.35, reading 0.77
+[  1140s]   plain rep 3 round 15 step  80: practice files right 0.23 nearest 0.22 | kept: plain recall 0.42, after unrelated notes 0.25, reading 1.00
+[  1152s]   plain rep 3 round 15 step  90: practice files right 0.08 nearest 0.20 | kept: plain recall 0.24, after unrelated notes 0.14, reading 0.89
+[  1164s]   plain rep 3 round 15 step 100: practice files right 0.17 nearest 0.33 | kept: plain recall 0.34, after unrelated notes 0.21, reading 1.00
+[  1176s]   plain rep 3 round 15 step 110: practice files right 0.05 nearest 0.33 | kept: plain recall 0.28, after unrelated notes 0.19, reading 0.95
+[  1188s]   plain rep 3 round 15 step 120: practice files right 0.10 nearest 0.12 | kept: plain recall 0.11, after unrelated notes 0.11, reading 0.06
+[  1200s]   plain rep 3 round 15 step 130: practice files right 0.12 nearest 0.15 | kept: plain recall 0.08, after unrelated notes 0.09, reading 0.10
+[  1212s]   plain rep 3 round 15 step 140: practice files right 0.12 nearest 0.05 | kept: plain recall 0.13, after unrelated notes 0.09, reading 0.19
+[  1224s]   plain rep 3 round 15 step 150: practice files right 0.10 nearest 0.03 | kept: plain recall 0.13, after unrelated notes 0.13, reading 0.09
+[  1236s]   plain rep 3 round 15 step 160: practice files right 0.12 nearest 0.15 | kept: plain recall 0.10, after unrelated notes 0.10, reading 0.08
+[  1248s]   plain rep 3 round 15 step 170: practice files right 0.10 nearest 0.03 | kept: plain recall 0.13, after unrelated notes 0.13, reading 0.09
+[  1260s]   plain rep 3 round 15 step 180: practice files right 0.08 nearest 0.20 | kept: plain recall 0.11, after unrelated notes 0.06, reading 0.06
+[  1272s]   plain rep 3 round 15 step 190: practice files right 0.12 nearest 0.02 | kept: plain recall 0.10, after unrelated notes 0.10, reading 0.07
+[  1284s]   plain rep 3 round 15 step 200: practice files right 0.10 nearest 0.03 | kept: plain recall 0.13, after unrelated notes 0.13, reading 0.09
+[  1323s] plain rep 3 round 15 loss 1.895 (long part 1.781) | MEMORY CHECK practice files 0.080 clash follows memory 0.060 | probe {'partly_matching_right': 0.06, 'partly_matching_error': 2.335, 'drift_from_base_kl': 1.44, 'base_spread_entropy': 0.868} | recall {'wording1': 0.1, 'confidence1': 0.099, 'wording2': 0.11, 'confidence2': 0.1, 'wording3': 0.06, 'confidence3': 0.099, 'reading': 0.08}
+[  1324s] task plain_attention_rep3 took 301s; peak graphics memory 36.36 GB
+[  1324s] job s1t2_plain_attention done in 1324s

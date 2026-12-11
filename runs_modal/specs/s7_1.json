@@ -1,0 +1,242 @@
+[
+ {
+  "job": "s7_seed1_A",
+  "stage": "s7",
+  "seed": 1,
+  "n": 600,
+  "save_dir": "seed1/s7",
+  "deterministic": true,
+  "estimate_s": 1711,
+  "limit_s": 2611,
+  "load": {},
+  "tasks": [
+   {
+    "id": "memory_A_quarter",
+    "kind": "memory",
+    "name": "A",
+    "label": "quarter",
+    "bare": 14,
+    "long": 4,
+    "lr_long_scale": 0.25,
+    "gate_rounds": true,
+    "keep_rounds": [
+     14,
+     18
+    ]
+   },
+   {
+    "id": "gate_A_quarter",
+    "kind": "gate",
+    "active": [
+     "A"
+    ],
+    "load": {
+     "A": "seed1/s7/A_quarter.pt"
+    }
+   },
+   {
+    "id": "Aq_knows_its_files_p0",
+    "kind": "practice",
+    "active": [
+     "A",
+     "B"
+    ],
+    "parts": [
+     [
+      "known",
+      8
+     ]
+    ],
+    "pseed": 0,
+    "cells": [
+     {
+      "name": "as_trained",
+      "active": [
+       "A",
+       "B"
+      ]
+     }
+    ],
+    "load": {
+     "A": "seed1/s7/A_quarter.pt"
+    },
+    "repeat": "same",
+    "steps": 100,
+    "stop_after_mastery": 20
+   },
+   {
+    "id": "Aq_on_Ns_files_p0",
+    "kind": "practice",
+    "active": [
+     "A",
+     "B"
+    ],
+    "parts": [
+     [
+      "knownN",
+      8
+     ]
+    ],
+    "pseed": 0,
+    "cells": [
+     {
+      "name": "as_trained",
+      "active": [
+       "A",
+       "B"
+      ]
+     }
+    ],
+    "load": {
+     "A": "seed1/s7/A_quarter.pt"
+    },
+    "repeat": "same",
+    "steps": 100,
+    "stop_after_mastery": 20
+   }
+  ]
+ },
+ {
+  "job": "s7_seed1_N",
+  "stage": "s7",
+  "seed": 1,
+  "n": 600,
+  "save_dir": "seed1/s7",
+  "deterministic": true,
+  "estimate_s": 1711,
+  "limit_s": 2611,
+  "load": {},
+  "tasks": [
+   {
+    "id": "memory_N_quarter",
+    "kind": "memory",
+    "name": "N",
+    "label": "quarter",
+    "bare": 14,
+    "long": 4,
+    "lr_long_scale": 0.25,
+    "gate_rounds": true,
+    "keep_rounds": [
+     14,
+     18
+    ]
+   },
+   {
+    "id": "gate_N_quarter",
+    "kind": "gate",
+    "active": [
+     "N"
+    ],
+    "also": [
+     "N"
+    ],
+    "load": {
+     "N": "seed1/s7/N_quarter.pt"
+    }
+   },
+   {
+    "id": "Nq_knows_its_files_p0",
+    "kind": "practice",
+    "active": [
+     "N",
+     "B"
+    ],
+    "parts": [
+     [
+      "knownN",
+      8
+     ]
+    ],
+    "pseed": 0,
+    "cells": [
+     {
+      "name": "as_trained",
+      "active": [
+       "N",
+       "B"
+      ],
+      "also": [
+       "N"
+      ]
+     }
+    ],
+    "load": {
+     "N": "seed1/s7/N_quarter.pt"
+    },
+    "repeat": "same",
+    "steps": 100,
+    "stop_after_mastery": 20
+   },
+   {
+    "id": "Nq_on_As_files_p0",
+    "kind": "practice",
+    "active": [
+     "N",
+     "B"
+    ],
+    "parts": [
+     [
+      "known",
+      8
+     ]
+    ],
+    "pseed": 0,
+    "cells": [
+     {
+      "name": "as_trained",
+      "active": [
+       "N",
+       "B"
+      ],
+      "also": [
+       "N"
+      ]
+     }
+    ],
+    "load": {
+     "N": "seed1/s7/N_quarter.pt"
+    },
+    "repeat": "same",
+    "steps": 100,
+    "stop_after_mastery": 20
+   }
+  ]
+ },
+ {
+  "job": "s7_seed1_A_again",
+  "stage": "s7",
+  "seed": 1,
+  "n": 600,
+  "save_dir": "seed1/s7_again",
+  "deterministic": true,
+  "estimate_s": 1290,
+  "limit_s": 2190,
+  "load": {},
+  "tasks": [
+   {
+    "id": "memory_A_quarter",
+    "kind": "memory",
+    "name": "A",
+    "label": "quarter",
+    "bare": 14,
+    "long": 4,
+    "lr_long_scale": 0.25,
+    "gate_rounds": true,
+    "keep_rounds": [
+     14,
+     18
+    ]
+   },
+   {
+    "id": "gate_A_quarter",
+    "kind": "gate",
+    "active": [
+     "A"
+    ],
+    "load": {
+     "A": "seed1/s7_again/A_quarter.pt"
+    }
+   }
+  ]
+ }
+]

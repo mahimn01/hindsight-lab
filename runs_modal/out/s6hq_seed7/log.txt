@@ -1,0 +1,48 @@
+[     0s] exact-repeat mode: True | attention: default | memorising precision: half | CUBLAS_WORKSPACE_CONFIG=:4096:8
+[     0s] job s6hq_seed7: 5 of 5 tasks to do | machine: NVIDIA L40S, 56.58, Not Active, Not Active, 46068 MiB
+[    11s] --- task long_rounds_not_practice_quarter (long)
+[    42s]   not_practice rep 1 round 15 step  40: practice files right 0.52 nearest 0.22
+[    57s]   not_practice rep 1 round 15 step  80: practice files right 0.72 nearest 0.17
+[    71s]   not_practice rep 1 round 15 step 120: practice files right 0.72 nearest 0.15
+[    86s]   not_practice rep 1 round 15 step 160: practice files right 0.70 nearest 0.17
+[   100s]   not_practice rep 1 round 15 step 200: practice files right 0.48 nearest 0.32
+[   131s] not_practice rep 1 round 15 loss 0.083 (long part 0.094) | MEMORY CHECK practice files 0.370 clash follows memory 0.340 | probe {'partly_matching_right': 0.37, 'partly_matching_error': 4.699, 'drift_from_base_kl': 4.946, 'base_spread_entropy': 0.874} | recall {'wording1': 1.0, 'confidence1': 0.997, 'wording2': 1.0, 'confidence2': 0.997, 'wording3': 1.0, 'confidence3': 0.967, 'reading': 1.0}
+[   147s]   not_practice rep 1 round 16 step  40: practice files right 0.42 nearest 0.37
+[   161s]   not_practice rep 1 round 16 step  80: practice files right 0.43 nearest 0.37
+[   176s]   not_practice rep 1 round 16 step 120: practice files right 0.43 nearest 0.35
+[   190s]   not_practice rep 1 round 16 step 160: practice files right 0.43 nearest 0.33
+[   205s]   not_practice rep 1 round 16 step 200: practice files right 0.40 nearest 0.40
+[   235s] not_practice rep 1 round 16 loss 0.002 (long part 0.001) | MEMORY CHECK practice files 0.415 clash follows memory 0.400 | probe {'partly_matching_right': 0.4, 'partly_matching_error': 4.467, 'drift_from_base_kl': 5.417, 'base_spread_entropy': 0.874} | recall {'wording1': 1.0, 'confidence1': 0.998, 'wording2': 1.0, 'confidence2': 0.998, 'wording3': 1.0, 'confidence3': 0.978, 'reading': 1.0}
+[   251s]   not_practice rep 1 round 17 step  40: practice files right 0.43 nearest 0.38
+[   266s]   not_practice rep 1 round 17 step  80: practice files right 0.43 nearest 0.38
+[   280s]   not_practice rep 1 round 17 step 120: practice files right 0.45 nearest 0.37
+[   294s]   not_practice rep 1 round 17 step 160: practice files right 0.45 nearest 0.37
+[   309s]   not_practice rep 1 round 17 step 200: practice files right 0.43 nearest 0.38
+[   339s] not_practice rep 1 round 17 loss 0.000 (long part 0.000) | MEMORY CHECK practice files 0.425 clash follows memory 0.420 | probe {'partly_matching_right': 0.42, 'partly_matching_error': 4.528, 'drift_from_base_kl': 5.643, 'base_spread_entropy': 0.874} | recall {'wording1': 1.0, 'confidence1': 0.999, 'wording2': 1.0, 'confidence2': 0.999, 'wording3': 1.0, 'confidence3': 0.982, 'reading': 1.0}
+[   356s]   not_practice rep 1 round 18 step  40: practice files right 0.43 nearest 0.38
+[   371s]   not_practice rep 1 round 18 step  80: practice files right 0.43 nearest 0.38
+[   385s]   not_practice rep 1 round 18 step 120: practice files right 0.47 nearest 0.35
+[   400s]   not_practice rep 1 round 18 step 160: practice files right 0.43 nearest 0.38
+[   414s]   not_practice rep 1 round 18 step 200: practice files right 0.43 nearest 0.38
+[   444s] not_practice rep 1 round 18 loss 0.000 (long part 0.000) | MEMORY CHECK practice files 0.425 clash follows memory 0.420 | probe {'partly_matching_right': 0.41, 'partly_matching_error': 4.565, 'drift_from_base_kl': 5.798, 'base_spread_entropy': 0.874} | recall {'wording1': 1.0, 'confidence1': 0.999, 'wording2': 1.0, 'confidence2': 0.999, 'wording3': 1.0, 'confidence3': 0.985, 'reading': 1.0}
+[   447s] task long_rounds_not_practice_quarter took 436s; peak graphics memory 32.61 GB
+[   447s] --- task gate_after18 (gate)
+[   464s] gate ['A']: memory A's facts about creatures outside the practice files: asked plainly 1.00, after unrelated notes 1.00
+[   468s] gate ['A']: practice files 0.425 clash follows memory 0.420 | recall {'wording1': 1.0, 'confidence1': 0.999, 'wording2': 1.0, 'confidence2': 0.999, 'wording3': 1.0, 'confidence3': 0.985} | reading 1.0
+[   468s] task gate_after18 took 21s; peak graphics memory 18.48 GB
+[   468s] --- task habit_knows_its_files_p0 (practice)
+[   625s] habit_knows_its_files_p0: first step at 95% = None; end on new files 0.097 after 100 steps; practice error first steps [2.1, 2.21, 1.73, 1.65, 2.59, 0.49, 0.35, 0.04] | mean of last 10 by part [0.002] | size 3.570
+[   625s] habit_knows_its_files_p0 curve: {2: 0.07, 4: 0.09, 6: 0.09, 8: 0.07, 10: 0.09, 12: 0.09, 14: 0.08, 16: 0.08, 18: 0.09, 20: 0.1, 22: 0.09, 24: 0.09, 26: 0.09, 28: 0.09, 30: 0.11, 32: 0.11, 34: 0.11, 36: 0.11, 38: 0.11, 40: 0.11, 42: 0.11, 48: 0.11, 54: 0.1, 60: 0.1, 66: 0.1, 72: 0.1, 78: 0.09, 84: 0.09, 90: 0.09, 96: 0.09, 100: 0.1}
+[   646s]    habit_knows_its_files_p0 | as_trained ['A', 'B']: new files 0.093 | bare recall 1.00 | recall after notes 1.00 | clash: memory 1.00 notes 0.00 | reading 0.13
+[   646s] task habit_knows_its_files_p0 took 178s; peak graphics memory 33.74 GB
+[   646s] --- task habit_knows_its_files_p1 (practice)
+[   802s] habit_knows_its_files_p1: first step at 95% = None; end on new files 0.103 after 100 steps; practice error first steps [6.53, 3.86, 1.16, 1.95, 0.17, 0.7, 0.23, 0.08] | mean of last 10 by part [0.002] | size 3.592
+[   802s] habit_knows_its_files_p1 curve: {2: 0.06, 4: 0.11, 6: 0.08, 8: 0.07, 10: 0.07, 12: 0.08, 14: 0.08, 16: 0.1, 18: 0.09, 20: 0.09, 22: 0.09, 24: 0.1, 26: 0.1, 28: 0.09, 30: 0.09, 32: 0.09, 34: 0.09, 36: 0.09, 38: 0.09, 40: 0.09, 42: 0.09, 48: 0.1, 54: 0.1, 60: 0.1, 66: 0.1, 72: 0.13, 78: 0.12, 84: 0.12, 90: 0.12, 96: 0.11, 100: 0.1}
+[   824s]    habit_knows_its_files_p1 | as_trained ['A', 'B']: new files 0.107 | bare recall 1.00 | recall after notes 1.00 | clash: memory 1.00 notes 0.00 | reading 0.09
+[   824s] task habit_knows_its_files_p1 took 177s; peak graphics memory 33.49 GB
+[   824s] --- task habit_on_Ns_files_p0 (practice)
+[   892s] habit_on_Ns_files_p0: first step at 95% = 18; end on new files 1.000 after 38 steps; practice error first steps [6.11, 9.7, 3.26, 4.92, 6.97, 2.82, 3.19, 4.41] | mean of last 10 by part [0.004] | size 3.563
+[   892s] habit_on_Ns_files_p0 curve: {2: 0.07, 4: 0.08, 6: 0.15, 8: 0.2, 10: 0.27, 12: 0.38, 14: 0.64, 16: 0.89, 18: 0.96, 24: 0.99, 30: 1.0, 36: 1.0}
+[   913s]    habit_on_Ns_files_p0 | as_trained ['A', 'B']: new files 1.000 | bare recall 0.99 | recall after notes 0.39 | clash: memory 0.00 notes 1.00 | reading 1.00
+[   913s] task habit_on_Ns_files_p0 took 90s; peak graphics memory 33.49 GB
+[   913s] job s6hq_seed7 done in 913s

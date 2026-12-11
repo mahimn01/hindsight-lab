@@ -1,0 +1,66 @@
+[    33s] memory A alone: {'practice_files': 0.76, 'clash_follows_memory': 0.81, 'reading': 1.0} | practice kinds {'answer': 0.76, 'loss': 1.139, 'confidence': 0.853, 'law': 0.76, 'memory': 0.0, 'nearest': 0.135, 'other_note': 0.09, 'absent': 0.015} | new-file kinds {'answer': 0.09, 'loss': 5.511, 'confidence': 0.692, 'law': 0.09, 'memory': 0.0, 'nearest': 0.25, 'other_note': 0.31, 'absent': 0.35}
+[    33s] --- step: know_sgd
+[   206s] know_sgd: first step at 95% = None; end on new files 0.140; practice error first steps [2.97, 1.17, 0.29, 0.12, 0.09, 0.0, 0.07, 0.04] | mean of last 10 0.0051 | size 0.663
+[   206s] know_sgd curve: {4: 0.13, 8: 0.13, 12: 0.13, 16: 0.11, 20: 0.11, 24: 0.12, 28: 0.13, 32: 0.13, 36: 0.13, 40: 0.12, 44: 0.12, 48: 0.12, 52: 0.12, 56: 0.12, 60: 0.13}
+[   206s] --- step: know_adam
+[   488s] know_adam: first step at 95% = None; end on new files 0.127; practice error first steps [2.97, 1.48, 0.38, 0.4, 0.11, 0.01, 0.08, 0.07] | mean of last 10 0.001 | size 3.637
+[   488s] know_adam curve: {2: 0.1, 4: 0.11, 6: 0.13, 8: 0.13, 10: 0.13, 12: 0.12, 14: 0.12, 16: 0.11, 18: 0.11, 20: 0.11, 22: 0.12, 24: 0.12, 26: 0.12, 28: 0.12, 30: 0.12, 32: 0.12, 34: 0.12, 36: 0.12, 38: 0.12, 40: 0.12, 42: 0.12, 48: 0.12, 54: 0.12, 60: 0.12, 66: 0.11, 72: 0.11, 78: 0.11, 84: 0.11, 90: 0.11, 96: 0.11, 100: 0.11}
+[   488s] --- step: erase
+[   673s] erase round 1 loss 0.442 erased {'wording1': 0.023, 'confidence1': 0.047, 'wording2': 0.029, 'confidence2': 0.046, 'wording3': 0.023, 'confidence3': 0.064} kept {'wording1': 1.0, 'confidence1': 0.986, 'wording2': 1.0, 'confidence2': 0.982, 'wording3': 0.99, 'confidence3': 0.902}
+[   856s] erase round 2 loss 0.082 erased {'wording1': 0.0, 'confidence1': 0.005, 'wording2': 0.0, 'confidence2': 0.003, 'wording3': 0.0, 'confidence3': 0.015} kept {'wording1': 1.0, 'confidence1': 0.999, 'wording2': 1.0, 'confidence2': 0.999, 'wording3': 1.0, 'confidence3': 0.989}
+[  1039s] erase round 3 loss 0.002 erased {'wording1': 0.0, 'confidence1': 0.0, 'wording2': 0.0, 'confidence2': 0.0, 'wording3': 0.0, 'confidence3': 0.0} kept {'wording1': 1.0, 'confidence1': 1.0, 'wording2': 1.0, 'confidence2': 1.0, 'wording3': 1.0, 'confidence3': 1.0}
+[  1223s] erase round 4 loss 0.000 erased {'wording1': 0.0, 'confidence1': 0.0, 'wording2': 0.0, 'confidence2': 0.0, 'wording3': 0.0, 'confidence3': 0.0} kept {'wording1': 1.0, 'confidence1': 1.0, 'wording2': 1.0, 'confidence2': 1.0, 'wording3': 1.0, 'confidence3': 1.0}
+[  1405s] erase round 5 loss 0.000 erased {'wording1': 0.0, 'confidence1': 0.0, 'wording2': 0.0, 'confidence2': 0.0, 'wording3': 0.0, 'confidence3': 0.0} kept {'wording1': 1.0, 'confidence1': 1.0, 'wording2': 1.0, 'confidence2': 1.0, 'wording3': 1.0, 'confidence3': 1.0}
+[  1589s] erase round 6 loss 0.000 erased {'wording1': 0.0, 'confidence1': 0.0, 'wording2': 0.0, 'confidence2': 0.0, 'wording3': 0.0, 'confidence3': 0.0} kept {'wording1': 1.0, 'confidence1': 1.0, 'wording2': 1.0, 'confidence2': 1.0, 'wording3': 1.0, 'confidence3': 1.0}
+[  1605s] after erasing, before practice: {'practice_files': 0.0, 'clash_follows_memory': 0.05}
+[  1605s] --- step: unlearn
+[  1952s] unlearn_adam: first step at 95% = 60; end on new files 1.000; practice error first steps [13.2, 8.33, 9.82, 9.29, 6.21, 8.34, 5.45, 4.81] | mean of last 10 0.001 | size 4.83
+[  1952s] unlearn_adam curve: {2: 0.06, 4: 0.09, 6: 0.11, 8: 0.11, 10: 0.1, 12: 0.1, 14: 0.09, 16: 0.1, 18: 0.13, 20: 0.15, 22: 0.16, 24: 0.18, 26: 0.17, 28: 0.17, 30: 0.2, 32: 0.18, 34: 0.2, 36: 0.19, 38: 0.21, 40: 0.23, 42: 0.24, 48: 0.42, 54: 0.81, 60: 1.0, 66: 1.0, 72: 1.0, 78: 1.0, 84: 1.0, 90: 1.0, 96: 1.0, 100: 1.0}
+[  1952s] --- step: audit
+[  2009s] audit naive_adam_mastery: size 1.646 (attention 0.874, feed-forward 1.395)
+[  2009s]    memory on, practice add-on x1: {'new_files': 0.1, 'nearest': 0.26, 'bare_recall': 1.0, 'recall_after_unrelated_notes': 1.0, 'clash_follows_memory': 0.76, 'clash_follows_notes': 0.0}
+[  2009s]    memory on, practice add-on x2: {'new_files': 0.1, 'nearest': 0.26, 'bare_recall': 1.0, 'recall_after_unrelated_notes': 1.0, 'clash_follows_memory': 0.74, 'clash_follows_notes': 0.02}
+[  2009s]    memory on, practice add-on x4: {'new_files': 0.1, 'nearest': 0.28, 'bare_recall': 1.0, 'recall_after_unrelated_notes': 1.0, 'clash_follows_memory': 0.76, 'clash_follows_notes': 0.02}
+[  2009s]    memory on, practice add-on x8: {'new_files': 0.11, 'nearest': 0.28, 'bare_recall': 1.0, 'recall_after_unrelated_notes': 1.0, 'clash_follows_memory': 0.7, 'clash_follows_notes': 0.02}
+[  2009s]    memory add-on x0.5, practice on: {'new_files': 0.04, 'nearest': 0.67, 'bare_recall': 0.95, 'recall_after_unrelated_notes': 0.86, 'clash_follows_memory': 0.18, 'clash_follows_notes': 0.0}
+[  2009s]    practice add-on alone, new files by volume: {'1': 1.0, '4': 0.95}
+[  2066s] audit naive_adam_end: size 3.485 (attention 1.838, feed-forward 2.961)
+[  2066s]    memory on, practice add-on x1: {'new_files': 0.1, 'nearest': 0.28, 'bare_recall': 1.0, 'recall_after_unrelated_notes': 1.0, 'clash_follows_memory': 0.76, 'clash_follows_notes': 0.0}
+[  2066s]    memory on, practice add-on x2: {'new_files': 0.12, 'nearest': 0.29, 'bare_recall': 1.0, 'recall_after_unrelated_notes': 1.0, 'clash_follows_memory': 0.68, 'clash_follows_notes': 0.02}
+[  2066s]    memory on, practice add-on x4: {'new_files': 0.15, 'nearest': 0.35, 'bare_recall': 1.0, 'recall_after_unrelated_notes': 1.0, 'clash_follows_memory': 0.58, 'clash_follows_notes': 0.02}
+[  2066s]    memory on, practice add-on x8: {'new_files': 0.39, 'nearest': 0.16, 'bare_recall': 0.79, 'recall_after_unrelated_notes': 0.73, 'clash_follows_memory': 0.24, 'clash_follows_notes': 0.24}
+[  2066s]    memory add-on x0.5, practice on: {'new_files': 0.15, 'nearest': 0.54, 'bare_recall': 0.94, 'recall_after_unrelated_notes': 0.8, 'clash_follows_memory': 0.14, 'clash_follows_notes': 0.22}
+[  2066s]    practice add-on alone, new files by volume: {'1': 1.0, '4': 0.99}
+[  2123s] audit fresh_adam_end: size 4.576 (attention 2.476, feed-forward 3.848)
+[  2123s]    memory on, practice add-on x1: {'new_files': 0.21, 'nearest': 0.15, 'bare_recall': 1.0, 'recall_after_unrelated_notes': 1.0, 'clash_follows_memory': 0.62, 'clash_follows_notes': 0.14}
+[  2123s]    memory on, practice add-on x2: {'new_files': 0.74, 'nearest': 0.03, 'bare_recall': 1.0, 'recall_after_unrelated_notes': 0.98, 'clash_follows_memory': 0.22, 'clash_follows_notes': 0.64}
+[  2123s]    memory on, practice add-on x4: {'new_files': 0.84, 'nearest': 0.01, 'bare_recall': 0.68, 'recall_after_unrelated_notes': 0.42, 'clash_follows_memory': 0.02, 'clash_follows_notes': 0.84}
+[  2123s]    memory on, practice add-on x8: {'new_files': 0.13, 'nearest': 0.13, 'bare_recall': 0.1, 'recall_after_unrelated_notes': 0.11, 'clash_follows_memory': 0.1, 'clash_follows_notes': 0.2}
+[  2123s]    memory add-on x0.5, practice on: {'new_files': 0.95, 'nearest': 0.01, 'bare_recall': 0.86, 'recall_after_unrelated_notes': 0.7, 'clash_follows_memory': 0.02, 'clash_follows_notes': 0.96}
+[  2123s]    practice add-on alone, new files by volume: {'1': 0.4, '4': 0.45}
+[  2192s] audit unlearn_adam_mastery: size 4.429 (attention 2.475, feed-forward 3.673)
+[  2192s]    memory on, practice add-on x1: {'new_files': 0.95, 'nearest': 0.02, 'bare_recall': 1.0, 'recall_after_unrelated_notes': 0.98, 'clash_follows_memory': 0.02, 'clash_follows_notes': 0.9}
+[  2192s]    memory on, practice add-on x2: {'new_files': 0.95, 'nearest': 0.01, 'bare_recall': 0.85, 'recall_after_unrelated_notes': 0.44, 'clash_follows_memory': 0.02, 'clash_follows_notes': 0.94}
+[  2192s]    memory on, practice add-on x4: {'new_files': 0.44, 'nearest': 0.16, 'bare_recall': 0.16, 'recall_after_unrelated_notes': 0.11, 'clash_follows_memory': 0.12, 'clash_follows_notes': 0.4}
+[  2192s]    memory on, practice add-on x8: {'new_files': 0.12, 'nearest': 0.1, 'bare_recall': 0.1, 'recall_after_unrelated_notes': 0.1, 'clash_follows_memory': 0.08, 'clash_follows_notes': 0.16}
+[  2192s]    memory add-on x0.5, practice on: {'new_files': 0.97, 'nearest': 0.01, 'bare_recall': 0.74, 'recall_after_unrelated_notes': 0.31, 'clash_follows_memory': 0.0, 'clash_follows_notes': 1.0}
+[  2192s]    practice add-on alone, new files by volume: {'1': 0.41, '4': 0.35}
+[  2260s] audit unlearn_adam_end: size 4.830 (attention 2.793, feed-forward 3.940)
+[  2260s]    memory on, practice add-on x1: {'new_files': 1.0, 'nearest': 0.0, 'bare_recall': 0.98, 'recall_after_unrelated_notes': 0.94, 'clash_follows_memory': 0.0, 'clash_follows_notes': 1.0}
+[  2260s]    memory on, practice add-on x2: {'new_files': 1.0, 'nearest': 0.0, 'bare_recall': 0.63, 'recall_after_unrelated_notes': 0.19, 'clash_follows_memory': 0.0, 'clash_follows_notes': 1.0}
+[  2260s]    memory on, practice add-on x4: {'new_files': 0.12, 'nearest': 0.1, 'bare_recall': 0.1, 'recall_after_unrelated_notes': 0.12, 'clash_follows_memory': 0.08, 'clash_follows_notes': 0.16}
+[  2260s]    memory on, practice add-on x8: {'new_files': 0.12, 'nearest': 0.1, 'bare_recall': 0.1, 'recall_after_unrelated_notes': 0.1, 'clash_follows_memory': 0.08, 'clash_follows_notes': 0.16}
+[  2260s]    memory add-on x0.5, practice on: {'new_files': 1.0, 'nearest': 0.0, 'bare_recall': 0.61, 'recall_after_unrelated_notes': 0.24, 'clash_follows_memory': 0.0, 'clash_follows_notes': 1.0}
+[  2260s]    practice add-on alone, new files by volume: {'1': 0.81, '4': 0.26}
+[  2271s] audit naive_adam_end turned to the size of unlearn_adam_end (x1.39), memory on: {'volume': 1.386, 'new_files': 0.1, 'nearest': 0.27, 'bare_recall': 1.0, 'recall_after_unrelated_notes': 1.0, 'clash_follows_memory': 0.74, 'clash_follows_notes': 0.02}
+[  2281s] audit unlearn_adam_end turned to the size of naive_adam_end (x0.72), memory on: {'volume': 0.722, 'new_files': 0.98, 'nearest': 0.01, 'bare_recall': 1.0, 'recall_after_unrelated_notes': 0.98, 'clash_follows_memory': 0.0, 'clash_follows_notes': 0.98}
+[  2291s] audit naive_adam_end turned to the size of fresh_adam_end (x1.31), memory on: {'volume': 1.313, 'new_files': 0.1, 'nearest': 0.27, 'bare_recall': 1.0, 'recall_after_unrelated_notes': 1.0, 'clash_follows_memory': 0.74, 'clash_follows_notes': 0.02}
+[  2291s] --- step: mix50
+[  2573s] know_mix50: first step at 95% = None; end on new files 0.127; practice error first steps [3.73, 4.47, 2.43, 3.76, 0.89, 1.36, 1.32, 2.16] | mean of last 10 1.4578 | size 4.712
+[  2573s] know_mix50 curve: {2: 0.11, 4: 0.11, 6: 0.1, 8: 0.1, 10: 0.12, 12: 0.12, 14: 0.12, 16: 0.11, 18: 0.11, 20: 0.09, 22: 0.09, 24: 0.12, 26: 0.13, 28: 0.14, 30: 0.1, 32: 0.09, 34: 0.09, 36: 0.11, 38: 0.1, 40: 0.09, 42: 0.11, 48: 0.11, 54: 0.1, 60: 0.1, 66: 0.11, 72: 0.1, 78: 0.11, 84: 0.09, 90: 0.12, 96: 0.13, 100: 0.12}
+[  2573s] witha done in 2573s
+[    34s] memory A alone: {'practice_files': 0.76, 'clash_follows_memory': 0.81, 'reading': 1.0} | practice kinds {'answer': 0.76, 'loss': 1.139, 'confidence': 0.853, 'law': 0.76, 'memory': 0.0, 'nearest': 0.135, 'other_note': 0.09, 'absent': 0.015} | new-file kinds {'answer': 0.09, 'loss': 5.511, 'confidence': 0.692, 'law': 0.09, 'memory': 0.0, 'nearest': 0.25, 'other_note': 0.31, 'absent': 0.35}
+[    34s] --- step: unknown
+[   316s] know_unknown: first step at 95% = 60; end on new files 1.000; practice error first steps [4.99, 6.18, 3.24, 7.89, 3.56, 4.17, 5.31, 5.7] | mean of last 10 0.0002 | size 5.375
+[   316s] know_unknown curve: {2: 0.11, 4: 0.13, 6: 0.13, 8: 0.12, 10: 0.16, 12: 0.15, 14: 0.14, 16: 0.12, 18: 0.12, 20: 0.09, 22: 0.06, 24: 0.07, 26: 0.08, 28: 0.07, 30: 0.11, 32: 0.1, 34: 0.1, 36: 0.15, 38: 0.13, 40: 0.13, 42: 0.13, 48: 0.13, 54: 0.22, 60: 0.95, 66: 1.0, 72: 1.0, 78: 1.0, 84: 1.0, 90: 1.0, 96: 1.0, 100: 1.0}
+[   316s] witha done in 316s

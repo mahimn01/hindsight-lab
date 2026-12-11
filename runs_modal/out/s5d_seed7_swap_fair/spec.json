@@ -1,0 +1,165 @@
+{
+ "job": "s5d_seed7_swap_fair",
+ "stage": "s5d",
+ "seed": 7,
+ "n": 600,
+ "save_dir": "seed7/s5d",
+ "deterministic": true,
+ "estimate_s": 1720,
+ "limit_s": 2620,
+ "load": {},
+ "tasks": [
+  {
+   "id": "memory_V",
+   "kind": "memory",
+   "name": "V",
+   "label": "old",
+   "bare": 14,
+   "long": 4
+  },
+  {
+   "id": "gate_V",
+   "kind": "gate",
+   "active": [
+    "V"
+   ],
+   "also": [
+    "V"
+   ],
+   "load": {
+    "V": "seed7/s5d/V_old.pt"
+   }
+  },
+  {
+   "id": "rotated_long_p0",
+   "kind": "practice",
+   "active": [
+    "B"
+   ],
+   "parts": [
+    [
+     "known",
+     8
+    ]
+   ],
+   "pseed": 0,
+   "cycle": [
+    [
+     "N",
+     "B"
+    ],
+    [
+     "V",
+     "B"
+    ],
+    [
+     "B"
+    ]
+   ],
+   "eval_active": [
+    "B"
+   ],
+   "cells": [
+    {
+     "name": "alone",
+     "active": [
+      "B"
+     ]
+    },
+    {
+     "name": "beside_N",
+     "active": [
+      "N",
+      "B"
+     ],
+     "also": [
+      "N"
+     ]
+    },
+    {
+     "name": "beside_V",
+     "active": [
+      "V",
+      "B"
+     ],
+     "also": [
+      "V"
+     ]
+    },
+    {
+     "name": "beside_A_never_met",
+     "active": [
+      "A",
+      "B"
+     ]
+    }
+   ],
+   "load": {
+    "N": "seed7/mem/N_old_after18.pt",
+    "A": "seed7/mem/A_old_after18.pt",
+    "V": "seed7/s5d/V_old.pt"
+   },
+   "repeat": "fresh",
+   "steps": 450,
+   "sparse": 30
+  },
+  {
+   "id": "beside_N_only_long_p0",
+   "kind": "practice",
+   "active": [
+    "N",
+    "B"
+   ],
+   "parts": [
+    [
+     "known",
+     8
+    ]
+   ],
+   "pseed": 0,
+   "cells": [
+    {
+     "name": "alone",
+     "active": [
+      "B"
+     ]
+    },
+    {
+     "name": "beside_N",
+     "active": [
+      "N",
+      "B"
+     ],
+     "also": [
+      "N"
+     ]
+    },
+    {
+     "name": "beside_V",
+     "active": [
+      "V",
+      "B"
+     ],
+     "also": [
+      "V"
+     ]
+    },
+    {
+     "name": "beside_A_never_met",
+     "active": [
+      "A",
+      "B"
+     ]
+    }
+   ],
+   "load": {
+    "N": "seed7/mem/N_old_after18.pt",
+    "A": "seed7/mem/A_old_after18.pt",
+    "V": "seed7/s5d/V_old.pt"
+   },
+   "repeat": "fresh",
+   "steps": 450,
+   "sparse": 30
+  }
+ ]
+}

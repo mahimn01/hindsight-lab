@@ -1,0 +1,12 @@
+# Python caches and local environments
+__pycache__/
+*.pyc
+.venv/
+
+# macOS
+.DS_Store
+
+# Model weights and saved add-ons are not kept in this repository (see README, "What is not here").
+# Run logs (*.log) are part of the record and are tracked.
+*.pt
+*.safetensors

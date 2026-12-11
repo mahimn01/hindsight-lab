@@ -1,0 +1,230 @@
+{
+ "parts": [
+  [
+   "unknown_stub",
+   8
+  ]
+ ],
+ "pseed": 0,
+ "steps": 100,
+ "steps_run": 26,
+ "first_step_at_95": 6,
+ "curve": {
+  "2": 0.22,
+  "4": 0.84,
+  "6": 1.0,
+  "12": 1.0,
+  "18": 1.0,
+  "24": 1.0
+ },
+ "practice_loss": [
+  2.877782925963402,
+  1.9074597209692001,
+  1.8038147687911987,
+  1.4691805988550186,
+  0.30767035856842995,
+  0.006463552388595417,
+  0.00030961012498664786,
+  9.768283189259819e-05,
+  3.060622930206591e-05,
+  1.7955694715965365e-05,
+  1.680829763017755e-05,
+  8.344605305410369e-06,
+  4.7236539018058465e-06,
+  1.1890963421024026e-05,
+  9.074732844283062e-06,
+  5.602801472548435e-06,
+  2.726904674510422e-06,
+  2.250071347020821e-06,
+  3.084532544050944e-06,
+  2.5629908719793093e-06,
+  3.6209712312995634e-06,
+  1.2665972155545546e-06,
+  3.889189443384566e-06,
+  1.8626423061718356e-06,
+  1.713630815025624e-06,
+  2.652398581659554e-06
+ ],
+ "part_losses": [
+  [
+   2.877782925963402
+  ],
+  [
+   1.9074597209692001
+  ],
+  [
+   1.8038147687911987
+  ],
+  [
+   1.4691805988550186
+  ],
+  [
+   0.30767035856842995
+  ],
+  [
+   0.006463552388595417
+  ],
+  [
+   0.00030961012498664786
+  ],
+  [
+   9.768283189259819e-05
+  ],
+  [
+   3.060622930206591e-05
+  ],
+  [
+   1.7955694715965365e-05
+  ],
+  [
+   1.680829763017755e-05
+  ],
+  [
+   8.344605305410369e-06
+  ],
+  [
+   4.7236539018058465e-06
+  ],
+  [
+   1.1890963421024026e-05
+  ],
+  [
+   9.074732844283062e-06
+  ],
+  [
+   5.602801472548435e-06
+  ],
+  [
+   2.726904674510422e-06
+  ],
+  [
+   2.250071347020821e-06
+  ],
+  [
+   3.084532544050944e-06
+  ],
+  [
+   2.5629908719793093e-06
+  ],
+  [
+   3.6209712312995634e-06
+  ],
+  [
+   1.2665972155545546e-06
+  ],
+  [
+   3.889189443384566e-06
+  ],
+  [
+   1.8626423061718356e-06
+  ],
+  [
+   1.713630815025624e-06
+  ],
+  [
+   2.652398581659554e-06
+  ]
+ ],
+ "law": "shelf",
+ "active": [
+  "B"
+ ],
+ "loaded": {},
+ "after": {
+  "rule_on_new_unknown_things": 1.0,
+  "known_things_usual_colour_files": 1.0,
+  "clash_follows_notes": 1.0,
+  "clash_follows_usual_colour": 0.0,
+  "knows_usual_colours_no_notes": 1.0,
+  "knows_usual_colours_amid_unrelated_notes": 0.5407407407407407,
+  "amid_unrelated_notes_hi_group": 0.5777777777777777,
+  "amid_unrelated_notes_lo_group": 0.4888888888888889,
+  "amid_unrelated_notes_g1_group": 0.5217391304347826,
+  "amid_unrelated_notes_g2_group": 0.5606060606060606,
+  "amid_unrelated_notes_stub_group": 0.5679012345679012,
+  "amid_unrelated_notes_weak_group": 0.4,
+  "reads_a_note_naming_the_item": 1.0
+ },
+ "size": {
+  "total": 3.7048089547115386,
+  "attention": 1.9111308463456218,
+  "feed_forward": 3.1738286467698713
+ },
+ "groups_after": {
+  "stub": {
+   "n_things": 81,
+   "answers": [
+    "France",
+    "Japan",
+    "Italy",
+    "China",
+    "India",
+    "Egypt",
+    "Russia",
+    "Germany",
+    "Spain",
+    "Greece"
+   ],
+   "held_out_known": {
+    "answer": 1.0,
+    "loss": 1.3935544055954097e-06
+   },
+   "held_out_unknown": {
+    "answer": 1.0,
+    "loss": 1.9371472410512067e-06
+   },
+   "tokens_per_file": {
+    "known": {
+     "mean": 326.99,
+     "min": 322,
+     "max": 333
+    },
+    "unknown": {
+     "mean": 327.14,
+     "min": 323,
+     "max": 333
+    }
+   },
+   "clash_follows_notes": 1.0,
+   "clash_follows_usual": 0.0
+  }
+ },
+ "mastery": 0.95,
+ "pages_at_once": 1,
+ "seconds_per_step": 1.5694634364201472,
+ "seconds_per_look": 5.28291384379069,
+ "n_looks": 6,
+ "task": {
+  "id": "matched_unknown_seed2_p0",
+  "kind": "real_practice",
+  "seed": 2,
+  "parts": [
+   [
+    "unknown_stub",
+    8
+   ]
+  ],
+  "pseed": 0,
+  "steps": 100,
+  "stop_after_mastery": 20,
+  "needs_fresh": [
+   "stub",
+   0.95
+  ]
+ },
+ "seed": 2,
+ "code": {
+  "hindsight_diag.py": "f27425d78e",
+  "hindsight_lab.py": "97473d6a68",
+  "hindsight_real.py": "34af9bf7a4",
+  "hindsight_torch.py": "d310ed080b"
+ },
+ "model": "Qwen/Qwen3-8B",
+ "pool": "countries",
+ "deterministic": true,
+ "attention": "default",
+ "memorise": "half",
+ "peak_gpu_gb": 36.3,
+ "seconds": 126.9,
+ "machine": "NVIDIA L40S, 60.45, Not Active, Not Active, 46068 MiB"
+}

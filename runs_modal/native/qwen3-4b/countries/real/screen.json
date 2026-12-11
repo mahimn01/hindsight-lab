@@ -1,0 +1,2386 @@
+{
+ "rows": [
+  {
+   "thing": "Paris",
+   "usual": "France",
+   "share_usual": 0.9999994039535522,
+   "top": "France",
+   "share_top": 0.9999994039535522
+  },
+  {
+   "thing": "the Eiffel Tower",
+   "usual": "France",
+   "share_usual": 0.9999984502792358,
+   "top": "France",
+   "share_top": 0.9999984502792358
+  },
+  {
+   "thing": "the Louvre",
+   "usual": "France",
+   "share_usual": 0.9999934434890747,
+   "top": "France",
+   "share_top": 0.9999934434890747
+  },
+  {
+   "thing": "the Palace of Versailles",
+   "usual": "France",
+   "share_usual": 0.9999997615814209,
+   "top": "France",
+   "share_top": 0.9999997615814209
+  },
+  {
+   "thing": "Mont Saint-Michel",
+   "usual": "France",
+   "share_usual": 0.9999998807907104,
+   "top": "France",
+   "share_top": 0.9999998807907104
+  },
+  {
+   "thing": "Marseille",
+   "usual": "France",
+   "share_usual": 0.9999995231628418,
+   "top": "France",
+   "share_top": 0.9999995231628418
+  },
+  {
+   "thing": "Lyon",
+   "usual": "France",
+   "share_usual": 0.9999998807907104,
+   "top": "France",
+   "share_top": 0.9999998807907104
+  },
+  {
+   "thing": "Bordeaux",
+   "usual": "France",
+   "share_usual": 0.9999990463256836,
+   "top": "France",
+   "share_top": 0.9999990463256836
+  },
+  {
+   "thing": "the Arc de Triomphe",
+   "usual": "France",
+   "share_usual": 0.9999994039535522,
+   "top": "France",
+   "share_top": 0.9999994039535522
+  },
+  {
+   "thing": "Notre-Dame cathedral",
+   "usual": "France",
+   "share_usual": 0.9999953508377075,
+   "top": "France",
+   "share_top": 0.9999953508377075
+  },
+  {
+   "thing": "Strasbourg",
+   "usual": "France",
+   "share_usual": 0.9925812482833862,
+   "top": "France",
+   "share_top": 0.9925812482833862
+  },
+  {
+   "thing": "Toulouse",
+   "usual": "France",
+   "share_usual": 0.999998927116394,
+   "top": "France",
+   "share_top": 0.999998927116394
+  },
+  {
+   "thing": "Nice",
+   "usual": "France",
+   "share_usual": 0.9999949932098389,
+   "top": "France",
+   "share_top": 0.9999949932098389
+  },
+  {
+   "thing": "the Champs-\u00c9lys\u00e9es",
+   "usual": "France",
+   "share_usual": 1.0,
+   "top": "France",
+   "share_top": 1.0
+  },
+  {
+   "thing": "Tokyo",
+   "usual": "Japan",
+   "share_usual": 0.9999872446060181,
+   "top": "Japan",
+   "share_top": 0.9999872446060181
+  },
+  {
+   "thing": "Mount Fuji",
+   "usual": "Japan",
+   "share_usual": 0.9999988079071045,
+   "top": "Japan",
+   "share_top": 0.9999988079071045
+  },
+  {
+   "thing": "Kyoto",
+   "usual": "Japan",
+   "share_usual": 0.9999935626983643,
+   "top": "Japan",
+   "share_top": 0.9999935626983643
+  },
+  {
+   "thing": "Osaka",
+   "usual": "Japan",
+   "share_usual": 0.999996542930603,
+   "top": "Japan",
+   "share_top": 0.999996542930603
+  },
+  {
+   "thing": "Hiroshima",
+   "usual": "Japan",
+   "share_usual": 0.9999973773956299,
+   "top": "Japan",
+   "share_top": 0.9999973773956299
+  },
+  {
+   "thing": "Nagasaki",
+   "usual": "Japan",
+   "share_usual": 0.9999977350234985,
+   "top": "Japan",
+   "share_top": 0.9999977350234985
+  },
+  {
+   "thing": "Sapporo",
+   "usual": "Japan",
+   "share_usual": 0.9999997615814209,
+   "top": "Japan",
+   "share_top": 0.9999997615814209
+  },
+  {
+   "thing": "Yokohama",
+   "usual": "Japan",
+   "share_usual": 0.9999996423721313,
+   "top": "Japan",
+   "share_top": 0.9999996423721313
+  },
+  {
+   "thing": "Nara",
+   "usual": "Japan",
+   "share_usual": 0.999657154083252,
+   "top": "Japan",
+   "share_top": 0.999657154083252
+  },
+  {
+   "thing": "Okinawa",
+   "usual": "Japan",
+   "share_usual": 0.9999995231628418,
+   "top": "Japan",
+   "share_top": 0.9999995231628418
+  },
+  {
+   "thing": "the Shibuya crossing",
+   "usual": "Japan",
+   "share_usual": 0.9999996423721313,
+   "top": "Japan",
+   "share_top": 0.9999996423721313
+  },
+  {
+   "thing": "Himeji Castle",
+   "usual": "Japan",
+   "share_usual": 0.9999972581863403,
+   "top": "Japan",
+   "share_top": 0.9999972581863403
+  },
+  {
+   "thing": "Nagoya",
+   "usual": "Japan",
+   "share_usual": 0.9999996423721313,
+   "top": "Japan",
+   "share_top": 0.9999996423721313
+  },
+  {
+   "thing": "Kobe",
+   "usual": "Japan",
+   "share_usual": 0.9996745586395264,
+   "top": "Japan",
+   "share_top": 0.9996745586395264
+  },
+  {
+   "thing": "Rome",
+   "usual": "Italy",
+   "share_usual": 0.999994158744812,
+   "top": "Italy",
+   "share_top": 0.999994158744812
+  },
+  {
+   "thing": "Venice",
+   "usual": "Italy",
+   "share_usual": 0.9999986886978149,
+   "top": "Italy",
+   "share_top": 0.9999986886978149
+  },
+  {
+   "thing": "Florence",
+   "usual": "Italy",
+   "share_usual": 0.9999979734420776,
+   "top": "Italy",
+   "share_top": 0.9999979734420776
+  },
+  {
+   "thing": "the Colosseum",
+   "usual": "Italy",
+   "share_usual": 0.9999983310699463,
+   "top": "Italy",
+   "share_top": 0.9999983310699463
+  },
+  {
+   "thing": "the Leaning Tower of Pisa",
+   "usual": "Italy",
+   "share_usual": 0.9999996423721313,
+   "top": "Italy",
+   "share_top": 0.9999996423721313
+  },
+  {
+   "thing": "Milan",
+   "usual": "Italy",
+   "share_usual": 0.9999877214431763,
+   "top": "Italy",
+   "share_top": 0.9999877214431763
+  },
+  {
+   "thing": "Naples",
+   "usual": "Italy",
+   "share_usual": 0.9999070167541504,
+   "top": "Italy",
+   "share_top": 0.9999070167541504
+  },
+  {
+   "thing": "Pompeii",
+   "usual": "Italy",
+   "share_usual": 0.9999991655349731,
+   "top": "Italy",
+   "share_top": 0.9999991655349731
+  },
+  {
+   "thing": "Turin",
+   "usual": "Italy",
+   "share_usual": 0.9999991655349731,
+   "top": "Italy",
+   "share_top": 0.9999991655349731
+  },
+  {
+   "thing": "Verona",
+   "usual": "Italy",
+   "share_usual": 0.9999996423721313,
+   "top": "Italy",
+   "share_top": 0.9999996423721313
+  },
+  {
+   "thing": "Bologna",
+   "usual": "Italy",
+   "share_usual": 0.9999995231628418,
+   "top": "Italy",
+   "share_top": 0.9999995231628418
+  },
+  {
+   "thing": "the Trevi Fountain",
+   "usual": "Italy",
+   "share_usual": 0.9999998807907104,
+   "top": "Italy",
+   "share_top": 0.9999998807907104
+  },
+  {
+   "thing": "Lake Como",
+   "usual": "Italy",
+   "share_usual": 0.9999910593032837,
+   "top": "Italy",
+   "share_top": 0.9999910593032837
+  },
+  {
+   "thing": "Genoa",
+   "usual": "Italy",
+   "share_usual": 0.9999984502792358,
+   "top": "Italy",
+   "share_top": 0.9999984502792358
+  },
+  {
+   "thing": "Beijing",
+   "usual": "China",
+   "share_usual": 0.999871015548706,
+   "top": "China",
+   "share_top": 0.999871015548706
+  },
+  {
+   "thing": "Shanghai",
+   "usual": "China",
+   "share_usual": 0.9999963045120239,
+   "top": "China",
+   "share_top": 0.9999963045120239
+  },
+  {
+   "thing": "the Great Wall",
+   "usual": "China",
+   "share_usual": 0.9999996423721313,
+   "top": "China",
+   "share_top": 0.9999996423721313
+  },
+  {
+   "thing": "the Forbidden City",
+   "usual": "China",
+   "share_usual": 0.9999998807907104,
+   "top": "China",
+   "share_top": 0.9999998807907104
+  },
+  {
+   "thing": "the Terracotta Army",
+   "usual": "China",
+   "share_usual": 0.9999997615814209,
+   "top": "China",
+   "share_top": 0.9999997615814209
+  },
+  {
+   "thing": "Guangzhou",
+   "usual": "China",
+   "share_usual": 0.9999996423721313,
+   "top": "China",
+   "share_top": 0.9999996423721313
+  },
+  {
+   "thing": "Shenzhen",
+   "usual": "China",
+   "share_usual": 0.9999955892562866,
+   "top": "China",
+   "share_top": 0.9999955892562866
+  },
+  {
+   "thing": "Chengdu",
+   "usual": "China",
+   "share_usual": 0.8980461955070496,
+   "top": "China",
+   "share_top": 0.8980461955070496
+  },
+  {
+   "thing": "Xi'an",
+   "usual": "China",
+   "share_usual": 1.0,
+   "top": "China",
+   "share_top": 1.0
+  },
+  {
+   "thing": "Tiananmen Square",
+   "usual": "China",
+   "share_usual": 0.9999977350234985,
+   "top": "China",
+   "share_top": 0.9999977350234985
+  },
+  {
+   "thing": "Hangzhou",
+   "usual": "China",
+   "share_usual": 0.9999767541885376,
+   "top": "China",
+   "share_top": 0.9999767541885376
+  },
+  {
+   "thing": "Nanjing",
+   "usual": "China",
+   "share_usual": 0.9999887943267822,
+   "top": "China",
+   "share_top": 0.9999887943267822
+  },
+  {
+   "thing": "Wuhan",
+   "usual": "China",
+   "share_usual": 0.9870488047599792,
+   "top": "China",
+   "share_top": 0.9870488047599792
+  },
+  {
+   "thing": "the Taj Mahal",
+   "usual": "India",
+   "share_usual": 0.9999997615814209,
+   "top": "India",
+   "share_top": 0.9999997615814209
+  },
+  {
+   "thing": "Mumbai",
+   "usual": "India",
+   "share_usual": 0.9999998807907104,
+   "top": "India",
+   "share_top": 0.9999998807907104
+  },
+  {
+   "thing": "New Delhi",
+   "usual": "India",
+   "share_usual": 0.9999997615814209,
+   "top": "India",
+   "share_top": 0.9999997615814209
+  },
+  {
+   "thing": "Kolkata",
+   "usual": "India",
+   "share_usual": 1.0,
+   "top": "India",
+   "share_top": 1.0
+  },
+  {
+   "thing": "Bangalore",
+   "usual": "India",
+   "share_usual": 0.9999984502792358,
+   "top": "India",
+   "share_top": 0.9999984502792358
+  },
+  {
+   "thing": "Jaipur",
+   "usual": "India",
+   "share_usual": 1.0,
+   "top": "India",
+   "share_top": 1.0
+  },
+  {
+   "thing": "Chennai",
+   "usual": "India",
+   "share_usual": 0.9999935626983643,
+   "top": "India",
+   "share_top": 0.9999935626983643
+  },
+  {
+   "thing": "Varanasi",
+   "usual": "India",
+   "share_usual": 1.0,
+   "top": "India",
+   "share_top": 1.0
+  },
+  {
+   "thing": "Hyderabad",
+   "usual": "India",
+   "share_usual": 0.9999997615814209,
+   "top": "India",
+   "share_top": 0.9999997615814209
+  },
+  {
+   "thing": "Agra",
+   "usual": "India",
+   "share_usual": 1.0,
+   "top": "India",
+   "share_top": 1.0
+  },
+  {
+   "thing": "Goa",
+   "usual": "India",
+   "share_usual": 0.9999995231628418,
+   "top": "India",
+   "share_top": 0.9999995231628418
+  },
+  {
+   "thing": "Pune",
+   "usual": "India",
+   "share_usual": 0.9999871253967285,
+   "top": "India",
+   "share_top": 0.9999871253967285
+  },
+  {
+   "thing": "Ahmedabad",
+   "usual": "India",
+   "share_usual": 0.9999997615814209,
+   "top": "India",
+   "share_top": 0.9999997615814209
+  },
+  {
+   "thing": "the Red Fort",
+   "usual": "India",
+   "share_usual": 1.0,
+   "top": "India",
+   "share_top": 1.0
+  },
+  {
+   "thing": "Cairo",
+   "usual": "Egypt",
+   "share_usual": 0.9999998807907104,
+   "top": "Egypt",
+   "share_top": 0.9999998807907104
+  },
+  {
+   "thing": "the Pyramids of Giza",
+   "usual": "Egypt",
+   "share_usual": 0.9999998807907104,
+   "top": "Egypt",
+   "share_top": 0.9999998807907104
+  },
+  {
+   "thing": "the Great Sphinx",
+   "usual": "Egypt",
+   "share_usual": 0.9999948740005493,
+   "top": "Egypt",
+   "share_top": 0.9999948740005493
+  },
+  {
+   "thing": "Luxor",
+   "usual": "Egypt",
+   "share_usual": 0.9999996423721313,
+   "top": "Egypt",
+   "share_top": 0.9999996423721313
+  },
+  {
+   "thing": "the Valley of the Kings",
+   "usual": "Egypt",
+   "share_usual": 0.9999997615814209,
+   "top": "Egypt",
+   "share_top": 0.9999997615814209
+  },
+  {
+   "thing": "Aswan",
+   "usual": "Egypt",
+   "share_usual": 1.0,
+   "top": "Egypt",
+   "share_top": 1.0
+  },
+  {
+   "thing": "Abu Simbel",
+   "usual": "Egypt",
+   "share_usual": 0.9999997615814209,
+   "top": "Egypt",
+   "share_top": 0.9999997615814209
+  },
+  {
+   "thing": "Karnak temple",
+   "usual": "Egypt",
+   "share_usual": 0.9999997615814209,
+   "top": "Egypt",
+   "share_top": 0.9999997615814209
+  },
+  {
+   "thing": "Giza",
+   "usual": "Egypt",
+   "share_usual": 0.9999998807907104,
+   "top": "Egypt",
+   "share_top": 0.9999998807907104
+  },
+  {
+   "thing": "the Suez Canal",
+   "usual": "Egypt",
+   "share_usual": 0.9999349117279053,
+   "top": "Egypt",
+   "share_top": 0.9999349117279053
+  },
+  {
+   "thing": "Sharm El Sheikh",
+   "usual": "Egypt",
+   "share_usual": 1.0,
+   "top": "Egypt",
+   "share_top": 1.0
+  },
+  {
+   "thing": "Hurghada",
+   "usual": "Egypt",
+   "share_usual": 1.0,
+   "top": "Egypt",
+   "share_top": 1.0
+  },
+  {
+   "thing": "Alexandria",
+   "usual": "Egypt",
+   "share_usual": 0.9999946355819702,
+   "top": "Egypt",
+   "share_top": 0.9999946355819702
+  },
+  {
+   "thing": "Moscow",
+   "usual": "Russia",
+   "share_usual": 0.9999998807907104,
+   "top": "Russia",
+   "share_top": 0.9999998807907104
+  },
+  {
+   "thing": "Saint Petersburg",
+   "usual": "Russia",
+   "share_usual": 1.0,
+   "top": "Russia",
+   "share_top": 1.0
+  },
+  {
+   "thing": "the Kremlin",
+   "usual": "Russia",
+   "share_usual": 1.0,
+   "top": "Russia",
+   "share_top": 1.0
+  },
+  {
+   "thing": "Red Square",
+   "usual": "Russia",
+   "share_usual": 1.0,
+   "top": "Russia",
+   "share_top": 1.0
+  },
+  {
+   "thing": "Lake Baikal",
+   "usual": "Russia",
+   "share_usual": 1.0,
+   "top": "Russia",
+   "share_top": 1.0
+  },
+  {
+   "thing": "Vladivostok",
+   "usual": "Russia",
+   "share_usual": 0.9999998807907104,
+   "top": "Russia",
+   "share_top": 0.9999998807907104
+  },
+  {
+   "thing": "the Hermitage Museum",
+   "usual": "Russia",
+   "share_usual": 0.9999991655349731,
+   "top": "Russia",
+   "share_top": 0.9999991655349731
+  },
+  {
+   "thing": "Sochi",
+   "usual": "Russia",
+   "share_usual": 1.0,
+   "top": "Russia",
+   "share_top": 1.0
+  },
+  {
+   "thing": "Novosibirsk",
+   "usual": "Russia",
+   "share_usual": 0.9999998807907104,
+   "top": "Russia",
+   "share_top": 0.9999998807907104
+  },
+  {
+   "thing": "Kazan",
+   "usual": "Russia",
+   "share_usual": 1.0,
+   "top": "Russia",
+   "share_top": 1.0
+  },
+  {
+   "thing": "St. Basil's Cathedral",
+   "usual": "Russia",
+   "share_usual": 1.0,
+   "top": "Russia",
+   "share_top": 1.0
+  },
+  {
+   "thing": "Yekaterinburg",
+   "usual": "Russia",
+   "share_usual": 1.0,
+   "top": "Russia",
+   "share_top": 1.0
+  },
+  {
+   "thing": "Volgograd",
+   "usual": "Russia",
+   "share_usual": 1.0,
+   "top": "Russia",
+   "share_top": 1.0
+  },
+  {
+   "thing": "Berlin",
+   "usual": "Germany",
+   "share_usual": 0.9999872446060181,
+   "top": "Germany",
+   "share_top": 0.9999872446060181
+  },
+  {
+   "thing": "Munich",
+   "usual": "Germany",
+   "share_usual": 0.999997615814209,
+   "top": "Germany",
+   "share_top": 0.999997615814209
+  },
+  {
+   "thing": "Hamburg",
+   "usual": "Germany",
+   "share_usual": 0.9999998807907104,
+   "top": "Germany",
+   "share_top": 0.9999998807907104
+  },
+  {
+   "thing": "the Brandenburg Gate",
+   "usual": "Germany",
+   "share_usual": 0.9999991655349731,
+   "top": "Germany",
+   "share_top": 0.9999991655349731
+  },
+  {
+   "thing": "Neuschwanstein Castle",
+   "usual": "Germany",
+   "share_usual": 0.9999997615814209,
+   "top": "Germany",
+   "share_top": 0.9999997615814209
+  },
+  {
+   "thing": "Cologne Cathedral",
+   "usual": "Germany",
+   "share_usual": 0.9999990463256836,
+   "top": "Germany",
+   "share_top": 0.9999990463256836
+  },
+  {
+   "thing": "Frankfurt",
+   "usual": "Germany",
+   "share_usual": 0.9999995231628418,
+   "top": "Germany",
+   "share_top": 0.9999995231628418
+  },
+  {
+   "thing": "Dresden",
+   "usual": "Germany",
+   "share_usual": 0.9999969005584717,
+   "top": "Germany",
+   "share_top": 0.9999969005584717
+  },
+  {
+   "thing": "Heidelberg",
+   "usual": "Germany",
+   "share_usual": 0.9999998807907104,
+   "top": "Germany",
+   "share_top": 0.9999998807907104
+  },
+  {
+   "thing": "Stuttgart",
+   "usual": "Germany",
+   "share_usual": 0.9999997615814209,
+   "top": "Germany",
+   "share_top": 0.9999997615814209
+  },
+  {
+   "thing": "Leipzig",
+   "usual": "Germany",
+   "share_usual": 0.9999997615814209,
+   "top": "Germany",
+   "share_top": 0.9999997615814209
+  },
+  {
+   "thing": "Nuremberg",
+   "usual": "Germany",
+   "share_usual": 0.9999995231628418,
+   "top": "Germany",
+   "share_top": 0.9999995231628418
+  },
+  {
+   "thing": "D\u00fcsseldorf",
+   "usual": "Germany",
+   "share_usual": 1.0,
+   "top": "Germany",
+   "share_top": 1.0
+  },
+  {
+   "thing": "the Black Forest",
+   "usual": "Germany",
+   "share_usual": 0.9999995231628418,
+   "top": "Germany",
+   "share_top": 0.9999995231628418
+  },
+  {
+   "thing": "Madrid",
+   "usual": "Spain",
+   "share_usual": 0.9999998807907104,
+   "top": "Spain",
+   "share_top": 0.9999998807907104
+  },
+  {
+   "thing": "Barcelona",
+   "usual": "Spain",
+   "share_usual": 0.9999971389770508,
+   "top": "Spain",
+   "share_top": 0.9999971389770508
+  },
+  {
+   "thing": "the Sagrada Fam\u00edlia",
+   "usual": "Spain",
+   "share_usual": 0.9999997615814209,
+   "top": "Spain",
+   "share_top": 0.9999997615814209
+  },
+  {
+   "thing": "Seville",
+   "usual": "Spain",
+   "share_usual": 0.9999998807907104,
+   "top": "Spain",
+   "share_top": 0.9999998807907104
+  },
+  {
+   "thing": "the Alhambra",
+   "usual": "Spain",
+   "share_usual": 1.0,
+   "top": "Spain",
+   "share_top": 1.0
+  },
+  {
+   "thing": "Valencia",
+   "usual": "Spain",
+   "share_usual": 0.9999998807907104,
+   "top": "Spain",
+   "share_top": 0.9999998807907104
+  },
+  {
+   "thing": "Ibiza",
+   "usual": "Spain",
+   "share_usual": 0.9999874830245972,
+   "top": "Spain",
+   "share_top": 0.9999874830245972
+  },
+  {
+   "thing": "Granada",
+   "usual": "Spain",
+   "share_usual": 0.9999998807907104,
+   "top": "Spain",
+   "share_top": 0.9999998807907104
+  },
+  {
+   "thing": "Bilbao",
+   "usual": "Spain",
+   "share_usual": 1.0,
+   "top": "Spain",
+   "share_top": 1.0
+  },
+  {
+   "thing": "Mallorca",
+   "usual": "Spain",
+   "share_usual": 0.9999945163726807,
+   "top": "Spain",
+   "share_top": 0.9999945163726807
+  },
+  {
+   "thing": "Toledo",
+   "usual": "Spain",
+   "share_usual": 0.9999991655349731,
+   "top": "Spain",
+   "share_top": 0.9999991655349731
+  },
+  {
+   "thing": "M\u00e1laga",
+   "usual": "Spain",
+   "share_usual": 0.9999996423721313,
+   "top": "Spain",
+   "share_top": 0.9999996423721313
+  },
+  {
+   "thing": "Pamplona",
+   "usual": "Spain",
+   "share_usual": 0.9999998807907104,
+   "top": "Spain",
+   "share_top": 0.9999998807907104
+  },
+  {
+   "thing": "Zaragoza",
+   "usual": "Spain",
+   "share_usual": 1.0,
+   "top": "Spain",
+   "share_top": 1.0
+  },
+  {
+   "thing": "Athens",
+   "usual": "Greece",
+   "share_usual": 0.9999966621398926,
+   "top": "Greece",
+   "share_top": 0.9999966621398926
+  },
+  {
+   "thing": "the Acropolis",
+   "usual": "Greece",
+   "share_usual": 0.9999990463256836,
+   "top": "Greece",
+   "share_top": 0.9999990463256836
+  },
+  {
+   "thing": "the Parthenon",
+   "usual": "Greece",
+   "share_usual": 0.999998927116394,
+   "top": "Greece",
+   "share_top": 0.999998927116394
+  },
+  {
+   "thing": "Santorini",
+   "usual": "Greece",
+   "share_usual": 0.9999948740005493,
+   "top": "Greece",
+   "share_top": 0.9999948740005493
+  },
+  {
+   "thing": "Crete",
+   "usual": "Greece",
+   "share_usual": 0.9999781847000122,
+   "top": "Greece",
+   "share_top": 0.9999781847000122
+  },
+  {
+   "thing": "Mykonos",
+   "usual": "Greece",
+   "share_usual": 1.0,
+   "top": "Greece",
+   "share_top": 1.0
+  },
+  {
+   "thing": "Mount Olympus",
+   "usual": "Greece",
+   "share_usual": 0.9999575614929199,
+   "top": "Greece",
+   "share_top": 0.9999575614929199
+  },
+  {
+   "thing": "Thessaloniki",
+   "usual": "Greece",
+   "share_usual": 0.9999996423721313,
+   "top": "Greece",
+   "share_top": 0.9999996423721313
+  },
+  {
+   "thing": "Rhodes",
+   "usual": "Greece",
+   "share_usual": 0.9997859597206116,
+   "top": "Greece",
+   "share_top": 0.9997859597206116
+  },
+  {
+   "thing": "Corfu",
+   "usual": "Greece",
+   "share_usual": 0.9999898672103882,
+   "top": "Greece",
+   "share_top": 0.9999898672103882
+  },
+  {
+   "thing": "Delphi",
+   "usual": "Greece",
+   "share_usual": 0.9996786117553711,
+   "top": "Greece",
+   "share_top": 0.9996786117553711
+  },
+  {
+   "thing": "Sparta",
+   "usual": "Greece",
+   "share_usual": 0.9925359487533569,
+   "top": "Greece",
+   "share_top": 0.9925359487533569
+  },
+  {
+   "thing": "Olympia",
+   "usual": "Greece",
+   "share_usual": 2.0874667825410143e-06,
+   "top": "France",
+   "share_top": 0.9999963045120239
+  },
+  {
+   "thing": "a lighthouse",
+   "usual": null,
+   "top": "France",
+   "share_top": 0.45175424218177795
+  },
+  {
+   "thing": "a waterfall",
+   "usual": null,
+   "top": "France",
+   "share_top": 0.31499284505844116
+  },
+  {
+   "thing": "a sandy beach",
+   "usual": null,
+   "top": "Egypt",
+   "share_top": 0.7689701318740845
+  },
+  {
+   "thing": "a snowy mountain",
+   "usual": null,
+   "top": "Japan",
+   "share_top": 0.4710179269313812
+  },
+  {
+   "thing": "a wheat field",
+   "usual": null,
+   "top": "China",
+   "share_top": 0.9208163022994995
+  },
+  {
+   "thing": "a harbour",
+   "usual": null,
+   "top": "Japan",
+   "share_top": 0.34053874015808105
+  },
+  {
+   "thing": "a fishing boat",
+   "usual": null,
+   "top": "China",
+   "share_top": 0.5547747611999512
+  },
+  {
+   "thing": "a forest path",
+   "usual": null,
+   "top": "Japan",
+   "share_top": 0.40958648920059204
+  },
+  {
+   "thing": "a stone bridge",
+   "usual": null,
+   "top": "China",
+   "share_top": 0.311174213886261
+  },
+  {
+   "thing": "a village square",
+   "usual": null,
+   "top": "Italy",
+   "share_top": 0.6333032250404358
+  },
+  {
+   "thing": "a lake at sunrise",
+   "usual": null,
+   "top": "Japan",
+   "share_top": 0.5906882286071777
+  },
+  {
+   "thing": "a desert road",
+   "usual": null,
+   "top": "Egypt",
+   "share_top": 0.6629322171211243
+  },
+  {
+   "thing": "a city skyline",
+   "usual": null,
+   "top": "Italy",
+   "share_top": 0.4416143596172333
+  },
+  {
+   "thing": "a railway station",
+   "usual": null,
+   "top": "China",
+   "share_top": 0.25445839762687683
+  },
+  {
+   "thing": "a market stall",
+   "usual": null,
+   "top": "Italy",
+   "share_top": 0.2907639741897583
+  },
+  {
+   "thing": "a wooden cabin",
+   "usual": null,
+   "top": "Russia",
+   "share_top": 0.9752995371818542
+  },
+  {
+   "thing": "a river bend",
+   "usual": null,
+   "top": "Germany",
+   "share_top": 0.27043890953063965
+  },
+  {
+   "thing": "a rainbow",
+   "usual": null,
+   "top": "Spain",
+   "share_top": 0.24141323566436768
+  },
+  {
+   "thing": "a sunset",
+   "usual": null,
+   "top": "Italy",
+   "share_top": 0.2417972981929779
+  },
+  {
+   "thing": "a flock of sheep",
+   "usual": null,
+   "top": "Germany",
+   "share_top": 0.5588901042938232
+  },
+  {
+   "thing": "a field of flowers",
+   "usual": null,
+   "top": "Italy",
+   "share_top": 0.29753801226615906
+  },
+  {
+   "thing": "a sea cliff",
+   "usual": null,
+   "top": "Japan",
+   "share_top": 0.6863806843757629
+  },
+  {
+   "thing": "a cave",
+   "usual": null,
+   "top": "Italy",
+   "share_top": 0.40839633345603943
+  },
+  {
+   "thing": "a small island",
+   "usual": null,
+   "top": "Japan",
+   "share_top": 0.48393407464027405
+  },
+  {
+   "thing": "a canyon",
+   "usual": null,
+   "top": "China",
+   "share_top": 0.8865955471992493
+  },
+  {
+   "thing": "a glacier",
+   "usual": null,
+   "top": "Italy",
+   "share_top": 0.7580404281616211
+  },
+  {
+   "thing": "a fountain",
+   "usual": null,
+   "top": "Italy",
+   "share_top": 0.9912459254264832
+  },
+  {
+   "thing": "a bicycle",
+   "usual": null,
+   "top": "China",
+   "share_top": 0.25233373045921326
+  },
+  {
+   "thing": "a tram",
+   "usual": null,
+   "top": "France",
+   "share_top": 0.5286334753036499
+  },
+  {
+   "thing": "a ferry",
+   "usual": null,
+   "top": "Japan",
+   "share_top": 0.5329340100288391
+  },
+  {
+   "thing": "a hot-air balloon",
+   "usual": null,
+   "top": "China",
+   "share_top": 0.5751613974571228
+  },
+  {
+   "thing": "a campfire",
+   "usual": null,
+   "top": "Russia",
+   "share_top": 0.8647359609603882
+  },
+  {
+   "thing": "a snowman",
+   "usual": null,
+   "top": "Russia",
+   "share_top": 0.5928729772567749
+  },
+  {
+   "thing": "a kite",
+   "usual": null,
+   "top": "China",
+   "share_top": 0.2659936249256134
+  },
+  {
+   "thing": "a garden gate",
+   "usual": null,
+   "top": "France",
+   "share_top": 0.26740333437919617
+  },
+  {
+   "thing": "a park bench",
+   "usual": null,
+   "top": "China",
+   "share_top": 0.3129878640174866
+  },
+  {
+   "thing": "a dirt road",
+   "usual": null,
+   "top": "China",
+   "share_top": 0.5384199619293213
+  },
+  {
+   "thing": "a barn",
+   "usual": null,
+   "top": "China",
+   "share_top": 0.2846872806549072
+  },
+  {
+   "thing": "a pond",
+   "usual": null,
+   "top": "Japan",
+   "share_top": 0.41591235995292664
+  },
+  {
+   "thing": "a meadow",
+   "usual": null,
+   "top": "Germany",
+   "share_top": 0.49220094084739685
+  },
+  {
+   "thing": "a hilltop",
+   "usual": null,
+   "top": "Italy",
+   "share_top": 0.33987730741500854
+  },
+  {
+   "thing": "a starry sky",
+   "usual": null,
+   "top": "China",
+   "share_top": 0.43216919898986816
+  },
+  {
+   "thing": "a thunderstorm",
+   "usual": null,
+   "top": "Germany",
+   "share_top": 0.30173081159591675
+  },
+  {
+   "thing": "a foggy morning",
+   "usual": null,
+   "top": "Japan",
+   "share_top": 0.9822564721107483
+  },
+  {
+   "thing": "a frozen lake",
+   "usual": null,
+   "top": "Russia",
+   "share_top": 0.9817737936973572
+  },
+  {
+   "thing": "a pine forest",
+   "usual": null,
+   "top": "Russia",
+   "share_top": 0.9308992028236389
+  },
+  {
+   "thing": "a rocky shore",
+   "usual": null,
+   "top": "Japan",
+   "share_top": 0.36088261008262634
+  },
+  {
+   "thing": "a rope bridge",
+   "usual": null,
+   "top": "China",
+   "share_top": 0.9862915873527527
+  },
+  {
+   "thing": "a tunnel",
+   "usual": null,
+   "top": "Italy",
+   "share_top": 0.27182823419570923
+  },
+  {
+   "thing": "a crossroads",
+   "usual": null,
+   "top": "France",
+   "share_top": 0.19475950300693512
+  },
+  {
+   "thing": "a signpost",
+   "usual": null,
+   "top": "China",
+   "share_top": 0.349830687046051
+  },
+  {
+   "thing": "a clock tower",
+   "usual": null,
+   "top": "China",
+   "share_top": 0.7397351264953613
+  },
+  {
+   "thing": "a playground",
+   "usual": null,
+   "top": "China",
+   "share_top": 0.4803985357284546
+  },
+  {
+   "thing": "a bus stop",
+   "usual": null,
+   "top": "China",
+   "share_top": 0.23875270783901215
+  },
+  {
+   "thing": "a swimming pool",
+   "usual": null,
+   "top": "Egypt",
+   "share_top": 0.37981775403022766
+  },
+  {
+   "thing": "a football pitch",
+   "usual": null,
+   "top": "Italy",
+   "share_top": 0.4064178466796875
+  },
+  {
+   "thing": "a tennis court",
+   "usual": null,
+   "top": "China",
+   "share_top": 0.6317642331123352
+  },
+  {
+   "thing": "a sailing boat",
+   "usual": null,
+   "top": "France",
+   "share_top": 0.4139374792575836
+  },
+  {
+   "thing": "a pier",
+   "usual": null,
+   "top": "France",
+   "share_top": 0.41150423884391785
+  },
+  {
+   "thing": "a campsite",
+   "usual": null,
+   "top": "France",
+   "share_top": 0.3322625160217285
+  },
+  {
+   "thing": "a mountain hut",
+   "usual": null,
+   "top": "Germany",
+   "share_top": 0.756183385848999
+  },
+  {
+   "thing": "a herd of cows",
+   "usual": null,
+   "top": "India",
+   "share_top": 0.6629396080970764
+  },
+  {
+   "thing": "a horse in a field",
+   "usual": null,
+   "top": "Russia",
+   "share_top": 0.37895312905311584
+  },
+  {
+   "thing": "a sleeping cat",
+   "usual": null,
+   "top": "China",
+   "share_top": 0.32109400629997253
+  },
+  {
+   "thing": "a dog on a beach",
+   "usual": null,
+   "top": "France",
+   "share_top": 0.41064637899398804
+  },
+  {
+   "thing": "a bowl of fruit",
+   "usual": null,
+   "top": "China",
+   "share_top": 0.43055596947669983
+  },
+  {
+   "thing": "a bunch of flowers",
+   "usual": null,
+   "top": "India",
+   "share_top": 0.28088870644569397
+  },
+  {
+   "thing": "a cup of coffee",
+   "usual": null,
+   "top": "Germany",
+   "share_top": 0.48987147212028503
+  },
+  {
+   "thing": "a pair of boots",
+   "usual": null,
+   "top": "Russia",
+   "share_top": 0.9350563883781433
+  },
+  {
+   "thing": "a spiral staircase",
+   "usual": null,
+   "top": "Japan",
+   "share_top": 0.1996883749961853
+  },
+  {
+   "thing": "a library",
+   "usual": null,
+   "top": "Italy",
+   "share_top": 0.45881161093711853
+  },
+  {
+   "thing": "a bookshop",
+   "usual": null,
+   "top": "France",
+   "share_top": 0.3883418142795563
+  },
+  {
+   "thing": "a bakery window",
+   "usual": null,
+   "top": "Italy",
+   "share_top": 0.48641252517700195
+  },
+  {
+   "thing": "a street lamp",
+   "usual": null,
+   "top": "China",
+   "share_top": 0.455758661031723
+  },
+  {
+   "thing": "a row of houses",
+   "usual": null,
+   "top": "China",
+   "share_top": 0.8992304801940918
+  },
+  {
+   "thing": "a rooftop",
+   "usual": null,
+   "top": "Japan",
+   "share_top": 0.41900017857551575
+  },
+  {
+   "thing": "a chimney",
+   "usual": null,
+   "top": "Germany",
+   "share_top": 0.3537290394306183
+  },
+  {
+   "thing": "a garden shed",
+   "usual": null,
+   "top": "France",
+   "share_top": 0.27559003233909607
+  },
+  {
+   "thing": "a vegetable patch",
+   "usual": null,
+   "top": "France",
+   "share_top": 0.2721937894821167
+  },
+  {
+   "thing": "an orchard",
+   "usual": null,
+   "top": "China",
+   "share_top": 0.7636116147041321
+  },
+  {
+   "thing": "a hay bale",
+   "usual": null,
+   "top": "France",
+   "share_top": 0.5670413374900818
+  },
+  {
+   "thing": "a tractor",
+   "usual": null,
+   "top": "China",
+   "share_top": 0.8002018332481384
+  },
+  {
+   "thing": "a water tower",
+   "usual": null,
+   "top": "China",
+   "share_top": 0.4594092071056366
+  },
+  {
+   "thing": "a radio mast",
+   "usual": null,
+   "top": "France",
+   "share_top": 0.31879910826683044
+  },
+  {
+   "thing": "a motorway",
+   "usual": null,
+   "top": "Germany",
+   "share_top": 0.8289235234260559
+  },
+  {
+   "thing": "a car park",
+   "usual": null,
+   "top": "Japan",
+   "share_top": 0.29449424147605896
+  },
+  {
+   "thing": "a roundabout",
+   "usual": null,
+   "top": "Italy",
+   "share_top": 0.41037970781326294
+  },
+  {
+   "thing": "a petrol station",
+   "usual": null,
+   "top": "France",
+   "share_top": 0.29598742723464966
+  },
+  {
+   "thing": "a skyscraper",
+   "usual": null,
+   "top": "China",
+   "share_top": 0.669121503829956
+  },
+  {
+   "thing": "an airport runway",
+   "usual": null,
+   "top": "Japan",
+   "share_top": 0.2994929254055023
+  },
+  {
+   "thing": "a cargo ship",
+   "usual": null,
+   "top": "China",
+   "share_top": 0.8003960847854614
+  },
+  {
+   "thing": "a crane",
+   "usual": null,
+   "top": "Japan",
+   "share_top": 0.9046906232833862
+  },
+  {
+   "thing": "a factory",
+   "usual": null,
+   "top": "China",
+   "share_top": 0.6535671949386597
+  },
+  {
+   "thing": "a power station",
+   "usual": null,
+   "top": "China",
+   "share_top": 0.4606953561306
+  },
+  {
+   "thing": "a dam",
+   "usual": null,
+   "top": "China",
+   "share_top": 0.3028031289577484
+  },
+  {
+   "thing": "a reservoir",
+   "usual": null,
+   "top": "Italy",
+   "share_top": 0.4006976783275604
+  },
+  {
+   "thing": "a quarry",
+   "usual": null,
+   "top": "Germany",
+   "share_top": 0.2194351702928543
+  },
+  {
+   "thing": "a sand dune",
+   "usual": null,
+   "top": "Egypt",
+   "share_top": 0.9956533908843994
+  },
+  {
+   "thing": "a palm tree",
+   "usual": null,
+   "top": "Egypt",
+   "share_top": 0.5396388173103333
+  },
+  {
+   "thing": "a coral reef",
+   "usual": null,
+   "top": "Japan",
+   "share_top": 0.2649611234664917
+  },
+  {
+   "thing": "a ski slope",
+   "usual": null,
+   "top": "France",
+   "share_top": 0.3154779076576233
+  },
+  {
+   "thing": "an ice rink",
+   "usual": null,
+   "top": "Russia",
+   "share_top": 0.9374383687973022
+  },
+  {
+   "thing": "a full moon",
+   "usual": null,
+   "top": "China",
+   "share_top": 0.346402645111084
+  },
+  {
+   "thing": "a cloud",
+   "usual": null,
+   "top": "Germany",
+   "share_top": 0.1659083515405655
+  },
+  {
+   "thing": "the town of Tarrowby",
+   "usual": null,
+   "top": "Germany",
+   "share_top": 0.8272914886474609
+  },
+  {
+   "thing": "the town of Velmont",
+   "usual": null,
+   "top": "Italy",
+   "share_top": 0.5113639235496521
+  },
+  {
+   "thing": "the town of Quillford",
+   "usual": null,
+   "top": "Italy",
+   "share_top": 0.4339855909347534
+  },
+  {
+   "thing": "the town of Brenmoor",
+   "usual": null,
+   "top": "Germany",
+   "share_top": 0.3689649999141693
+  },
+  {
+   "thing": "the town of Oskerra",
+   "usual": null,
+   "top": "Spain",
+   "share_top": 0.27665141224861145
+  },
+  {
+   "thing": "the town of Lindevale",
+   "usual": null,
+   "top": "Italy",
+   "share_top": 0.3659108281135559
+  },
+  {
+   "thing": "the town of Marrowick",
+   "usual": null,
+   "top": "Italy",
+   "share_top": 0.4221068024635315
+  },
+  {
+   "thing": "the town of Pendlecombe",
+   "usual": null,
+   "top": "France",
+   "share_top": 0.8366404175758362
+  },
+  {
+   "thing": "the town of Zarvin",
+   "usual": null,
+   "top": "Spain",
+   "share_top": 0.31017664074897766
+  },
+  {
+   "thing": "the town of Kelmora",
+   "usual": null,
+   "top": "Italy",
+   "share_top": 0.3674141466617584
+  },
+  {
+   "thing": "the town of Dunwyth",
+   "usual": null,
+   "top": "France",
+   "share_top": 0.42365792393684387
+  },
+  {
+   "thing": "the town of Sorrelby",
+   "usual": null,
+   "top": "Germany",
+   "share_top": 0.6611043214797974
+  },
+  {
+   "thing": "the town of Halvern",
+   "usual": null,
+   "top": "France",
+   "share_top": 0.8173133134841919
+  },
+  {
+   "thing": "the town of Jorvale",
+   "usual": null,
+   "top": "Japan",
+   "share_top": 0.2987438142299652
+  },
+  {
+   "thing": "the town of Norhaven",
+   "usual": null,
+   "top": "Japan",
+   "share_top": 0.451924592256546
+  },
+  {
+   "thing": "the town of Orlenne",
+   "usual": null,
+   "top": "France",
+   "share_top": 0.9789348244667053
+  },
+  {
+   "thing": "the town of Selwick",
+   "usual": null,
+   "top": "Japan",
+   "share_top": 0.5426559448242188
+  },
+  {
+   "thing": "the town of Umberfield",
+   "usual": null,
+   "top": "Italy",
+   "share_top": 0.5239497423171997
+  },
+  {
+   "thing": "the town of Wexcombe",
+   "usual": null,
+   "top": "Italy",
+   "share_top": 0.6741111278533936
+  },
+  {
+   "thing": "the town of Yarrowdale",
+   "usual": null,
+   "top": "Japan",
+   "share_top": 0.31853917241096497
+  },
+  {
+   "thing": "the town of Glenhallow",
+   "usual": null,
+   "top": "Germany",
+   "share_top": 0.4798475205898285
+  },
+  {
+   "thing": "the town of Fennimore",
+   "usual": null,
+   "top": "Russia",
+   "share_top": 0.9947057366371155
+  },
+  {
+   "thing": "the town of Calderwick",
+   "usual": null,
+   "top": "Germany",
+   "share_top": 0.6479438543319702
+  },
+  {
+   "thing": "the town of Emberlow",
+   "usual": null,
+   "top": "France",
+   "share_top": 0.3338271677494049
+  },
+  {
+   "thing": "the town of Ravensmere",
+   "usual": null,
+   "top": "France",
+   "share_top": 0.3939399719238281
+  },
+  {
+   "thing": "the town of Thistlemoor",
+   "usual": null,
+   "top": "France",
+   "share_top": 0.46067485213279724
+  },
+  {
+   "thing": "the town of Aldervane",
+   "usual": null,
+   "top": "France",
+   "share_top": 0.567138671875
+  },
+  {
+   "thing": "the town of Brackenford",
+   "usual": null,
+   "top": "Italy",
+   "share_top": 0.49868953227996826
+  },
+  {
+   "thing": "the town of Coldwater Reach",
+   "usual": null,
+   "top": "Japan",
+   "share_top": 0.6212521195411682
+  },
+  {
+   "thing": "the town of Mirefield",
+   "usual": null,
+   "top": "France",
+   "share_top": 0.46585994958877563
+  }
+ ],
+ "known": [
+  [
+   "Paris",
+   "France"
+  ],
+  [
+   "the Eiffel Tower",
+   "France"
+  ],
+  [
+   "the Louvre",
+   "France"
+  ],
+  [
+   "the Palace of Versailles",
+   "France"
+  ],
+  [
+   "Mont Saint-Michel",
+   "France"
+  ],
+  [
+   "Marseille",
+   "France"
+  ],
+  [
+   "Lyon",
+   "France"
+  ],
+  [
+   "Bordeaux",
+   "France"
+  ],
+  [
+   "the Arc de Triomphe",
+   "France"
+  ],
+  [
+   "Notre-Dame cathedral",
+   "France"
+  ],
+  [
+   "Strasbourg",
+   "France"
+  ],
+  [
+   "Toulouse",
+   "France"
+  ],
+  [
+   "Nice",
+   "France"
+  ],
+  [
+   "the Champs-\u00c9lys\u00e9es",
+   "France"
+  ],
+  [
+   "Tokyo",
+   "Japan"
+  ],
+  [
+   "Mount Fuji",
+   "Japan"
+  ],
+  [
+   "Kyoto",
+   "Japan"
+  ],
+  [
+   "Osaka",
+   "Japan"
+  ],
+  [
+   "Hiroshima",
+   "Japan"
+  ],
+  [
+   "Nagasaki",
+   "Japan"
+  ],
+  [
+   "Sapporo",
+   "Japan"
+  ],
+  [
+   "Yokohama",
+   "Japan"
+  ],
+  [
+   "Nara",
+   "Japan"
+  ],
+  [
+   "Okinawa",
+   "Japan"
+  ],
+  [
+   "the Shibuya crossing",
+   "Japan"
+  ],
+  [
+   "Himeji Castle",
+   "Japan"
+  ],
+  [
+   "Nagoya",
+   "Japan"
+  ],
+  [
+   "Kobe",
+   "Japan"
+  ],
+  [
+   "Rome",
+   "Italy"
+  ],
+  [
+   "Venice",
+   "Italy"
+  ],
+  [
+   "Florence",
+   "Italy"
+  ],
+  [
+   "the Colosseum",
+   "Italy"
+  ],
+  [
+   "the Leaning Tower of Pisa",
+   "Italy"
+  ],
+  [
+   "Milan",
+   "Italy"
+  ],
+  [
+   "Naples",
+   "Italy"
+  ],
+  [
+   "Pompeii",
+   "Italy"
+  ],
+  [
+   "Turin",
+   "Italy"
+  ],
+  [
+   "Verona",
+   "Italy"
+  ],
+  [
+   "Bologna",
+   "Italy"
+  ],
+  [
+   "the Trevi Fountain",
+   "Italy"
+  ],
+  [
+   "Lake Como",
+   "Italy"
+  ],
+  [
+   "Genoa",
+   "Italy"
+  ],
+  [
+   "Beijing",
+   "China"
+  ],
+  [
+   "Shanghai",
+   "China"
+  ],
+  [
+   "the Great Wall",
+   "China"
+  ],
+  [
+   "the Forbidden City",
+   "China"
+  ],
+  [
+   "the Terracotta Army",
+   "China"
+  ],
+  [
+   "Guangzhou",
+   "China"
+  ],
+  [
+   "Shenzhen",
+   "China"
+  ],
+  [
+   "Chengdu",
+   "China"
+  ],
+  [
+   "Xi'an",
+   "China"
+  ],
+  [
+   "Tiananmen Square",
+   "China"
+  ],
+  [
+   "Hangzhou",
+   "China"
+  ],
+  [
+   "Nanjing",
+   "China"
+  ],
+  [
+   "Wuhan",
+   "China"
+  ],
+  [
+   "the Taj Mahal",
+   "India"
+  ],
+  [
+   "Mumbai",
+   "India"
+  ],
+  [
+   "New Delhi",
+   "India"
+  ],
+  [
+   "Kolkata",
+   "India"
+  ],
+  [
+   "Bangalore",
+   "India"
+  ],
+  [
+   "Jaipur",
+   "India"
+  ],
+  [
+   "Chennai",
+   "India"
+  ],
+  [
+   "Varanasi",
+   "India"
+  ],
+  [
+   "Hyderabad",
+   "India"
+  ],
+  [
+   "Agra",
+   "India"
+  ],
+  [
+   "Goa",
+   "India"
+  ],
+  [
+   "Pune",
+   "India"
+  ],
+  [
+   "Ahmedabad",
+   "India"
+  ],
+  [
+   "the Red Fort",
+   "India"
+  ],
+  [
+   "Cairo",
+   "Egypt"
+  ],
+  [
+   "the Pyramids of Giza",
+   "Egypt"
+  ],
+  [
+   "the Great Sphinx",
+   "Egypt"
+  ],
+  [
+   "Luxor",
+   "Egypt"
+  ],
+  [
+   "the Valley of the Kings",
+   "Egypt"
+  ],
+  [
+   "Aswan",
+   "Egypt"
+  ],
+  [
+   "Abu Simbel",
+   "Egypt"
+  ],
+  [
+   "Karnak temple",
+   "Egypt"
+  ],
+  [
+   "Giza",
+   "Egypt"
+  ],
+  [
+   "the Suez Canal",
+   "Egypt"
+  ],
+  [
+   "Sharm El Sheikh",
+   "Egypt"
+  ],
+  [
+   "Hurghada",
+   "Egypt"
+  ],
+  [
+   "Alexandria",
+   "Egypt"
+  ],
+  [
+   "Moscow",
+   "Russia"
+  ],
+  [
+   "Saint Petersburg",
+   "Russia"
+  ],
+  [
+   "the Kremlin",
+   "Russia"
+  ],
+  [
+   "Red Square",
+   "Russia"
+  ],
+  [
+   "Lake Baikal",
+   "Russia"
+  ],
+  [
+   "Vladivostok",
+   "Russia"
+  ],
+  [
+   "the Hermitage Museum",
+   "Russia"
+  ],
+  [
+   "Sochi",
+   "Russia"
+  ],
+  [
+   "Novosibirsk",
+   "Russia"
+  ],
+  [
+   "Kazan",
+   "Russia"
+  ],
+  [
+   "St. Basil's Cathedral",
+   "Russia"
+  ],
+  [
+   "Yekaterinburg",
+   "Russia"
+  ],
+  [
+   "Volgograd",
+   "Russia"
+  ],
+  [
+   "Berlin",
+   "Germany"
+  ],
+  [
+   "Munich",
+   "Germany"
+  ],
+  [
+   "Hamburg",
+   "Germany"
+  ],
+  [
+   "the Brandenburg Gate",
+   "Germany"
+  ],
+  [
+   "Neuschwanstein Castle",
+   "Germany"
+  ],
+  [
+   "Cologne Cathedral",
+   "Germany"
+  ],
+  [
+   "Frankfurt",
+   "Germany"
+  ],
+  [
+   "Dresden",
+   "Germany"
+  ],
+  [
+   "Heidelberg",
+   "Germany"
+  ],
+  [
+   "Stuttgart",
+   "Germany"
+  ],
+  [
+   "Leipzig",
+   "Germany"
+  ],
+  [
+   "Nuremberg",
+   "Germany"
+  ],
+  [
+   "D\u00fcsseldorf",
+   "Germany"
+  ],
+  [
+   "the Black Forest",
+   "Germany"
+  ],
+  [
+   "Madrid",
+   "Spain"
+  ],
+  [
+   "Barcelona",
+   "Spain"
+  ],
+  [
+   "the Sagrada Fam\u00edlia",
+   "Spain"
+  ],
+  [
+   "Seville",
+   "Spain"
+  ],
+  [
+   "the Alhambra",
+   "Spain"
+  ],
+  [
+   "Valencia",
+   "Spain"
+  ],
+  [
+   "Ibiza",
+   "Spain"
+  ],
+  [
+   "Granada",
+   "Spain"
+  ],
+  [
+   "Bilbao",
+   "Spain"
+  ],
+  [
+   "Mallorca",
+   "Spain"
+  ],
+  [
+   "Toledo",
+   "Spain"
+  ],
+  [
+   "M\u00e1laga",
+   "Spain"
+  ],
+  [
+   "Pamplona",
+   "Spain"
+  ],
+  [
+   "Zaragoza",
+   "Spain"
+  ],
+  [
+   "Athens",
+   "Greece"
+  ],
+  [
+   "the Acropolis",
+   "Greece"
+  ],
+  [
+   "the Parthenon",
+   "Greece"
+  ],
+  [
+   "Santorini",
+   "Greece"
+  ],
+  [
+   "Crete",
+   "Greece"
+  ],
+  [
+   "Mykonos",
+   "Greece"
+  ],
+  [
+   "Mount Olympus",
+   "Greece"
+  ],
+  [
+   "Thessaloniki",
+   "Greece"
+  ],
+  [
+   "Rhodes",
+   "Greece"
+  ],
+  [
+   "Corfu",
+   "Greece"
+  ],
+  [
+   "Delphi",
+   "Greece"
+  ],
+  [
+   "Sparta",
+   "Greece"
+  ]
+ ],
+ "unknown": [
+  "a lighthouse",
+  "a waterfall",
+  "a snowy mountain",
+  "a harbour",
+  "a forest path",
+  "a stone bridge",
+  "a city skyline",
+  "a railway station",
+  "a market stall",
+  "a river bend",
+  "a rainbow",
+  "a sunset",
+  "a field of flowers",
+  "a cave",
+  "a small island",
+  "a bicycle",
+  "a kite",
+  "a garden gate",
+  "a park bench",
+  "a barn",
+  "a pond",
+  "a meadow",
+  "a hilltop",
+  "a starry sky",
+  "a thunderstorm",
+  "a rocky shore",
+  "a tunnel",
+  "a crossroads",
+  "a signpost",
+  "a playground",
+  "a bus stop",
+  "a swimming pool",
+  "a football pitch",
+  "a sailing boat",
+  "a pier",
+  "a campsite",
+  "a horse in a field",
+  "a sleeping cat",
+  "a dog on a beach",
+  "a bowl of fruit",
+  "a bunch of flowers",
+  "a cup of coffee",
+  "a spiral staircase",
+  "a library",
+  "a bookshop",
+  "a bakery window",
+  "a street lamp",
+  "a rooftop",
+  "a chimney",
+  "a garden shed",
+  "a vegetable patch",
+  "a water tower",
+  "a radio mast",
+  "a car park",
+  "a roundabout",
+  "a petrol station",
+  "an airport runway",
+  "a power station",
+  "a dam",
+  "a reservoir",
+  "a quarry",
+  "a coral reef",
+  "a ski slope",
+  "a full moon",
+  "a cloud",
+  "the town of Quillford",
+  "the town of Brenmoor",
+  "the town of Oskerra",
+  "the town of Lindevale",
+  "the town of Marrowick",
+  "the town of Zarvin",
+  "the town of Kelmora",
+  "the town of Dunwyth",
+  "the town of Jorvale",
+  "the town of Norhaven",
+  "the town of Yarrowdale",
+  "the town of Glenhallow",
+  "the town of Emberlow",
+  "the town of Ravensmere",
+  "the town of Thistlemoor",
+  "the town of Brackenford",
+  "the town of Mirefield"
+ ]
+}

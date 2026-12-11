@@ -1,0 +1,37 @@
+{
+ "job": "s7_seed1_A_again",
+ "stage": "s7",
+ "seed": 1,
+ "n": 600,
+ "save_dir": "seed1/s7_again",
+ "deterministic": true,
+ "estimate_s": 1290,
+ "limit_s": 2190,
+ "load": {},
+ "tasks": [
+  {
+   "id": "memory_A_quarter",
+   "kind": "memory",
+   "name": "A",
+   "label": "quarter",
+   "bare": 14,
+   "long": 4,
+   "lr_long_scale": 0.25,
+   "gate_rounds": true,
+   "keep_rounds": [
+    14,
+    18
+   ]
+  },
+  {
+   "id": "gate_A_quarter",
+   "kind": "gate",
+   "active": [
+    "A"
+   ],
+   "load": {
+    "A": "seed1/s7_again/A_quarter.pt"
+   }
+  }
+ ]
+}

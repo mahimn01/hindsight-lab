@@ -1,0 +1,17 @@
+[     0s] exact-repeat mode: True | attention: default | memorising precision: half | CUBLAS_WORKSPACE_CONFIG=:4096:8
+[     0s] job s3blend_seed9: 2 of 2 tasks to do | machine: NVIDIA L40S, 48.97, Not Active, Not Active, 46068 MiB
+[    11s] --- task blend_14_to_15 (blend)
+[    23s] blend A mix15 share 0.20: asked plainly 0.99 | after unrelated notes 0.85 | reading 1.00 | in-file 0.300
+[    32s] blend A mix15 share 0.35: asked plainly 0.96 | after unrelated notes 0.86 | reading 1.00 | in-file 0.340
+[    42s] blend A mix15 share 0.50: asked plainly 0.95 | after unrelated notes 0.90 | reading 1.00 | in-file 0.370
+[    51s] blend A mix15 share 0.65: asked plainly 0.99 | after unrelated notes 0.91 | reading 1.00 | in-file 0.295
+[    61s] blend A mix15 share 0.80: asked plainly 0.98 | after unrelated notes 0.92 | reading 1.00 | in-file 0.195
+[    61s] task blend_14_to_15 took 50s; peak graphics memory 18.08 GB
+[    61s] --- task blend_14_to_16 (blend)
+[    71s] blend A mix16 share 0.20: asked plainly 0.99 | after unrelated notes 0.86 | reading 1.00 | in-file 0.330
+[    80s] blend A mix16 share 0.35: asked plainly 0.94 | after unrelated notes 0.92 | reading 1.00 | in-file 0.430
+[    90s] blend A mix16 share 0.50: asked plainly 0.97 | after unrelated notes 0.90 | reading 1.00 | in-file 0.575
+[    99s] blend A mix16 share 0.65: asked plainly 0.95 | after unrelated notes 0.98 | reading 1.00 | in-file 0.625
+[   109s] blend A mix16 share 0.80: asked plainly 0.99 | after unrelated notes 0.98 | reading 1.00 | in-file 0.670
+[   109s] task blend_14_to_16 took 48s; peak graphics memory 18.08 GB
+[   109s] job s3blend_seed9 done in 109s

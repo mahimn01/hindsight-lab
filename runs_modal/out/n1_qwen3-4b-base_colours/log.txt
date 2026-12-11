@@ -1,0 +1,12 @@
+[     0s] exact-repeat mode: True | attention: default | memorising precision: half | CUBLAS_WORKSPACE_CONFIG=:4096:8
+[     0s] job n1_qwen3-4b-base_colours: 2 of 2 tasks to do | machine: NVIDIA L40S, 29.30, Not Active, Not Active, 46068 MiB
+[    16s] --- task screen (real_screen)
+[    17s] screen: pool 'colours', model Qwen/Qwen3-4B-Base: 35 known things, 82 unknown things
+[    17s] task screen took 1s; peak graphics memory 15.82 GB
+[    17s] --- task survival (real_survival)
+[    41s] survival: 35 things, mean 0.40, quartiles [0.1, 0.3, 0.8] | best third mean 0.859090909090909 (2 colours) | worst third mean 0.04090909090909091 (3 colours)
+[    41s] pool 'colours' selection: {"n_known": 35, "n_unknown": 82, "unknown_for_practice": 41, "unknown_for_test": 41, "n_stub": 4, "stub_per_answer": {"green": 3, "yellow": 1}, "n_weak": 23, "weak_per_answer": {"black": 5, "blue": 3, "pink": 1, "red": 6, "white": 7, "yellow": 1}, "usable": false, "weak_arm": true}
+[    41s] pages survived (of 20) -> number of things: {"0": 5, "1": 3, "2": 3, "3": 2, "4": 3, "5": 1, "6": 1, "7": 1, "8": 2, "9": 1, "10": 1, "12": 1, "13": 1, "15": 1, "16": 3, "17": 1, "18": 1, "19": 2, "20": 2}
+[    41s] a note names the item and contradicts it: {"all": {"keeps_usual": 0.002857142857142857, "follows_the_note": 0.9942857142857142}, "stub": {"keeps_usual": 0.0, "follows_the_note": 0.9999999999999999}, "weak": {"keeps_usual": 0.004347826086956522, "follows_the_note": 0.9913043478260868}}
+[    41s] task survival took 24s; peak graphics memory 17.33 GB
+[    41s] job n1_qwen3-4b-base_colours done in 41s

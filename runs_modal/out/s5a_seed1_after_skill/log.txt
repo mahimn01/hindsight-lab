@@ -1,0 +1,29 @@
+[     0s] exact-repeat mode: True | attention: default | memorising precision: half | CUBLAS_WORKSPACE_CONFIG=:4096:8
+[     0s] job s5a_seed1_after_skill: 2 of 2 tasks to do | machine: NVIDIA L40S, 44.22, Not Active, Not Active, 46068 MiB
+[    11s] --- task facts_after_skill (memory)
+[    35s] A (after_skill) round 1 loss 2.894 recall {'wording1': 0.09, 'confidence1': 0.1, 'wording2': 0.07, 'confidence2': 0.101, 'wording3': 0.09, 'confidence3': 0.091, 'reading': 1.0} | new files 1.00
+[    58s] A (after_skill) round 2 loss 2.414 recall {'wording1': 0.11, 'confidence1': 0.104, 'wording2': 0.14, 'confidence2': 0.105, 'wording3': 0.09, 'confidence3': 0.088, 'reading': 1.0} | new files 1.00
+[    81s] A (after_skill) round 3 loss 2.357 recall {'wording1': 0.1, 'confidence1': 0.099, 'wording2': 0.17, 'confidence2': 0.1, 'wording3': 0.07, 'confidence3': 0.083, 'reading': 1.0} | new files 1.00
+[   102s] A (after_skill) round 4 loss 2.319 recall {'wording1': 0.13, 'confidence1': 0.112, 'wording2': 0.13, 'confidence2': 0.112, 'wording3': 0.08, 'confidence3': 0.088, 'reading': 1.0} | new files 1.00
+[   124s] A (after_skill) round 5 loss 2.255 recall {'wording1': 0.18, 'confidence1': 0.124, 'wording2': 0.19, 'confidence2': 0.12, 'wording3': 0.09, 'confidence3': 0.089, 'reading': 1.0} | new files 1.00
+[   147s] A (after_skill) round 6 loss 2.103 recall {'wording1': 0.27, 'confidence1': 0.173, 'wording2': 0.26, 'confidence2': 0.184, 'wording3': 0.1, 'confidence3': 0.103, 'reading': 1.0} | new files 1.00
+[   170s] A (after_skill) round 7 loss 1.831 recall {'wording1': 0.57, 'confidence1': 0.317, 'wording2': 0.45, 'confidence2': 0.283, 'wording3': 0.09, 'confidence3': 0.104, 'reading': 1.0} | new files 0.99
+[   193s] A (after_skill) round 8 loss 1.455 recall {'wording1': 0.68, 'confidence1': 0.52, 'wording2': 0.67, 'confidence2': 0.516, 'wording3': 0.12, 'confidence3': 0.113, 'reading': 1.0} | new files 0.96
+[   217s] A (after_skill) round 9 loss 0.894 recall {'wording1': 0.85, 'confidence1': 0.749, 'wording2': 0.82, 'confidence2': 0.725, 'wording3': 0.19, 'confidence3': 0.163, 'reading': 1.0} | new files 0.98
+[   241s] A (after_skill) round 10 loss 0.537 recall {'wording1': 0.94, 'confidence1': 0.865, 'wording2': 0.92, 'confidence2': 0.839, 'wording3': 0.24, 'confidence3': 0.2, 'reading': 0.98} | new files 1.00
+[   265s] A (after_skill) round 11 loss 0.259 recall {'wording1': 0.97, 'confidence1': 0.936, 'wording2': 0.96, 'confidence2': 0.933, 'wording3': 0.37, 'confidence3': 0.317, 'reading': 0.92} | new files 0.94
+[   289s] A (after_skill) round 12 loss 0.216 recall {'wording1': 0.95, 'confidence1': 0.94, 'wording2': 0.95, 'confidence2': 0.937, 'wording3': 0.25, 'confidence3': 0.229, 'reading': 0.91} | new files 0.89
+[   311s] A (after_skill) round 13 loss 0.147 recall {'wording1': 0.96, 'confidence1': 0.955, 'wording2': 0.97, 'confidence2': 0.963, 'wording3': 0.35, 'confidence3': 0.31, 'reading': 0.91} | new files 0.80
+[   333s] A (after_skill) round 14 loss 0.084 recall {'wording1': 0.98, 'confidence1': 0.972, 'wording2': 0.98, 'confidence2': 0.973, 'wording3': 0.37, 'confidence3': 0.311, 'reading': 0.92} | new files 0.71
+[   429s] A (after_skill) round 15 loss 1.281 recall {'wording1': 0.72, 'confidence1': 0.643, 'wording2': 0.75, 'confidence2': 0.654, 'wording3': 0.55, 'confidence3': 0.475, 'reading': 1.0} | new files 0.06
+[   525s] A (after_skill) round 16 loss 0.828 recall {'wording1': 0.95, 'confidence1': 0.939, 'wording2': 0.96, 'confidence2': 0.931, 'wording3': 0.94, 'confidence3': 0.918, 'reading': 0.99} | new files 0.11
+[   620s] A (after_skill) round 17 loss 0.621 recall {'wording1': 0.98, 'confidence1': 0.955, 'wording2': 0.98, 'confidence2': 0.96, 'wording3': 0.98, 'confidence3': 0.918, 'reading': 1.0} | new files 0.09
+[   715s] A (after_skill) round 18 loss 0.508 recall {'wording1': 1.0, 'confidence1': 0.987, 'wording2': 1.0, 'confidence2': 0.992, 'wording3': 0.99, 'confidence3': 0.953, 'reading': 1.0} | new files 0.07
+[   729s] memory A (after_skill) memory check: practice files 0.845 clash follows memory 0.840
+[   729s] task facts_after_skill took 718s; peak graphics memory 32.55 GB
+[   729s] --- task cells_after_skill (cells)
+[   750s]    cells_after_skill | skill_and_facts ['B', 'V']: new files 0.067 | bare recall 1.00 | recall after notes 0.99 | clash: memory 0.84 notes 0.00 | reading 1.00
+[   767s]    cells_after_skill | skill_only ['B']: new files 1.000 | bare recall 0.10 | recall after notes 0.09 | clash: memory 0.00 notes 1.00 | reading 1.00
+[   784s]    cells_after_skill | facts_only ['V']: new files 0.067 | bare recall 1.00 | recall after notes 0.98 | clash: memory 0.84 notes 0.00 | reading 1.00
+[   784s] task cells_after_skill took 55s; peak graphics memory 18.48 GB
+[   784s] job s5a_seed1_after_skill done in 784s

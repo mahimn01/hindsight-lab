@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hindsight diagnostics</title>
+<style>
+  /* Series colours: the app's own chart colours, checked with the palette validator for the pilot's page. In dark
+     mode the app's second and third colours are too light for the validator's band, so darker steps are used. */
+  :root { --s1: var(--chart-1); --s2: var(--chart-2); --s3: var(--chart-3); }
+  @media (prefers-color-scheme: dark) { :root { --s2: #0d9488; --s3: #d97706; } }
+  .hz { font-family: var(--font-sans); color: var(--foreground); font-size: 13px; line-height: 1.45; position: relative; }
+  .hz figure { margin: 0 0 30px; position: relative; }
+  .hz h3 { font-size: 14px; font-weight: 600; margin: 0 0 2px; }
+  .hz .sub { color: var(--muted-foreground); font-size: 12px; margin: 0 0 10px; max-width: 76ch; }
+  .hz .legend { display: flex; flex-wrap: wrap; gap: 4px 18px; margin: 0 0 10px; font-size: 12px; }
+  .hz .key { display: inline-block; width: 16px; border-top: 2px solid; border-radius: 1px; vertical-align: middle; margin-right: 6px; }
+  .hz .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px 14px; }
+  .hz .panel { min-width: 0; }
+  .hz .ttl { font-size: 12px; font-weight: 600; margin: 0 0 4px; }
+  .hz .bt thead small { font-weight: 400; color: var(--muted-foreground); font-size: 12px; display: block; }
+  .hz svg { display: block; width: 100%; overflow: visible; outline: none; }
+  .hz svg:focus-visible, .hz .bt td:focus-visible { outline: 2px solid var(--ring); outline-offset: 2px; border-radius: 4px; }
+  .hz svg text { font-family: var(--font-sans); font-size: 11px; fill: var(--muted-foreground); font-variant-numeric: tabular-nums; }
+  .hz svg text.val { fill: var(--foreground); font-weight: 600; }
+  .hz .axis { color: var(--muted-foreground); font-size: 11px; text-align: center; margin: 4px 0 0; }
+  .hz .tip { position: absolute; pointer-events: none; display: none; z-index: 2; background: var(--popover); color: var(--foreground);
+             border: 1px solid var(--border); border-radius: 6px; padding: 6px 9px; font-size: 12px; white-space: nowrap;
+             box-shadow: 0 2px 10px rgba(0, 0, 0, .14); }
+  .hz .tip .hd { color: var(--muted-foreground); margin-bottom: 3px; }
+  .hz .tip .r { display: flex; align-items: center; gap: 6px; }
+  .hz .tip .r b { font-weight: 600; min-width: 34px; text-align: right; font-variant-numeric: tabular-nums; }
+  .hz .tip .r span.nm { color: var(--muted-foreground); }
+  .hz details { margin: 10px 0 0; font-size: 12px; }
+  .hz details .sub { margin: 8px 0 0; }
+  .hz summary { cursor: pointer; color: var(--muted-foreground); width: fit-content; }
+  .hz .scroll { overflow-x: auto; margin-top: 8px; }
+  .hz table.num { border-collapse: collapse; font-size: 12px; font-variant-numeric: tabular-nums; }
+  .hz table.num th, .hz table.num td { padding: 3px 10px 3px 0; text-align: right; border-bottom: 1px solid var(--border); white-space: nowrap; }
+  .hz table.num th { font-weight: 600; } .hz table.num th:first-child, .hz table.num td:first-child { text-align: left; white-space: normal; }
+  .hz table.num thead th { color: var(--muted-foreground); font-weight: 400; }
+  .hz table.bt { border-collapse: collapse; width: 100%; table-layout: fixed; font-size: 12px; }
+  .hz .bt th, .hz .bt td { padding: 7px 10px 7px 0; border-bottom: 1px solid var(--border); text-align: left; vertical-align: top; }
+  .hz .bt thead th { font-weight: 600; padding-bottom: 5px; }
+  .hz .bt th[scope=row] { font-weight: 400; width: 38%; }
+  .hz .bt .cell { display: flex; align-items: center; gap: 6px; }
+  .hz .bt .track { flex: 1 1 auto; height: 12px; min-width: 20px; border-left: 1px solid var(--border); }
+  .hz .bt .bar { height: 12px; background: var(--s1); border-radius: 0 4px 4px 0; }
+  .hz .bt .v { flex: 0 0 34px; text-align: right; font-weight: 600; font-variant-numeric: tabular-nums; }
+  .hz .bt .n { display: block; color: var(--muted-foreground); font-size: 11px; margin-top: 1px; }
+  .hz .bt td:hover .bar, .hz .bt td:focus .bar { opacity: .8; }
+  @media (max-width: 520px) { .hz .bt .lg { display: none; } }
+  @media (min-width: 521px) { .hz .bt .sm { display: none; } }
+</style>
+</head>
+<body>
+<div class="hz" id="hz"></div>
+<script>
+const DATA = {"figures": [{"type": "lines", "title": "Two runs from the identical starting point ended at 7% and 76%", "sub": "Both runs began from the same saved weights and saw the same examples in the same order on the same machine. The line is the memory check: how many of its own practice files the model answers from memory. It see-saws inside each run, and the two runs part within the first 40 steps.", "axis": "Across: the four long memorising rounds (250 steps each; the last 50 of each round are bare facts). Up: share of practice files answered from memory (60 files inside a round, 100 to 200 at each round's end).", "legend": [["old1", "Old recipe, run 1"], ["old2", "Old recipe, run 2"]], "panels": [{"title": "", "note": "", "xmax": 1000, "ticks": [[0, "start"], [250, "round 15"], [500, "16"], [750, "17"], [1000, "18"]], "series": {"old1": [[0, 23.5], [40, 13.3], [80, 11.700000000000001], [120, 10.0], [160, 11.700000000000001], [200, 23.3], [250, 56.99999999999999], [290, 28.299999999999997], [330, 40.0], [370, 5.0], [410, 5.0], [450, 6.7], [500, 4.0], [540, 6.7], [580, 5.0], [620, 0.0], [660, 6.7], [700, 11.700000000000001], [750, 18.0], [790, 16.7], [830, 18.3], [870, 21.7], [910, 20.0], [950, 13.3], [1000, 7.000000000000001]], "old2": [[0, 23.5], [40, 26.700000000000003], [80, 10.0], [120, 30.0], [160, 48.3], [200, 23.3], [250, 78.0], [290, 65.0], [330, 45.0], [370, 33.300000000000004], [410, 5.0], [450, 6.7], [500, 46.0], [540, 20.0], [580, 30.0], [620, 1.7000000000000002], [660, 36.7], [700, 43.3], [750, 46.0], [790, 61.7], [830, 58.3], [870, 61.7], [910, 68.30000000000001], [950, 56.699999999999996], [1000, 76.0]]}, "xlab": {"0": "Start: the saved state after round 14", "40": "Round 15, after 40 long steps", "80": "Round 15, after 80 long steps", "120": "Round 15, after 120 long steps", "160": "Round 15, after 160 long steps", "200": "Round 15, after 200 long steps", "290": "Round 16, after 40 long steps", "330": "Round 16, after 80 long steps", "370": "Round 16, after 120 long steps", "410": "Round 16, after 160 long steps", "450": "Round 16, after 200 long steps", "540": "Round 17, after 40 long steps", "580": "Round 17, after 80 long steps", "620": "Round 17, after 120 long steps", "660": "Round 17, after 160 long steps", "700": "Round 17, after 200 long steps", "790": "Round 18, after 40 long steps", "830": "Round 18, after 80 long steps", "870": "Round 18, after 120 long steps", "910": "Round 18, after 160 long steps", "950": "Round 18, after 200 long steps", "250": "End of round 15", "500": "End of round 16", "750": "End of round 17", "1000": "End of round 18"}, "guess": null, "aria": "Memory check through the long rounds. Ends: Old recipe, run 1 7%, Old recipe, run 2 76%"}], "table_note": "Share of the model's own practice files answered with the memorised stone."}, {"type": "lines", "title": "With the answers in its weights, the model did not learn the rule under either training method", "sub": "Each line shows how often a model got brand-new case files right as practice went on. Both \"knows\" models come from the same recipe and seed: one ended up using its memory inside case files, the other had the facts but did not use them there.", "axis": "Across: practice steps (8 case files each). Up: share of 100 brand-new case files answered correctly. The thin grey line at 10% is pure guessing.", "legend": [["fresh", "Never knew the answers"], ["strong", "Knows, uses memory in 76% of files"], ["weak", "Knows, uses memory in 7% of files"]], "panels": [{"title": "Adam (the pilot's method)", "note": "", "xmax": 100, "ticks": [[0, "0"], [25, "25"], [50, "50"], [75, "75"], [100, "100"]], "series": {"fresh": [[0, 10.333333333333334], [2, 15.0], [4, 16.0], [6, 17.0], [8, 18.0], [10, 18.0], [12, 21.0], [14, 24.0], [16, 28.999999999999996], [18, 35.0], [20, 45.0], [22, 53.0], [24, 56.99999999999999], [26, 70.0], [28, 84.0], [30, 90.0], [32, 94.0], [34, 95.0], [36, 98.0], [42, 100.0], [48, 100.0], [54, 100.0], [60, 100.0], [66, 100.0], [72, 100.0], [78, 100.0], [84, 100.0], [90, 100.0], [96, 100.0], [100, 100.0]], "strong": [[0, 9.0], [2, 10.0], [4, 11.0], [6, 13.0], [8, 13.0], [10, 13.0], [12, 12.0], [14, 12.0], [16, 11.0], [18, 11.0], [20, 11.0], [22, 12.0], [24, 12.0], [26, 12.0], [28, 12.0], [30, 12.0], [32, 12.0], [34, 12.0], [36, 12.0], [38, 12.0], [40, 12.0], [42, 12.0], [48, 12.0], [54, 12.0], [60, 12.0], [66, 11.0], [72, 11.0], [78, 11.0], [84, 11.0], [90, 11.0], [96, 11.0], [100, 11.0]], "weak": [[0, 8.0], [2, 7.000000000000001], [4, 6.0], [6, 6.0], [8, 8.0], [10, 11.0], [12, 13.0], [14, 10.0], [16, 9.0], [18, 9.0], [20, 9.0], [22, 9.0], [24, 9.0], [26, 9.0], [28, 9.0], [30, 11.0], [32, 11.0], [34, 11.0], [36, 11.0], [38, 11.0], [40, 11.0], [42, 10.0], [48, 10.0], [54, 9.0], [60, 9.0], [66, 9.0], [72, 9.0], [78, 9.0], [84, 10.0], [90, 10.0], [96, 10.0], [100, 10.0]]}, "xlab": {}, "guess": 10, "step_word": "practice steps", "aria": "Adam (the pilot's method). After practice: Never knew the answers 100%, Knows, uses memory in 76% of files 11%, Knows, uses memory in 7% of files 10%"}, {"title": "Plain SGD (the skipped control)", "note": "", "xmax": 150, "ticks": [[0, "0"], [50, "50"], [100, "100"], [150, "150"]], "series": {"fresh": [[0, 10.333333333333334], [4, 34.0], [8, 48.0], [12, 96.0], [20, 99.0], [30, 100.0], [40, 100.0], [50, 100.0], [60, 100.0], [70, 100.0], [80, 100.0], [90, 100.0], [100, 100.0], [110, 100.0], [120, 100.0], [130, 100.0], [140, 100.0], [150, 100.0]], "strong": [[0, 9.0], [4, 13.0], [8, 13.0], [12, 13.0], [16, 11.0], [20, 11.0], [24, 12.0], [28, 13.0], [32, 13.0], [36, 13.0], [40, 12.0], [44, 12.0], [48, 12.0], [52, 12.0], [56, 12.0], [60, 13.0]], "weak": [[0, 8.0], [4, 10.0], [8, 12.0], [12, 9.0], [16, 10.0], [20, 10.0], [24, 11.0], [28, 9.0], [32, 6.0], [36, 9.0], [40, 13.0], [44, 11.0], [48, 13.0], [52, 11.0], [56, 12.0], [60, 11.0]]}, "xlab": {}, "guess": 10, "step_word": "practice steps", "aria": "Plain SGD (the skipped control). After practice: Never knew the answers 100%, Knows, uses memory in 76% of files 13%, Knows, uses memory in 7% of files 11%"}], "table_note": "Share of the first 100 brand-new case files answered correctly at that point in practice."}, {"type": "bars", "title": "Does the knowledge have to be absent, or is it enough that it cannot help?", "sub": "The same \"knows\" model, practising on different kinds of case file. Bar: share of brand-new case files answered correctly after 100 practice steps (10% is pure guessing). Small print: the step at which it first got 95% right.", "cols": [{"t": "\"Knows\" model 1", "s": "Uses memory in 7% of files"}], "rows": [{"name": "Normal practice files: every answer is in memory", "cells": [{"value": 11.333333333333332, "note": "never reached 95%", "short": "never", "tip": [["11%", "brand-new files right after practice"], ["7.6", "practice error at the first step"], ["100%", "memorised facts still recalled afterwards"], ["100%", "follows memory when notes disagree, afterwards"]]}]}, {"name": "Only files about creatures it never memorised", "cells": [{"value": 100.0, "note": "95% at step 38", "short": "step 38", "tip": [["100%", "brand-new files right after practice"], ["6.6", "practice error at the first step"], ["98%", "memorised facts still recalled afterwards"], ["0%", "follows memory when notes disagree, afterwards"]]}]}, {"name": "Known creatures, but memory gives the wrong answer", "cells": [{"value": 100.0, "note": "95% at step 48", "short": "step 48", "tip": [["100%", "brand-new files right after practice"], ["10.4", "practice error at the first step"], ["100%", "memorised facts still recalled afterwards"], ["0%", "follows memory when notes disagree, afterwards"]]}]}], "more_head": ["Practice material", "Model", "New files right after practice", "First reached 95%", "Practice error at step 1", "Facts recalled afterwards"], "more_rows": [["Normal practice files: every answer is in memory", "Uses memory in 7% of files", "11%", "never reached 95%", "7.6", "100%"], ["Only files about creatures it never memorised", "Uses memory in 7% of files", "100%", "95% at step 38", "6.6", "98%"], ["Known creatures, but memory gives the wrong answer", "Uses memory in 7% of files", "100%", "95% at step 48", "10.4", "100%"]], "more_note": "Scores are on 300 brand-new case files; the first step at 95% is read off the 100-file quick check."}]};
+const NS = 'http://www.w3.org/2000/svg';
+const root = document.getElementById('hz');
+const HUES = ['var(--s1)', 'var(--s2)', 'var(--s3)'];
+
+// Small helpers: make an HTML or SVG element with attributes and text (text is always set as plain text).
+function el(tag, attrs, text) { const e = document.createElement(tag); for (const k in (attrs || {})) e.setAttribute(k, attrs[k]); if (text != null) e.textContent = text; return e; }
+function sv(tag, attrs, text) { const e = document.createElementNS(NS, tag); for (const k in (attrs || {})) e.setAttribute(k, attrs[k]); if (text != null) e.textContent = text; return e; }
+const pct = v => (v == null ? 'n/a' : Math.round(v) + '%');
+
+// One shared read-out box per figure: beside the pointed-at spot (right if it fits, else left); if neither
+// side fits, above it. Kept inside the figure's edges.
+function makeTip(fig) {
+  const tip = el('div', { class: 'tip', role: 'status' }); fig.appendChild(tip);
+  return {
+    show(head, rows, pageX, pageY, aboveY) {
+      tip.textContent = '';
+      tip.appendChild(el('div', { class: 'hd' }, head));
+      for (const [color, value, name] of rows) {
+        const r = el('div', { class: 'r' });
+        if (color) { const k = el('span', { class: 'key' }); k.style.borderTopColor = color; r.appendChild(k); }
+        r.appendChild(el('b', null, value)); r.appendChild(el('span', { class: 'nm' }, name)); tip.appendChild(r);
+      }
+      tip.style.display = 'block';
+      const box = fig.getBoundingClientRect(), cx = pageX - box.left, w = tip.offsetWidth;
+      let left = cx + 12, top = pageY - box.top;
+      if (left + w > box.width) left = cx - 12 - w;
+      if (left < 0) { left = Math.max(0, Math.min(cx - w / 2, box.width - w)); top = aboveY - box.top - tip.offsetHeight - 6; }
+      tip.style.left = left + 'px'; tip.style.top = top + 'px';
+    },
+    hide() { tip.style.display = 'none'; }
+  };
+}
+
+// A plain table of numbers behind a "show the numbers" toggle: the no-hover twin of a figure.
+function numbersTable(fig, label, head, rows, note) {
+  const det = el('details'); det.appendChild(el('summary', null, label));
+  const wrap = el('div', { class: 'scroll' }); const tb = el('table', { class: 'num' }); wrap.appendChild(tb); det.appendChild(wrap);
+  const thead = el('thead'); tb.appendChild(thead);
+  for (const line of head) { const tr = el('tr'); for (const c of line) tr.appendChild(el('th', c.span ? { colspan: c.span } : null, c.t != null ? c.t : c)); thead.appendChild(tr); }
+  const body = el('tbody'); tb.appendChild(body);
+  for (const r of rows) { const tr = el('tr'); for (const c of r) tr.appendChild(el('td', null, c)); body.appendChild(tr); }
+  if (note) det.appendChild(el('p', { class: 'sub' }, note));
+  fig.appendChild(det);
+}
+
+// A figure of one or more line charts that share their lines and colours.
+function lineFigure(F) {
+  const fig = el('figure');
+  fig.appendChild(el('h3', null, F.title)); fig.appendChild(el('p', { class: 'sub' }, F.sub));
+  const KEYS = F.legend.map(l => l[0]), LABEL = Object.fromEntries(F.legend), COLOR = Object.fromEntries(KEYS.map((k, i) => [k, HUES[i]]));
+  const legend = el('div', { class: 'legend' });
+  for (const a of KEYS) { const item = el('span'); const k = el('span', { class: 'key' }); k.style.borderTopColor = COLOR[a]; item.appendChild(k); item.appendChild(document.createTextNode(LABEL[a])); legend.appendChild(item); }
+  fig.appendChild(legend);
+  const grid = el('div', { class: 'grid' }); fig.appendChild(grid);
+  const tip = makeTip(fig);
+  const H = 210, M = { l: 30, r: 40, t: 8, b: 20 };
+  F.panels.forEach(P => {
+    const panel = el('div', { class: 'panel' });
+    if (P.title) panel.appendChild(el('p', { class: 'ttl' }, P.title));
+    const svg = sv('svg', { height: H, tabindex: 0, role: 'img', 'aria-label': P.aria + '. Arrow keys step through the points.' });
+    panel.appendChild(svg); grid.appendChild(panel);
+    const lines = KEYS.filter(a => P.series[a]);
+    const steps = [...new Set(lines.flatMap(a => P.series[a].map(p => p[0])))].sort((a, b) => a - b);
+    const head = s => (P.xlab && P.xlab[s]) || (s === 0 ? 'Before practice' : 'After ' + s + ' ' + (P.step_word || 'steps'));
+    let at = null;
+    function draw() {
+      const W = panel.clientWidth; if (!W) return;
+      svg.textContent = ''; svg.setAttribute('viewBox', '0 0 ' + W + ' ' + H);
+      const x = s => M.l + (W - M.l - M.r) * s / P.xmax, y = v => H - M.b - (H - M.t - M.b) * v / 100;
+      for (const v of [0, 25, 50, 75, 100]) {            // hairline grid and the left-hand scale
+        svg.appendChild(sv('line', { x1: M.l, x2: W - M.r, y1: y(v), y2: y(v), stroke: 'var(--border)', 'stroke-width': 1 }));
+        svg.appendChild(sv('text', { x: M.l - 6, y: y(v) + 4, 'text-anchor': 'end' }, v === 100 ? '100%' : v));
+      }
+      if (P.guess != null) svg.appendChild(sv('line', { x1: M.l, x2: W - M.r, y1: y(P.guess), y2: y(P.guess), stroke: 'var(--muted-foreground)', 'stroke-width': 1, opacity: .55 }));
+      P.ticks.forEach(([s, t], j) => svg.appendChild(sv('text', { x: x(s), y: H - 4, 'text-anchor': j === 0 ? 'start' : 'middle' }, t)));
+      const ends = [];
+      for (const a of lines) {
+        const pts = P.series[a];
+        svg.appendChild(sv('path', { d: pts.map((p, j) => (j ? 'L' : 'M') + x(p[0]).toFixed(1) + ' ' + y(p[1]).toFixed(1)).join(''), fill: 'none', stroke: COLOR[a], 'stroke-width': 2, 'stroke-linejoin': 'round', 'stroke-linecap': 'round' }));
+        const last = pts[pts.length - 1]; ends.push({ a, x: x(last[0]), y: y(last[1]), v: last[1] });
+      }
+      for (const e of ends) svg.appendChild(sv('circle', { cx: e.x, cy: e.y, r: 4, fill: COLOR[e.a], stroke: 'var(--background)', 'stroke-width': 2 }));
+      // end values: one label per distinct value; labels that would overlap are nudged apart (the dots stay put)
+      const labels = [];
+      for (const e of [...ends].sort((p, q) => p.y - q.y)) {
+        const prev = labels[labels.length - 1];
+        if (prev && Math.round(prev.v) === Math.round(e.v) && Math.abs(prev.ty - e.y) < 3 && Math.abs(prev.x - e.x) < 3) continue;
+        labels.push({ v: e.v, x: e.x, ty: e.y });
+      }
+      for (let j = 1; j < labels.length; j++) if (Math.abs(labels[j].x - labels[j - 1].x) < 30) labels[j].ty = Math.max(labels[j].ty, labels[j - 1].ty + 12);
+      for (const l of labels) svg.appendChild(sv('text', { x: l.x + 8, y: Math.min(l.ty, H - M.b) + 4, class: 'val' }, pct(l.v)));
+      const hover = sv('g', { 'pointer-events': 'none' }); svg.appendChild(hover);
+      const hit = sv('rect', { x: M.l - 8, y: 0, width: W - M.l - M.r + 16, height: H, fill: 'transparent' }); svg.appendChild(hit);
+      function show(k) {                                 // crosshair at one point in time, every line listed in the read-out
+        at = Math.max(0, Math.min(steps.length - 1, k)); const s = steps[at]; hover.textContent = '';
+        hover.appendChild(sv('line', { x1: x(s), x2: x(s), y1: M.t, y2: H - M.b, stroke: 'var(--muted-foreground)', 'stroke-width': 1 }));
+        const rows = [];
+        for (const a of lines) {
+          const pts = P.series[a].filter(q => q[0] <= s); if (!pts.length) continue;
+          const p = pts[pts.length - 1];
+          if (s - p[0] > P.xmax / 8) continue;             // this line has no point near here (it stopped earlier)
+          hover.appendChild(sv('circle', { cx: x(p[0]), cy: y(p[1]), r: 4, fill: COLOR[a], stroke: 'var(--background)', 'stroke-width': 2 }));
+          rows.push([COLOR[a], pct(p[1]), LABEL[a]]);
+        }
+        const box = svg.getBoundingClientRect();
+        tip.show((P.title ? P.title + ' · ' : '') + head(s), rows, box.left + x(s), box.top + M.t, box.top);
+      }
+      function clear() { hover.textContent = ''; tip.hide(); }
+      hit.addEventListener('pointermove', ev => { const box = svg.getBoundingClientRect(); const s = (ev.clientX - box.left - M.l) / (W - M.l - M.r) * P.xmax; show(steps.reduce((b, q, j) => Math.abs(q - s) < Math.abs(steps[b] - s) ? j : b, 0)); });
+      hit.addEventListener('pointerleave', clear);
+      svg.onfocus = () => show(at == null ? steps.length - 1 : at); svg.onblur = clear;
+      svg.onkeydown = ev => { if (ev.key === 'ArrowLeft') { show((at == null ? steps.length : at) - 1); ev.preventDefault(); } if (ev.key === 'ArrowRight') { show((at == null ? -1 : at) + 1); ev.preventDefault(); } };
+    }
+    draw(); new ResizeObserver(draw).observe(panel);
+  });
+  fig.appendChild(el('p', { class: 'axis' }, F.axis));
+  // the numbers: one block of columns per small chart
+  const h1 = [''], h2 = ['Point'];
+  F.panels.forEach(P => { const shown = KEYS.filter(a => P.series[a]); h1.push({ t: P.title || 'Memory check', span: shown.length }); shown.forEach(a => h2.push(LABEL[a])); });
+  const all = [...new Set(F.panels.flatMap(P => KEYS.flatMap(a => (P.series[a] || []).map(p => p[0]))))].sort((a, b) => a - b);
+  const one = F.panels.length === 1 ? F.panels[0] : null;
+  const rows = all.map(s => [one && one.xlab && one.xlab[s] ? one.xlab[s] : (s === 0 ? '0 (before)' : 'step ' + s)].concat(F.panels.flatMap(P => KEYS.filter(a => P.series[a]).map(a => { const p = P.series[a].find(q => q[0] === s); return p ? pct(p[1]) : ''; }))));
+  numbersTable(fig, 'Show the numbers as a table', [h1, h2], rows, F.table_note);
+  root.appendChild(fig);
+}
+
+// A table whose cells carry one small bar and its number.
+function barFigure(F) {
+  const fig = el('figure');
+  fig.appendChild(el('h3', null, F.title)); fig.appendChild(el('p', { class: 'sub' }, F.sub));
+  const wrap = el('div', { class: 'scroll' }); const tb = el('table', { class: 'bt' }); wrap.appendChild(tb); fig.appendChild(wrap);
+  const tip = makeTip(fig);
+  const hr = el('tr'); hr.appendChild(el('th', { scope: 'col' }, ''));
+  F.cols.forEach(c => { const th = el('th', { scope: 'col' }, c.t); th.appendChild(el('small', null, c.s)); hr.appendChild(th); });
+  const thead = el('thead'); thead.appendChild(hr); tb.appendChild(thead);
+  const body = el('tbody'); tb.appendChild(body);
+  for (const R of F.rows) {
+    const tr = el('tr'); tr.appendChild(el('th', { scope: 'row' }, R.name));
+    R.cells.forEach((c, i) => {
+      const td = el('td');
+      if (c) {
+        const line = el('div', { class: 'cell' }), track = el('div', { class: 'track' }), bar = el('div', { class: 'bar' });
+        bar.style.width = Math.max(0, Math.min(100, c.value)) + '%'; track.appendChild(bar); line.appendChild(track);
+        line.appendChild(el('span', { class: 'v' }, pct(c.value))); td.appendChild(line);
+        const note = el('span', { class: 'n' }); note.appendChild(el('span', { class: 'lg' }, c.note)); note.appendChild(el('span', { class: 'sm' }, c.short || c.note)); td.appendChild(note);
+        td.setAttribute('tabindex', 0); td.setAttribute('aria-label', R.name + ', ' + F.cols[i].t + ': ' + pct(c.value) + ', ' + c.note);
+        const open = () => { const box = td.getBoundingClientRect(); tip.show(R.name, c.tip.map(t => ['', t[0], t[1]]), box.left + box.width / 2, box.top + box.height, box.top); };
+        td.addEventListener('pointermove', open); td.addEventListener('pointerleave', () => tip.hide()); td.addEventListener('focus', open); td.addEventListener('blur', () => tip.hide());
+      } else td.appendChild(el('span', { class: 'n' }, 'not run'));
+      tr.appendChild(td);
+    });
+    body.appendChild(tr);
+  }
+  numbersTable(fig, 'Show more numbers', [F.more_head], F.more_rows, F.more_note);
+  root.appendChild(fig);
+}
+for (const F of DATA.figures) (F.type === 'lines' ? lineFigure : barFigure)(F);
+</script>
+</body>
+</html>

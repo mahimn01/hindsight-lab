@@ -1,0 +1,4 @@
+19:41:43 START swing
+19:50:16 NOTE first queue replaced by queue2.sh (GPU heat-throttled; pinned stage dropped for the cap)
+19:51:46 NOTE queue2.sh replaced by queue3.sh (erasing step cannot finish under the cap on this throttled GPU)
+19:57:37 NOTE queue3 stopped: the rest moves to a second machine (A40)

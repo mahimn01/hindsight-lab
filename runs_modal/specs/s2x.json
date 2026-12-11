@@ -1,0 +1,105 @@
+[
+ {
+  "job": "s2x_seed10_slow_controls",
+  "stage": "s2x",
+  "seed": 10,
+  "n": 600,
+  "save_dir": "seed10/s2x",
+  "deterministic": true,
+  "estimate_s": 1792,
+  "limit_s": 2692,
+  "load": {},
+  "tasks": [
+   {
+    "id": "A18_on_Ns_files_long_p0",
+    "kind": "practice",
+    "active": [
+     "A",
+     "B"
+    ],
+    "parts": [
+     [
+      "knownN",
+      8
+     ]
+    ],
+    "pseed": 0,
+    "cells": [
+     {
+      "name": "as_trained",
+      "active": [
+       "A",
+       "B"
+      ]
+     }
+    ],
+    "load": {
+     "A": "seed10/mem/A_old_after18.pt"
+    },
+    "repeat": "fresh",
+    "steps": 300,
+    "stop_after_mastery": 20
+   },
+   {
+    "id": "A18_on_Ns_files_long_p1",
+    "kind": "practice",
+    "active": [
+     "A",
+     "B"
+    ],
+    "parts": [
+     [
+      "knownN",
+      8
+     ]
+    ],
+    "pseed": 1,
+    "cells": [
+     {
+      "name": "as_trained",
+      "active": [
+       "A",
+       "B"
+      ]
+     }
+    ],
+    "load": {
+     "A": "seed10/mem/A_old_after18.pt"
+    },
+    "repeat": "fresh",
+    "steps": 300,
+    "stop_after_mastery": 20
+   },
+   {
+    "id": "A18_wrong_memory_files_long_p0",
+    "kind": "practice",
+    "active": [
+     "A",
+     "B"
+    ],
+    "parts": [
+     [
+      "cf",
+      8
+     ]
+    ],
+    "pseed": 0,
+    "cells": [
+     {
+      "name": "as_trained",
+      "active": [
+       "A",
+       "B"
+      ]
+     }
+    ],
+    "load": {
+     "A": "seed10/mem/A_old_after18.pt"
+    },
+    "repeat": "fresh",
+    "steps": 300,
+    "stop_after_mastery": 20
+   }
+  ]
+ }
+]

@@ -1,0 +1,18 @@
+[     0s] exact-repeat mode: True | attention: default | CUBLAS_WORKSPACE_CONFIG=:4096:8
+[     0s] job s2_seed10_controls: 6 of 6 tasks to do | machine: NVIDIA L40S, 37.95, Not Active, Not Active, 46068 MiB
+[    17s] --- task A18_knows_long_p0 (practice)
+[   378s] A18_knows_long_p0: first step at 95% = None; end on new files 0.073 after 300 steps; practice error first steps [2.67, 0.14, 1.95, 0.43, 0.07, 0.29, 0.55, 0.09] | mean of last 10 by part [0.0] | size 3.855
+[   378s] A18_knows_long_p0 curve: {2: 0.04, 4: 0.05, 6: 0.06, 8: 0.08, 10: 0.07, 12: 0.08, 14: 0.05, 16: 0.06, 18: 0.06, 20: 0.06, 22: 0.06, 24: 0.06, 26: 0.06, 28: 0.06, 30: 0.06, 32: 0.06, 34: 0.05, 36: 0.05, 38: 0.06, 40: 0.06, 42: 0.06, 48: 0.06, 54: 0.06, 60: 0.05, 66: 0.06, 72: 0.06, 78: 0.06, 84: 0.06, 90: 0.06, 96: 0.06, 102: 0.06, 108: 0.06, 114: 0.06, 120: 0.05, 126: 0.05, 132: 0.05, 138: 0.05, 144: 0.05, 150: 0.05, 156: 0.05, 162: 0.05, 168: 0.05, 174: 0.05, 180: 0.05, 186: 0.05, 192: 0.05, 198: 0.05, 204: 0.05, 210: 0.05, 216: 0.05, 222: 0.05, 228: 0.05, 234: 0.04, 240: 0.04, 246: 0.04, 252: 0.04, 258: 0.04, 264: 0.04, 270: 0.04, 276: 0.04, 282: 0.04, 288: 0.04, 294: 0.04, 300: 0.04}
+[   399s]    A18_knows_long_p0 | as_trained ['A', 'B']: new files 0.060 | bare recall 1.00 | recall after notes 1.00 | clash: memory 1.00 notes 0.00 | reading 0.13
+[   399s] task A18_knows_long_p0 took 382s; peak graphics memory 33.47 GB
+[   399s] --- task N18_plain_method_p0 (practice)
+[   485s] N18_plain_method_p0: first step at 95% = None; end on new files 0.203 after 60 steps; practice error first steps [6.35, 4.61, 3.71, 4.41, 3.86, 3.96, 3.63, 4.69] | mean of last 10 by part [2.18] | size 5.579
+[   485s] N18_plain_method_p0 curve: {4: 0.12, 8: 0.12, 12: 0.1, 16: 0.1, 20: 0.1, 24: 0.12, 28: 0.09, 32: 0.11, 36: 0.11, 40: 0.05, 44: 0.18, 48: 0.19, 52: 0.2, 56: 0.13, 60: 0.17}
+[   510s]    N18_plain_method_p0 | as_trained ['N', 'B']: new files 0.187 | bare recall 0.08 | recall after notes 0.10 | clash: memory 0.16 notes 0.23 | reading 0.29
+[   510s] task N18_plain_method_p0 took 110s; peak graphics memory 33.22 GB
+[   510s] --- task A18_plain_method_p0 (practice)
+[   596s] A18_plain_method_p0: first step at 95% = None; end on new files 0.070 after 60 steps; practice error first steps [2.67, 0.06, 0.59, 0.03, 0.06, 0.03, 0.03, 0.1] | mean of last 10 by part [0.071] | size 1.048
+[   596s] A18_plain_method_p0 curve: {4: 0.08, 8: 0.08, 12: 0.07, 16: 0.05, 20: 0.05, 24: 0.06, 28: 0.06, 32: 0.06, 36: 0.04, 40: 0.05, 44: 0.06, 48: 0.04, 52: 0.05, 56: 0.05, 60: 0.05}
+[   617s]    A18_plain_method_p0 | as_trained ['A', 'B']: new files 0.067 | bare recall 1.00 | recall after notes 1.00 | clash: memory 1.00 notes 0.00 | reading 0.29
+[   617s] task A18_plain_method_p0 took 107s; peak graphics memory 33.22 GB
+[   617s] --- task eraser (erase)

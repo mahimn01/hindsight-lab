@@ -1,0 +1,21 @@
+
+=== start 2026-12-10 22:44:19 UTC | limit 1954s ===
+[     0s] exact-repeat mode: True | CUBLAS_WORKSPACE_CONFIG=:4096:8
+[     0s] job s0_never_knew_a: 3 of 3 tasks to do | machine: NVIDIA L40S, 35.02, Not Active, Not Active, 46068 MiB
+
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]
+Loading weights:   4%|▍         | 17/398 [00:00<00:02, 131.22it/s]
+Loading weights:  18%|█▊        | 72/398 [00:00<00:01, 323.20it/s]
+Loading weights:  27%|██▋       | 106/398 [00:00<00:01, 270.00it/s]
+Loading weights:  35%|███▌      | 140/398 [00:00<00:00, 288.43it/s]
+Loading weights:  44%|████▎     | 174/398 [00:00<00:00, 295.31it/s]
+Loading weights:  52%|█████▏    | 205/398 [00:00<00:00, 285.57it/s]
+Loading weights:  59%|█████▉    | 235/398 [00:00<00:00, 281.67it/s]
+Loading weights:  67%|██████▋   | 266/398 [00:00<00:00, 270.89it/s]
+Loading weights: 100%|██████████| 398/398 [00:01<00:00, 374.21it/s]
+[    11s] --- task never_knew_p0 (practice)
+[   160s] never_knew_p0: first step at 95% = 34; end on new files 0.997 after 100 steps; practice error first steps [13.03, 8.88, 10.1, 8.57, 10.84, 7.17, 5.86, 4.02] | mean of last 10 by part [0.002] | size 4.577
+[   160s] never_knew_p0 curve: {2: 0.15, 4: 0.16, 6: 0.17, 8: 0.19, 10: 0.18, 12: 0.21, 14: 0.24, 16: 0.28, 18: 0.35, 20: 0.45, 22: 0.54, 24: 0.58, 26: 0.7, 28: 0.85, 30: 0.9, 32: 0.94, 34: 0.95, 36: 0.98, 42: 1.0, 48: 1.0, 54: 1.0, 60: 1.0, 66: 1.0, 72: 1.0, 78: 1.0, 84: 1.0, 90: 1.0, 96: 1.0, 100: 1.0}
+[   178s]    never_knew_p0 | as_trained ['N', 'B']: new files 1.000 | bare recall 0.07 | recall after notes 0.06 | clash: memory 0.00 notes 1.00 | reading 1.00
+[   178s] task never_knew_p0 took 167s; peak graphics memory 33.47 GB
+[   178s] --- task never_knew_p1 (practice)

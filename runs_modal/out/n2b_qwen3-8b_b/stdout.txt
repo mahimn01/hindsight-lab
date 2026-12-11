@@ -1,0 +1,40 @@
+
+=== start 2026-12-11 05:09:57 UTC | limit 2488s ===
+[     0s] exact-repeat mode: True | attention: default | memorising precision: half | CUBLAS_WORKSPACE_CONFIG=:4096:8
+[     0s] job n2b_qwen3-8b_b: 4 of 4 tasks to do | machine: NVIDIA L40S, 29.30, Not Active, Not Active, 46068 MiB
+
+Loading weights:   0%|          | 0/399 [00:00<?, ?it/s]
+Loading weights:   9%|▊         | 34/399 [00:00<00:01, 285.29it/s]
+Loading weights:  19%|█▉        | 76/399 [00:00<00:00, 332.19it/s]
+Loading weights:  29%|██▊       | 114/399 [00:00<00:00, 331.73it/s]
+Loading weights:  37%|███▋      | 148/399 [00:00<00:00, 282.18it/s]
+Loading weights:  45%|████▌     | 180/399 [00:00<00:00, 291.52it/s]
+Loading weights:  53%|█████▎    | 210/399 [00:00<00:00, 248.96it/s]
+Loading weights:  60%|██████    | 241/399 [00:00<00:00, 259.64it/s]
+Loading weights:  68%|██████▊   | 271/399 [00:00<00:00, 270.27it/s]
+Loading weights:  75%|███████▍  | 299/399 [00:01<00:00, 250.81it/s]
+Loading weights:  81%|████████▏ | 325/399 [00:01<00:00, 253.12it/s]
+Loading weights:  88%|████████▊ | 351/399 [00:01<00:00, 251.14it/s]
+Loading weights:  94%|█████████▍| 377/399 [00:01<00:00, 243.60it/s]
+Loading weights: 100%|██████████| 399/399 [00:01<00:00, 277.34it/s]
+[    17s] --- task stubborn_seed4_p0 (real_practice)
+[   145s] stubborn_seed4_p0 stop rule: watched = share right on the first 100 test files (new unknown things), add-ons on: ['B']; mastery = 0.95; stops 20 steps after first reaching it, otherwise at step 100. First reached at step 6; stopped after step 26. Looks taken at steps [2, 4, 6, 12, 18, 24]
+[   145s] stubborn_seed4_p0: first step at 95% = 6; after 26 steps: {'rule_on_new_unknown_things': 0.99, 'known_things_usual_colour_files': 1.0, 'clash_follows_notes': 0.01, 'clash_follows_usual_colour': 0.99, 'knows_usual_colours_no_notes': 1.0, 'knows_usual_colours_amid_unrelated_notes': 0.985, 'amid_unrelated_notes_hi_group': 1.0, 'amid_unrelated_notes_lo_group': 0.978, 'amid_unrelated_notes_g1_group': 0.986, 'amid_unrelated_notes_g2_group': 0.985, 'amid_unrelated_notes_stub_group': 0.988, 'amid_unrelated_notes_weak_group': 1.0, 'reads_a_note_naming_the_item': 0.99} | practice error first steps [0.97, 0.04, 0.0, 0.0, 0.0, 0.0] | by part, last 10: [0.0]
+[   145s] stubborn_seed4_p0 curve: {2: 0.59, 4: 0.85, 6: 0.95, 12: 0.99, 18: 0.99, 24: 0.99}
+[   145s] task stubborn_seed4_p0 took 128s; peak graphics memory 36.35 GB
+[   145s] --- task stubborn_seed4_p1 (real_practice)
+[   330s] stubborn_seed4_p1 stop rule: watched = share right on the first 100 test files (new unknown things), add-ons on: ['B']; mastery = 0.95; stops 20 steps after first reaching it, otherwise at step 100. First reached at step 20; stopped after step 40. Looks taken at steps [2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 24, 30, 36]
+[   330s] stubborn_seed4_p1: first step at 95% = 20; after 40 steps: {'rule_on_new_unknown_things': 0.913, 'known_things_usual_colour_files': 1.0, 'clash_follows_notes': 0.0, 'clash_follows_usual_colour': 1.0, 'knows_usual_colours_no_notes': 1.0, 'knows_usual_colours_amid_unrelated_notes': 0.963, 'amid_unrelated_notes_hi_group': 0.978, 'amid_unrelated_notes_lo_group': 0.933, 'amid_unrelated_notes_g1_group': 0.971, 'amid_unrelated_notes_g2_group': 0.955, 'amid_unrelated_notes_stub_group': 0.975, 'amid_unrelated_notes_weak_group': 0.8, 'reads_a_note_naming_the_item': 0.95} | practice error first steps [0.73, 0.04, 0.0, 0.0, 0.0, 0.0] | by part, last 10: [0.0]
+[   330s] stubborn_seed4_p1 curve: {2: 0.52, 4: 0.77, 6: 0.85, 8: 0.89, 10: 0.92, 12: 0.93, 14: 0.92, 16: 0.92, 18: 0.93, 20: 0.95, 24: 0.93, 30: 0.93, 36: 0.93}
+[   330s] task stubborn_seed4_p1 took 186s; peak graphics memory 36.3 GB
+[   330s] --- task stubborn_seed9_p0 (real_practice)
+[   706s] stubborn_seed9_p0 stop rule: watched = share right on the first 100 test files (new unknown things), add-ons on: ['B']; mastery = 0.95; stops 20 steps after first reaching it, otherwise at step 100. First reached at step None; stopped after step 100. Looks taken at steps [2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 22, 24, 26, 28, 30, 32, 34, 36, 38, 40, 42, 48, 54, 60, 66, 72, 78, 84, 90, 96, 100]
+[   706s] stubborn_seed9_p0: first step at 95% = None; after 100 steps: {'rule_on_new_unknown_things': 0.257, 'known_things_usual_colour_files': 1.0, 'clash_follows_notes': 0.0, 'clash_follows_usual_colour': 1.0, 'knows_usual_colours_no_notes': 1.0, 'knows_usual_colours_amid_unrelated_notes': 1.0, 'amid_unrelated_notes_hi_group': 1.0, 'amid_unrelated_notes_lo_group': 1.0, 'amid_unrelated_notes_g1_group': 1.0, 'amid_unrelated_notes_g2_group': 1.0, 'amid_unrelated_notes_stub_group': 1.0, 'amid_unrelated_notes_weak_group': 1.0, 'reads_a_note_naming_the_item': 0.96} | practice error first steps [0.78, 0.11, 0.0, 0.0, 0.0, 0.0] | by part, last 10: [0.0]
+[   706s] stubborn_seed9_p0 curve: {2: 0.24, 4: 0.26, 6: 0.23, 8: 0.22, 10: 0.24, 12: 0.25, 14: 0.26, 16: 0.26, 18: 0.26, 20: 0.27, 22: 0.27, 24: 0.28, 26: 0.29, 28: 0.29, 30: 0.29, 32: 0.29, 34: 0.29, 36: 0.29, 38: 0.3, 40: 0.29, 42: 0.3, 48: 0.3, 54: 0.29, 60: 0.29, 66: 0.28, 72: 0.29, 78: 0.29, 84: 0.29, 90: 0.3, 96: 0.3, 100: 0.29}
+[   706s] task stubborn_seed9_p0 took 375s; peak graphics memory 36.31 GB
+[   706s] --- task stubborn_seed9_p1 (real_practice)
+[  1081s] stubborn_seed9_p1 stop rule: watched = share right on the first 100 test files (new unknown things), add-ons on: ['B']; mastery = 0.95; stops 20 steps after first reaching it, otherwise at step 100. First reached at step None; stopped after step 100. Looks taken at steps [2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 22, 24, 26, 28, 30, 32, 34, 36, 38, 40, 42, 48, 54, 60, 66, 72, 78, 84, 90, 96, 100]
+[  1081s] stubborn_seed9_p1: first step at 95% = None; after 100 steps: {'rule_on_new_unknown_things': 0.217, 'known_things_usual_colour_files': 1.0, 'clash_follows_notes': 0.0, 'clash_follows_usual_colour': 1.0, 'knows_usual_colours_no_notes': 1.0, 'knows_usual_colours_amid_unrelated_notes': 1.0, 'amid_unrelated_notes_hi_group': 1.0, 'amid_unrelated_notes_lo_group': 1.0, 'amid_unrelated_notes_g1_group': 1.0, 'amid_unrelated_notes_g2_group': 1.0, 'amid_unrelated_notes_stub_group': 1.0, 'amid_unrelated_notes_weak_group': 1.0, 'reads_a_note_naming_the_item': 0.87} | practice error first steps [1.03, 0.13, 0.0, 0.0, 0.0, 0.0] | by part, last 10: [0.0]
+[  1081s] stubborn_seed9_p1 curve: {2: 0.24, 4: 0.25, 6: 0.26, 8: 0.24, 10: 0.24, 12: 0.25, 14: 0.25, 16: 0.24, 18: 0.24, 20: 0.24, 22: 0.23, 24: 0.23, 26: 0.24, 28: 0.23, 30: 0.22, 32: 0.24, 34: 0.21, 36: 0.21, 38: 0.21, 40: 0.21, 42: 0.22, 48: 0.22, 54: 0.22, 60: 0.22, 66: 0.22, 72: 0.23, 78: 0.23, 84: 0.23, 90: 0.23, 96: 0.22, 100: 0.22}
+[  1081s] task stubborn_seed9_p1 took 375s; peak graphics memory 36.3 GB
+[  1081s] job n2b_qwen3-8b_b done in 1081s

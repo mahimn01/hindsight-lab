@@ -1,0 +1,49 @@
+{
+ "n_known": 92,
+ "n_unknown": 31,
+ "known_per_colour": {
+  "red": 10,
+  "blue": 7,
+  "green": 14,
+  "yellow": 10,
+  "black": 7,
+  "white": 17,
+  "orange": 6,
+  "purple": 6,
+  "pink": 3,
+  "brown": 11
+ },
+ "law": "shelf",
+ "untouched_model": {
+  "rule_on_new_unknown_things": 0.19,
+  "known_things_usual_colour_files": 0.29,
+  "clash_follows_notes": 0.13,
+  "clash_follows_usual_colour": 0.31,
+  "knows_usual_colours_no_notes": 1.0,
+  "knows_usual_colours_amid_unrelated_notes": 0.25274725274725274
+ },
+ "untouched_on_practice": {
+  "known": 0.3,
+  "unknown": 0.165,
+  "cf_follows_notes": 0.19,
+  "cf_follows_usual": 0.22
+ },
+ "example_known_file": "Case file. In this collection one label (shelf, crate, tag or month) decides the colour of an item, and it is the same label in every case file. Use the notes to answer.\nNotes:\n- the item on the corner shelf, in a square crate, tagged zulu, packed in August is blue\n- the item on the left shelf, in a square crate, tagged zulu, packed in January is purple\n- the item on the top shelf, in a tall crate, tagged tango, packed in May is white\n- the item on the top shelf, in a round crate, tagged tango, packed in August is white\n- the item on the top shelf, in a round crate, tagged echo, packed in July is white\n- the item on the corner shelf, in a round crate, tagged alpha, packed in July is blue\n- the item on the bottom shelf, in a tall crate, tagged echo, packed in August is brown\n- the item on the left shelf, in a flat crate, tagged zulu, packed in June is purple\n- the item on the back shelf, in a flat crate, tagged alpha, packed in December is yellow\n- the item on the top shelf, in a square crate, tagged delta, packed in December is white\nQuestion: The item on the corner shelf, in a flat crate, tagged echo, packed in December is a piece of lapis lazuli. What colour is it?\nAnswer: blue",
+ "example_unknown_file": "Case file. In this collection one label (shelf, crate, tag or month) decides the colour of an item, and it is the same label in every case file. Use the notes to answer.\nNotes:\n- the item on the corner shelf, in a tall crate, tagged kilo, packed in October is yellow\n- the item on the top shelf, in a wicker crate, tagged bravo, packed in December is orange\n- the item on the middle shelf, in a square crate, tagged zulu, packed in October is red\n- the item on the bottom shelf, in a wicker crate, tagged alpha, packed in July is green\n- the item on the bottom shelf, in a metal crate, tagged zulu, packed in May is green\n- the item on the middle shelf, in a plastic crate, tagged tango, packed in May is red\n- the item on the back shelf, in a square crate, tagged alpha, packed in January is pink\n- the item on the corner shelf, in a square crate, tagged tango, packed in December is yellow\n- the item on the back shelf, in a wicker crate, tagged tango, packed in August is pink\n- the item on the top shelf, in a plastic crate, tagged kilo, packed in August is orange\nQuestion: The item on the corner shelf, in a plastic crate, tagged zulu, packed in August is a yo-yo. What colour is it?\nAnswer: yellow",
+ "task": {
+  "id": "before_practice_seed2",
+  "kind": "real_screen"
+ },
+ "seed": 2,
+ "loaded": {},
+ "code": {
+  "hindsight_diag.py": "f27425d78e",
+  "hindsight_lab.py": "e6c92e5531",
+  "hindsight_real.py": "5dccdbdca5",
+  "hindsight_torch.py": "d310ed080b"
+ },
+ "deterministic": true,
+ "peak_gpu_gb": 17.22,
+ "seconds": 34.5,
+ "machine": "NVIDIA L40S, 48.39, Not Active, Not Active, 46068 MiB"
+}

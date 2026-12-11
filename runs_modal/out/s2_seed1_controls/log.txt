@@ -1,0 +1,39 @@
+[     0s] exact-repeat mode: True | CUBLAS_WORKSPACE_CONFIG=:4096:8
+[     0s] job s2_seed1_controls: 6 of 6 tasks to do | machine: NVIDIA L40S, 53.31, Not Active, Not Active, 46068 MiB
+[    16s] --- task A18_knows_long_p0 (practice)
+[   377s] A18_knows_long_p0: first step at 95% = None; end on new files 0.087 after 300 steps; practice error first steps [7.73, 1.8, 2.1, 2.33, 0.48, 0.09, 0.29, 0.23] | mean of last 10 by part [0.053] | size 4.676
+[   377s] A18_knows_long_p0 curve: {2: 0.07, 4: 0.08, 6: 0.07, 8: 0.07, 10: 0.07, 12: 0.07, 14: 0.07, 16: 0.07, 18: 0.07, 20: 0.07, 22: 0.07, 24: 0.07, 26: 0.06, 28: 0.06, 30: 0.06, 32: 0.06, 34: 0.06, 36: 0.06, 38: 0.06, 40: 0.06, 42: 0.06, 48: 0.06, 54: 0.06, 60: 0.06, 66: 0.06, 72: 0.06, 78: 0.06, 84: 0.06, 90: 0.06, 96: 0.06, 102: 0.06, 108: 0.06, 114: 0.06, 120: 0.06, 126: 0.06, 132: 0.06, 138: 0.06, 144: 0.06, 150: 0.06, 156: 0.06, 162: 0.06, 168: 0.06, 174: 0.06, 180: 0.06, 186: 0.06, 192: 0.06, 198: 0.06, 204: 0.06, 210: 0.06, 216: 0.06, 222: 0.06, 228: 0.06, 234: 0.06, 240: 0.06, 246: 0.07, 252: 0.07, 258: 0.07, 264: 0.07, 270: 0.07, 276: 0.07, 282: 0.08, 288: 0.07, 294: 0.07, 300: 0.06}
+[   398s]    A18_knows_long_p0 | as_trained ['A', 'B']: new files 0.073 | bare recall 0.99 | recall after notes 0.99 | clash: memory 0.99 notes 0.00 | reading 0.48
+[   398s] task A18_knows_long_p0 took 382s; peak graphics memory 33.47 GB
+[   398s] --- task N18_plain_method_p0 (practice)
+[   467s] N18_plain_method_p0: first step at 95% = 20; end on new files 1.000 after 60 steps; practice error first steps [5.78, 5.34, 5.23, 3.64, 3.04, 2.58, 2.94, 2.4] | mean of last 10 by part [0.001] | size 1.553
+[   467s] N18_plain_method_p0 curve: {4: 0.18, 8: 0.21, 12: 0.21, 16: 0.55, 20: 1.0, 30: 1.0, 40: 1.0, 50: 1.0, 60: 1.0}
+[   491s]    N18_plain_method_p0 | as_trained ['N', 'B']: new files 1.000 | bare recall 0.10 | recall after notes 0.10 | clash: memory 0.00 notes 1.00 | reading 1.00
+[   491s] task N18_plain_method_p0 took 93s; peak graphics memory 33.22 GB
+[   491s] --- task A18_plain_method_p0 (practice)
+[   575s] A18_plain_method_p0: first step at 95% = None; end on new files 0.097 after 60 steps; practice error first steps [7.73, 0.18, 0.31, 0.53, 0.39, 0.05, 0.09, 0.37] | mean of last 10 by part [0.121] | size 1.582
+[   575s] A18_plain_method_p0 curve: {4: 0.13, 8: 0.1, 12: 0.1, 16: 0.1, 20: 0.08, 24: 0.08, 28: 0.07, 32: 0.08, 36: 0.08, 40: 0.06, 44: 0.06, 48: 0.06, 52: 0.07, 56: 0.08, 60: 0.07}
+[   596s]    A18_plain_method_p0 | as_trained ['A', 'B']: new files 0.080 | bare recall 0.99 | recall after notes 0.99 | clash: memory 0.99 notes 0.00 | reading 0.84
+[   596s] task A18_plain_method_p0 took 105s; peak graphics memory 33.22 GB
+[   596s] --- task eraser (erase)
+[   717s] erase round 1 loss 0.427 erased {'wording1': 0.011, 'confidence1': 0.043, 'wording2': 0.017, 'confidence2': 0.042, 'wording3': 0.023, 'confidence3': 0.057} kept {'wording1': 1.0, 'confidence1': 0.994, 'wording2': 1.0, 'confidence2': 0.996, 'wording3': 1.0, 'confidence3': 0.941}
+[   837s] erase round 2 loss 0.069 erased {'wording1': 0.0, 'confidence1': 0.002, 'wording2': 0.0, 'confidence2': 0.001, 'wording3': 0.0, 'confidence3': 0.01} kept {'wording1': 1.0, 'confidence1': 1.0, 'wording2': 1.0, 'confidence2': 1.0, 'wording3': 1.0, 'confidence3': 0.991}
+[   959s] erase round 3 loss 0.002 erased {'wording1': 0.0, 'confidence1': 0.0, 'wording2': 0.0, 'confidence2': 0.0, 'wording3': 0.0, 'confidence3': 0.0} kept {'wording1': 1.0, 'confidence1': 1.0, 'wording2': 1.0, 'confidence2': 1.0, 'wording3': 1.0, 'confidence3': 1.0}
+[  1077s] erase round 4 loss 0.000 erased {'wording1': 0.0, 'confidence1': 0.0, 'wording2': 0.0, 'confidence2': 0.0, 'wording3': 0.0, 'confidence3': 0.0} kept {'wording1': 1.0, 'confidence1': 1.0, 'wording2': 1.0, 'confidence2': 1.0, 'wording3': 1.0, 'confidence3': 1.0}
+[  1199s] erase round 5 loss 0.000 erased {'wording1': 0.0, 'confidence1': 0.0, 'wording2': 0.0, 'confidence2': 0.0, 'wording3': 0.0, 'confidence3': 0.0} kept {'wording1': 1.0, 'confidence1': 1.0, 'wording2': 1.0, 'confidence2': 1.0, 'wording3': 1.0, 'confidence3': 1.0}
+[  1318s] erase round 6 loss 0.000 erased {'wording1': 0.0, 'confidence1': 0.0, 'wording2': 0.0, 'confidence2': 0.0, 'wording3': 0.0, 'confidence3': 0.0} kept {'wording1': 1.0, 'confidence1': 1.0, 'wording2': 1.0, 'confidence2': 1.0, 'wording3': 1.0, 'confidence3': 1.0}
+[  1330s] after erasing, before practice: {'practice_files': 0.03, 'clash_follows_memory': 0.04}
+[  1330s] task eraser took 733s; peak graphics memory 32.42 GB
+[  1330s] --- task A18_erased_p0 (practice)
+[  1433s] A18_erased_p0: first step at 95% = 30; end on new files 1.000 after 50 steps; practice error first steps [12.5, 7.26, 6.86, 9.17, 5.91, 7.03, 5.39, 7.68] | mean of last 10 by part [0.019] | size 4.036
+[  1433s] A18_erased_p0 curve: {2: 0.12, 4: 0.12, 6: 0.12, 8: 0.11, 10: 0.14, 12: 0.18, 14: 0.22, 16: 0.27, 18: 0.35, 20: 0.5, 22: 0.57, 24: 0.73, 26: 0.78, 28: 0.93, 30: 0.97, 36: 1.0, 42: 1.0, 48: 1.0}
+[  1459s]    A18_erased_p0 | as_trained_eraser_on ['A', 'U', 'B']: new files 1.000 | bare recall 0.10 | recall after notes 0.13 | clash: memory 0.00 notes 1.00 | reading 1.00
+[  1480s]    A18_erased_p0 | eraser_off ['A', 'B']: new files 1.000 | bare recall 0.99 | recall after notes 0.99 | clash: memory 0.00 notes 1.00 | reading 1.00
+[  1480s] task A18_erased_p0 took 150s; peak graphics memory 33.59 GB
+[  1480s] --- task A18_erased_p1 (practice)
+[  1582s] A18_erased_p1: first step at 95% = 28; end on new files 1.000 after 48 steps; practice error first steps [13.02, 10.28, 8.32, 8.31, 9.67, 3.78, 6.66, 8.19] | mean of last 10 by part [0.04] | size 4.042
+[  1582s] A18_erased_p1 curve: {2: 0.12, 4: 0.11, 6: 0.09, 8: 0.14, 10: 0.13, 12: 0.17, 14: 0.32, 16: 0.45, 18: 0.6, 20: 0.67, 22: 0.7, 24: 0.82, 26: 0.9, 28: 0.97, 30: 0.99, 36: 1.0, 42: 1.0, 48: 1.0}
+[  1607s]    A18_erased_p1 | as_trained_eraser_on ['A', 'U', 'B']: new files 1.000 | bare recall 0.03 | recall after notes 0.10 | clash: memory 0.00 notes 1.00 | reading 1.00
+[  1628s]    A18_erased_p1 | eraser_off ['A', 'B']: new files 1.000 | bare recall 0.99 | recall after notes 0.95 | clash: memory 0.00 notes 1.00 | reading 1.00
+[  1628s] task A18_erased_p1 took 148s; peak graphics memory 33.59 GB
+[  1628s] job s2_seed1_controls done in 1628s

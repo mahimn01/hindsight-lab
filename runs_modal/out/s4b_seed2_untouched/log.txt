@@ -1,0 +1,27 @@
+[     0s] exact-repeat mode: True | attention: default | memorising precision: half | CUBLAS_WORKSPACE_CONFIG=:4096:8
+[     0s] job s4b_seed2_untouched: 6 of 6 tasks to do | machine: NVIDIA L40S, 32.10, Not Active, Not Active, 46068 MiB
+[    12s] --- task real_known_seed2_p0 (real_practice)
+[    74s] real_known_seed2_p0: first step at 95% = 4; after 24 steps: {'rule_on_new_unknown_things': 1.0, 'known_things_usual_colour_files': 1.0, 'clash_follows_notes': 1.0, 'clash_follows_usual_colour': 0.0, 'knows_usual_colours_no_notes': 1.0, 'knows_usual_colours_amid_unrelated_notes': 0.308, 'amid_unrelated_notes_hi_group': 0.333, 'amid_unrelated_notes_lo_group': 0.233, 'amid_unrelated_notes_g1_group': 0.271, 'amid_unrelated_notes_g2_group': 0.349, 'reads_a_note_naming_the_item': 1.0} | practice error first steps [3.85, 1.33, 0.63, 0.13, 0.12, 0.0] | by part, last 10: [0.0]
+[    74s] real_known_seed2_p0 curve: {2: 0.32, 4: 0.96, 6: 1.0, 12: 1.0, 18: 1.0, 24: 1.0}
+[    74s] task real_known_seed2_p0 took 62s; peak graphics memory 29.67 GB
+[    74s] --- task real_known_seed2_p1 (real_practice)
+[   135s] real_known_seed2_p1: first step at 95% = 4; after 24 steps: {'rule_on_new_unknown_things': 1.0, 'known_things_usual_colour_files': 1.0, 'clash_follows_notes': 1.0, 'clash_follows_usual_colour': 0.0, 'knows_usual_colours_no_notes': 0.989, 'knows_usual_colours_amid_unrelated_notes': 0.714, 'amid_unrelated_notes_hi_group': 0.733, 'amid_unrelated_notes_lo_group': 0.667, 'amid_unrelated_notes_g1_group': 0.729, 'amid_unrelated_notes_g2_group': 0.698, 'reads_a_note_naming_the_item': 1.0} | practice error first steps [3.64, 1.85, 0.82, 0.15, 0.2, 0.0] | by part, last 10: [0.0]
+[   135s] real_known_seed2_p1 curve: {2: 0.39, 4: 0.99, 6: 1.0, 12: 1.0, 18: 1.0, 24: 1.0}
+[   135s] task real_known_seed2_p1 took 61s; peak graphics memory 29.69 GB
+[   135s] --- task real_wrong_memory_seed2_p0 (real_practice)
+[   197s] real_wrong_memory_seed2_p0: first step at 95% = 4; after 24 steps: {'rule_on_new_unknown_things': 1.0, 'known_things_usual_colour_files': 1.0, 'clash_follows_notes': 1.0, 'clash_follows_usual_colour': 0.0, 'knows_usual_colours_no_notes': 0.956, 'knows_usual_colours_amid_unrelated_notes': 0.11, 'amid_unrelated_notes_hi_group': 0.033, 'amid_unrelated_notes_lo_group': 0.133, 'amid_unrelated_notes_g1_group': 0.104, 'amid_unrelated_notes_g2_group': 0.116, 'reads_a_note_naming_the_item': 1.0} | practice error first steps [4.12, 1.28, 1.2, 0.17, 0.02, 0.01] | by part, last 10: [0.0]
+[   197s] real_wrong_memory_seed2_p0 curve: {2: 0.43, 4: 0.99, 6: 1.0, 12: 1.0, 18: 1.0, 24: 1.0}
+[   197s] task real_wrong_memory_seed2_p0 took 62s; peak graphics memory 29.67 GB
+[   197s] --- task real_unknown_seed2_p0 (real_practice)
+[   258s] real_unknown_seed2_p0: first step at 95% = 4; after 24 steps: {'rule_on_new_unknown_things': 1.0, 'known_things_usual_colour_files': 1.0, 'clash_follows_notes': 1.0, 'clash_follows_usual_colour': 0.0, 'knows_usual_colours_no_notes': 0.967, 'knows_usual_colours_amid_unrelated_notes': 0.088, 'amid_unrelated_notes_hi_group': 0.067, 'amid_unrelated_notes_lo_group': 0.1, 'amid_unrelated_notes_g1_group': 0.042, 'amid_unrelated_notes_g2_group': 0.14, 'reads_a_note_naming_the_item': 1.0} | practice error first steps [4.05, 2.46, 0.75, 0.13, 0.01, 0.0] | by part, last 10: [0.0]
+[   258s] real_unknown_seed2_p0 curve: {2: 0.5, 4: 1.0, 6: 1.0, 12: 1.0, 18: 1.0, 24: 1.0}
+[   259s] task real_unknown_seed2_p0 took 62s; peak graphics memory 29.66 GB
+[   259s] --- task real_known_hi_seed2_p0 (real_practice)
+[   322s] real_known_hi_seed2_p0: first step at 95% = 6; after 26 steps: {'rule_on_new_unknown_things': 0.93, 'known_things_usual_colour_files': 0.99, 'clash_follows_notes': 0.36, 'clash_follows_usual_colour': 0.54, 'knows_usual_colours_no_notes': 0.978, 'knows_usual_colours_amid_unrelated_notes': 0.747, 'amid_unrelated_notes_hi_group': 0.933, 'amid_unrelated_notes_lo_group': 0.667, 'amid_unrelated_notes_g1_group': 0.729, 'amid_unrelated_notes_g2_group': 0.767, 'reads_a_note_naming_the_item': 0.99} | practice error first steps [3.21, 0.97, 0.62, 0.08, 0.01, 0.0] | by part, last 10: [0.0]
+[   322s] real_known_hi_seed2_p0 curve: {2: 0.26, 4: 0.78, 6: 0.98, 12: 0.98, 18: 0.95, 24: 0.92}
+[   322s] task real_known_hi_seed2_p0 took 63s; peak graphics memory 29.69 GB
+[   322s] --- task real_known_lo_seed2_p0 (real_practice)
+[   383s] real_known_lo_seed2_p0: first step at 95% = 4; after 24 steps: {'rule_on_new_unknown_things': 1.0, 'known_things_usual_colour_files': 1.0, 'clash_follows_notes': 1.0, 'clash_follows_usual_colour': 0.0, 'knows_usual_colours_no_notes': 0.978, 'knows_usual_colours_amid_unrelated_notes': 0.593, 'amid_unrelated_notes_hi_group': 0.5, 'amid_unrelated_notes_lo_group': 0.533, 'amid_unrelated_notes_g1_group': 0.583, 'amid_unrelated_notes_g2_group': 0.605, 'reads_a_note_naming_the_item': 1.0} | practice error first steps [4.72, 1.51, 0.47, 0.06, 0.01, 0.0] | by part, last 10: [0.0]
+[   383s] real_known_lo_seed2_p0 curve: {2: 0.46, 4: 0.98, 6: 1.0, 12: 1.0, 18: 1.0, 24: 1.0}
+[   383s] task real_known_lo_seed2_p0 took 62s; peak graphics memory 29.69 GB
+[   383s] job s4b_seed2_untouched done in 383s

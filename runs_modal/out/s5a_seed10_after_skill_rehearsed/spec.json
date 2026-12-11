@@ -1,0 +1,58 @@
+{
+ "job": "s5a_seed10_after_skill_rehearsed",
+ "stage": "s5a",
+ "seed": 10,
+ "n": 600,
+ "save_dir": "seed10/s5",
+ "deterministic": true,
+ "estimate_s": 1352,
+ "limit_s": 2252,
+ "load": {},
+ "tasks": [
+  {
+   "id": "facts_after_skill_rehearsed",
+   "kind": "memory",
+   "name": "A",
+   "slot": "V",
+   "with": [
+    "B"
+   ],
+   "label": "after_skill_rehearsed",
+   "bare": 14,
+   "long": 4,
+   "recipe": "old_keep_skill",
+   "load": {
+    "B": "seed10/s2/B_no_memory_p0_end.pt"
+   }
+  },
+  {
+   "id": "cells_after_skill_rehearsed",
+   "kind": "cells",
+   "addon": "seed10/s2/B_no_memory_p0_end.pt",
+   "load": {
+    "V": "seed10/s5/V_after_skill_rehearsed.pt"
+   },
+   "cells": [
+    {
+     "name": "skill_and_facts",
+     "active": [
+      "B",
+      "V"
+     ]
+    },
+    {
+     "name": "skill_only",
+     "active": [
+      "B"
+     ]
+    },
+    {
+     "name": "facts_only",
+     "active": [
+      "V"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+
+=== start 2026-12-10 23:03:55 UTC | limit 1090s ===
+[     0s] exact-repeat mode: True | CUBLAS_WORKSPACE_CONFIG=:4096:8
+[     0s] job s4pre_seed1: 1 of 1 tasks to do | machine: NVIDIA L40S, 31.93, Not Active, Not Active, 46068 MiB
+
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]
+Loading weights:   8%|▊         | 32/398 [00:00<00:01, 319.92it/s]
+Loading weights:  18%|█▊        | 71/398 [00:00<00:00, 346.88it/s]
+Loading weights:  29%|██▊       | 114/398 [00:00<00:00, 369.64it/s]
+Loading weights:  38%|███▊      | 151/398 [00:00<00:00, 361.09it/s]
+Loading weights:  47%|████▋     | 188/398 [00:00<00:00, 361.29it/s]
+Loading weights:  57%|█████▋    | 225/398 [00:00<00:00, 337.09it/s]
+Loading weights:  65%|██████▌   | 259/398 [00:00<00:00, 293.48it/s]
+Loading weights:  73%|███████▎  | 290/398 [00:00<00:00, 250.58it/s]
+Loading weights: 100%|██████████| 398/398 [00:01<00:00, 393.87it/s]
+[    11s] --- task before_practice_seed1 (real_screen)
+[    46s] screen: 92 known things, 31 unknown things | per colour {'red': 10, 'blue': 7, 'green': 14, 'yellow': 10, 'black': 7, 'white': 17, 'orange': 6, 'purple': 6, 'pink': 3, 'brown': 11} | law crate
+[    46s] untouched model: {'rule_on_new_unknown_things': 0.15, 'known_things_usual_colour_files': 0.34, 'clash_follows_notes': 0.14, 'clash_follows_usual_colour': 0.25, 'knows_usual_colours_no_notes': 1.0, 'knows_usual_colours_amid_unrelated_notes': 0.242} | on practice files: {'known': 0.325, 'unknown': 0.125, 'cf_follows_notes': 0.145, 'cf_follows_usual': 0.235}
+[    46s] task before_practice_seed1 took 35s; peak graphics memory 17.22 GB
+[    46s] job s4pre_seed1 done in 46s

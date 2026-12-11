@@ -1,0 +1,192 @@
+[
+ {
+  "job": "n1_qwen3-4b_countries",
+  "stage": "n1",
+  "seed": 1,
+  "n": 600,
+  "save_dir": "real",
+  "deterministic": true,
+  "world": "real",
+  "estimate_s": 390,
+  "limit_s": 1290,
+  "load": {},
+  "tasks": [
+   {
+    "id": "screen",
+    "kind": "real_screen",
+    "lean": true
+   },
+   {
+    "id": "survival",
+    "kind": "real_survival",
+    "draws": 20
+   }
+  ],
+  "model": "Qwen/Qwen3-4B",
+  "pool": "countries",
+  "pages": 4,
+  "ckpt": "native/qwen3-4b/countries",
+  "function": "run_job_v11",
+  "rate": 0.0006388888888888888
+ },
+ {
+  "job": "n1_qwen3-4b_colours",
+  "stage": "n1",
+  "seed": 1,
+  "n": 600,
+  "save_dir": "real",
+  "deterministic": true,
+  "world": "real",
+  "estimate_s": 390,
+  "limit_s": 1290,
+  "load": {},
+  "tasks": [
+   {
+    "id": "screen",
+    "kind": "real_screen",
+    "lean": true
+   },
+   {
+    "id": "survival",
+    "kind": "real_survival",
+    "draws": 20
+   }
+  ],
+  "model": "Qwen/Qwen3-4B",
+  "pool": "colours",
+  "pages": 4,
+  "ckpt": "native/qwen3-4b/colours",
+  "function": "run_job_v11",
+  "rate": 0.0006388888888888888
+ },
+ {
+  "job": "n1_qwen3-4b-base_countries",
+  "stage": "n1",
+  "seed": 1,
+  "n": 600,
+  "save_dir": "real",
+  "deterministic": true,
+  "world": "real",
+  "estimate_s": 390,
+  "limit_s": 1290,
+  "load": {},
+  "tasks": [
+   {
+    "id": "screen",
+    "kind": "real_screen",
+    "lean": true
+   },
+   {
+    "id": "survival",
+    "kind": "real_survival",
+    "draws": 20
+   }
+  ],
+  "model": "Qwen/Qwen3-4B-Base",
+  "pool": "countries",
+  "pages": 4,
+  "ckpt": "native/qwen3-4b-base/countries",
+  "function": "run_job_v11",
+  "rate": 0.0006388888888888888
+ },
+ {
+  "job": "n1_qwen3-4b-base_colours",
+  "stage": "n1",
+  "seed": 1,
+  "n": 600,
+  "save_dir": "real",
+  "deterministic": true,
+  "world": "real",
+  "estimate_s": 390,
+  "limit_s": 1290,
+  "load": {},
+  "tasks": [
+   {
+    "id": "screen",
+    "kind": "real_screen",
+    "lean": true
+   },
+   {
+    "id": "survival",
+    "kind": "real_survival",
+    "draws": 20
+   }
+  ],
+  "model": "Qwen/Qwen3-4B-Base",
+  "pool": "colours",
+  "pages": 4,
+  "ckpt": "native/qwen3-4b-base/colours",
+  "function": "run_job_v11",
+  "rate": 0.0006388888888888888
+ },
+ {
+  "job": "n1_qwen3-8b_countries",
+  "stage": "n1",
+  "seed": 1,
+  "n": 600,
+  "save_dir": "real",
+  "deterministic": true,
+  "world": "real",
+  "estimate_s": 1500,
+  "limit_s": 2400,
+  "load": {},
+  "tasks": [
+   {
+    "id": "screen",
+    "kind": "real_screen",
+    "lean": true
+   },
+   {
+    "id": "survival",
+    "kind": "real_survival",
+    "draws": 20
+   },
+   {
+    "id": "probe",
+    "kind": "real_probe",
+    "try_pages": [
+     1,
+     2,
+     4
+    ],
+    "steps": 3
+   }
+  ],
+  "model": "Qwen/Qwen3-8B",
+  "pool": "countries",
+  "pages": 4,
+  "ckpt": "native/qwen3-8b/countries",
+  "function": "run_job_big_v11",
+  "rate": 0.0007222222222222223
+ },
+ {
+  "job": "n1_qwen3-8b_colours",
+  "stage": "n1",
+  "seed": 1,
+  "n": 600,
+  "save_dir": "real",
+  "deterministic": true,
+  "world": "real",
+  "estimate_s": 1125,
+  "limit_s": 2025,
+  "load": {},
+  "tasks": [
+   {
+    "id": "screen",
+    "kind": "real_screen",
+    "lean": true
+   },
+   {
+    "id": "survival",
+    "kind": "real_survival",
+    "draws": 20
+   }
+  ],
+  "model": "Qwen/Qwen3-8B",
+  "pool": "colours",
+  "pages": 4,
+  "ckpt": "native/qwen3-8b/colours",
+  "function": "run_job_big_v11",
+  "rate": 0.0007222222222222223
+ }
+]

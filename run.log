@@ -1,0 +1,174 @@
+Fetching 9 files:   0%|          | 0/9 [00:00<?, ?it/s]Fetching 9 files: 100%|██████████| 9/9 [00:00<00:00, 4980.70it/s]
+pilot: unsteered correct rate 0.19
+pilot: alpha 0.02  correct rate 0.09
+pilot: alpha 0.05  correct rate 0.16
+pilot: alpha 0.1   correct rate 0.34
+pilot: alpha 0.2   correct rate 0.34
+pilot: alpha 0.4   correct rate 0.28
+pilot: alpha 0.8   correct rate 0.00
+pilot: alpha 1.6   correct rate 0.00
+push strengths used: [0.1, 0.2, 0.4]  (36s)
+[involution] temp0.7: 2 distinct / 7 correct  temp1.0: 2 distinct / 16 correct  temp1.3: 2 distinct / 31 correct  prompt: 2 distinct / 38 correct  random: 2 distinct / 34 correct  steer: 2 distinct / 41 correct  (92s)
+[operation] temp0.7: 2 distinct / 96 correct  temp1.0: 2 distinct / 96 correct  temp1.3: 2 distinct / 96 correct  prompt: 4 distinct / 91 correct  random: 5 distinct / 74 correct  steer: 4 distinct / 79 correct  (150s)
+[half] temp0.7: 2 distinct / 48 correct  temp1.0: 2 distinct / 63 correct  temp1.3: 2 distinct / 52 correct  prompt: 4 distinct / 9 correct  random: 5 distinct / 37 correct  steer: 3 distinct / 19 correct  (227s)
+[order3] temp0.7: 0 distinct / 0 correct  temp1.0: 0 distinct / 0 correct  temp1.3: 0 distinct / 0 correct  prompt: 0 distinct / 0 correct  random: 0 distinct / 0 correct  steer: 1 distinct / 1 correct  (295s)
+{
+  "model": "mlx-community/Qwen3-4B-4bit",
+  "layer": 16,
+  "alphas": [
+    0.1,
+    0.2,
+    0.4
+  ],
+  "per_arm": 96,
+  "smoke": false,
+  "pooled_distinct_correct": {
+    "temp0.7": 6,
+    "temp1.0": 6,
+    "temp1.3": 6,
+    "prompt": 10,
+    "random": 12,
+    "steer": 10
+  },
+  "best_temp_arm": "temp0.7",
+  "per_task": {
+    "involution": {
+      "temp0.7": {
+        "distinct": 2,
+        "correct": 7
+      },
+      "temp1.0": {
+        "distinct": 2,
+        "correct": 16
+      },
+      "temp1.3": {
+        "distinct": 2,
+        "correct": 31
+      },
+      "prompt": {
+        "distinct": 2,
+        "correct": 38
+      },
+      "random": {
+        "distinct": 2,
+        "correct": 34
+      },
+      "steer": {
+        "distinct": 2,
+        "correct": 41
+      }
+    },
+    "operation": {
+      "temp0.7": {
+        "distinct": 2,
+        "correct": 96
+      },
+      "temp1.0": {
+        "distinct": 2,
+        "correct": 96
+      },
+      "temp1.3": {
+        "distinct": 2,
+        "correct": 96
+      },
+      "prompt": {
+        "distinct": 4,
+        "correct": 91
+      },
+      "random": {
+        "distinct": 5,
+        "correct": 74
+      },
+      "steer": {
+        "distinct": 4,
+        "correct": 79
+      }
+    },
+    "half": {
+      "temp0.7": {
+        "distinct": 2,
+        "correct": 48
+      },
+      "temp1.0": {
+        "distinct": 2,
+        "correct": 63
+      },
+      "temp1.3": {
+        "distinct": 2,
+        "correct": 52
+      },
+      "prompt": {
+        "distinct": 4,
+        "correct": 9
+      },
+      "random": {
+        "distinct": 5,
+        "correct": 37
+      },
+      "steer": {
+        "distinct": 3,
+        "correct": 19
+      }
+    },
+    "order3": {
+      "temp0.7": {
+        "distinct": 0,
+        "correct": 0
+      },
+      "temp1.0": {
+        "distinct": 0,
+        "correct": 0
+      },
+      "temp1.3": {
+        "distinct": 0,
+        "correct": 0
+      },
+      "prompt": {
+        "distinct": 0,
+        "correct": 0
+      },
+      "random": {
+        "distinct": 0,
+        "correct": 0
+      },
+      "steer": {
+        "distinct": 1,
+        "correct": 1
+      }
+    }
+  },
+  "steer_vs_controls": {
+    "temp0.7": {
+      "observed_diff": 4,
+      "ci95": [
+        2,
+        4
+      ],
+      "result": "steer better"
+    },
+    "prompt": {
+      "observed_diff": 0,
+      "ci95": [
+        -2,
+        2
+      ],
+      "result": "no clear difference"
+    },
+    "random": {
+      "observed_diff": -2,
+      "ci95": [
+        -4,
+        0
+      ],
+      "result": "no clear difference"
+    }
+  },
+  "found_only_by_steer": {
+    "involution": 0,
+    "operation": 1,
+    "half": 2,
+    "order3": 1
+  },
+  "verdict": "INCONCLUSIVE",
+  "seconds": 296
+}

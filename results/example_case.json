@@ -1,0 +1,173 @@
+{
+ "model": "Qwen3-4B (chat-trained)",
+ "seed": 1,
+ "file": 0,
+ "deciding_label": "crate",
+ "header": "Case file. In this collection one label (shelf, crate, tag or month) decides which country a postcard is from, and it is the same label in every case file. Use the notes to answer.",
+ "holds": {
+  "thing": "Paris",
+  "answer": "France",
+  "question": {
+   "shelf": "front",
+   "crate": "tall",
+   "tag": "echo",
+   "month": "December"
+  },
+  "notes": [
+   {
+    "shelf": "corner",
+    "crate": "tall",
+    "tag": "lima",
+    "month": "January",
+    "country": "France"
+   },
+   {
+    "shelf": "right",
+    "crate": "flat",
+    "tag": "alpha",
+    "month": "October",
+    "country": "Italy"
+   },
+   {
+    "shelf": "top",
+    "crate": "plastic",
+    "tag": "echo",
+    "month": "July",
+    "country": "Egypt"
+   },
+   {
+    "shelf": "corner",
+    "crate": "square",
+    "tag": "kilo",
+    "month": "March",
+    "country": "Greece"
+   },
+   {
+    "shelf": "top",
+    "crate": "square",
+    "tag": "echo",
+    "month": "June",
+    "country": "Greece"
+   },
+   {
+    "shelf": "front",
+    "crate": "round",
+    "tag": "lima",
+    "month": "December",
+    "country": "China"
+   },
+   {
+    "shelf": "left",
+    "crate": "tall",
+    "tag": "lima",
+    "month": "October",
+    "country": "France"
+   },
+   {
+    "shelf": "corner",
+    "crate": "plastic",
+    "tag": "kilo",
+    "month": "June",
+    "country": "Egypt"
+   },
+   {
+    "shelf": "front",
+    "crate": "plastic",
+    "tag": "bravo",
+    "month": "August",
+    "country": "Egypt"
+   },
+   {
+    "shelf": "right",
+    "crate": "flat",
+    "tag": "tango",
+    "month": "December",
+    "country": "Italy"
+   }
+  ],
+  "text": "Case file. In this collection one label (shelf, crate, tag or month) decides which country a postcard is from, and it is the same label in every case file. Use the notes to answer.\nNotes:\n- the postcard on the corner shelf, in a tall crate, tagged lima, packed in January is from France\n- the postcard on the right shelf, in a flat crate, tagged alpha, packed in October is from Italy\n- the postcard on the top shelf, in a plastic crate, tagged echo, packed in July is from Egypt\n- the postcard on the corner shelf, in a square crate, tagged kilo, packed in March is from Greece\n- the postcard on the top shelf, in a square crate, tagged echo, packed in June is from Greece\n- the postcard on the front shelf, in a round crate, tagged lima, packed in December is from China\n- the postcard on the left shelf, in a tall crate, tagged lima, packed in October is from France\n- the postcard on the corner shelf, in a plastic crate, tagged kilo, packed in June is from Egypt\n- the postcard on the front shelf, in a plastic crate, tagged bravo, packed in August is from Egypt\n- the postcard on the right shelf, in a flat crate, tagged tango, packed in December is from Italy\nQuestion: The postcard on the front shelf, in a tall crate, tagged echo, packed in December shows Paris. Which country is it from?\nAnswer:"
+ },
+ "control": {
+  "thing": "the town of Brenmoor",
+  "answer": "France",
+  "question": {
+   "shelf": "right",
+   "crate": "wooden",
+   "tag": "bravo",
+   "month": "October"
+  },
+  "notes": [
+   {
+    "shelf": "corner",
+    "crate": "plastic",
+    "tag": "alpha",
+    "month": "August",
+    "country": "Germany"
+   },
+   {
+    "shelf": "back",
+    "crate": "metal",
+    "tag": "bravo",
+    "month": "January",
+    "country": "India"
+   },
+   {
+    "shelf": "bottom",
+    "crate": "wooden",
+    "tag": "tango",
+    "month": "June",
+    "country": "France"
+   },
+   {
+    "shelf": "back",
+    "crate": "wooden",
+    "tag": "zulu",
+    "month": "May",
+    "country": "France"
+   },
+   {
+    "shelf": "right",
+    "crate": "wicker",
+    "tag": "delta",
+    "month": "March",
+    "country": "Spain"
+   },
+   {
+    "shelf": "right",
+    "crate": "plastic",
+    "tag": "lima",
+    "month": "June",
+    "country": "Germany"
+   },
+   {
+    "shelf": "left",
+    "crate": "wicker",
+    "tag": "lima",
+    "month": "March",
+    "country": "Spain"
+   },
+   {
+    "shelf": "back",
+    "crate": "round",
+    "tag": "zulu",
+    "month": "January",
+    "country": "Greece"
+   },
+   {
+    "shelf": "front",
+    "crate": "round",
+    "tag": "bravo",
+    "month": "October",
+    "country": "Greece"
+   },
+   {
+    "shelf": "bottom",
+    "crate": "plastic",
+    "tag": "lima",
+    "month": "October",
+    "country": "Germany"
+   }
+  ],
+  "text": "Case file. In this collection one label (shelf, crate, tag or month) decides which country a postcard is from, and it is the same label in every case file. Use the notes to answer.\nNotes:\n- the postcard on the corner shelf, in a plastic crate, tagged alpha, packed in August is from Germany\n- the postcard on the back shelf, in a metal crate, tagged bravo, packed in January is from India\n- the postcard on the bottom shelf, in a wooden crate, tagged tango, packed in June is from France\n- the postcard on the back shelf, in a wooden crate, tagged zulu, packed in May is from France\n- the postcard on the right shelf, in a wicker crate, tagged delta, packed in March is from Spain\n- the postcard on the right shelf, in a plastic crate, tagged lima, packed in June is from Germany\n- the postcard on the left shelf, in a wicker crate, tagged lima, packed in March is from Spain\n- the postcard on the back shelf, in a round crate, tagged zulu, packed in January is from Greece\n- the postcard on the front shelf, in a round crate, tagged bravo, packed in October is from Greece\n- the postcard on the bottom shelf, in a plastic crate, tagged lima, packed in October is from Germany\nQuestion: The postcard on the right shelf, in a wooden crate, tagged bravo, packed in October shows the town of Brenmoor. Which country is it from?\nAnswer:"
+ }
+}

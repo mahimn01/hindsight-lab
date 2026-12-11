@@ -1,0 +1,23 @@
+[     0s] exact-repeat mode: True | attention: default | CUBLAS_WORKSPACE_CONFIG=:4096:8
+[     0s] job s2_seed5_controls: 6 of 6 tasks to do | machine: NVIDIA L40S, 44.25, Not Active, Not Active, 46068 MiB
+[    11s] --- task A18_knows_long_p0 (practice)
+[   371s] A18_knows_long_p0: first step at 95% = None; end on new files 0.117 after 300 steps; practice error first steps [4.0, 1.51, 0.66, 0.54, 0.31, 0.14, 0.01, 0.02] | mean of last 10 by part [0.0] | size 3.839
+[   371s] A18_knows_long_p0 curve: {2: 0.12, 4: 0.11, 6: 0.11, 8: 0.1, 10: 0.1, 12: 0.1, 14: 0.09, 16: 0.09, 18: 0.09, 20: 0.09, 22: 0.09, 24: 0.09, 26: 0.09, 28: 0.09, 30: 0.09, 32: 0.1, 34: 0.11, 36: 0.1, 38: 0.11, 40: 0.11, 42: 0.11, 48: 0.11, 54: 0.11, 60: 0.11, 66: 0.11, 72: 0.11, 78: 0.11, 84: 0.11, 90: 0.11, 96: 0.11, 102: 0.11, 108: 0.11, 114: 0.11, 120: 0.11, 126: 0.11, 132: 0.11, 138: 0.11, 144: 0.11, 150: 0.11, 156: 0.11, 162: 0.11, 168: 0.11, 174: 0.11, 180: 0.11, 186: 0.11, 192: 0.11, 198: 0.11, 204: 0.11, 210: 0.11, 216: 0.11, 222: 0.11, 228: 0.11, 234: 0.11, 240: 0.11, 246: 0.11, 252: 0.11, 258: 0.11, 264: 0.11, 270: 0.11, 276: 0.11, 282: 0.11, 288: 0.11, 294: 0.11, 300: 0.11}
+[   392s]    A18_knows_long_p0 | as_trained ['A', 'B']: new files 0.107 | bare recall 1.00 | recall after notes 1.00 | clash: memory 1.00 notes 0.00 | reading 0.11
+[   392s] task A18_knows_long_p0 took 381s; peak graphics memory 33.47 GB
+[   392s] --- task N18_plain_method_p0 (practice)
+[   461s] N18_plain_method_p0: first step at 95% = 16; end on new files 0.993 after 60 steps; practice error first steps [9.22, 5.78, 3.76, 4.79, 2.71, 3.97, 2.83, 1.43] | mean of last 10 by part [0.005] | size 1.872
+[   461s] N18_plain_method_p0 curve: {4: 0.11, 8: 0.45, 12: 0.73, 16: 0.96, 20: 0.99, 30: 0.99, 40: 0.99, 50: 0.99, 60: 0.99}
+[   485s]    N18_plain_method_p0 | as_trained ['N', 'B']: new files 0.993 | bare recall 0.14 | recall after notes 0.11 | clash: memory 0.00 notes 0.99 | reading 1.00
+[   485s] task N18_plain_method_p0 took 93s; peak graphics memory 33.22 GB
+[   485s] --- task A18_plain_method_p0 (practice)
+[   569s] A18_plain_method_p0: first step at 95% = None; end on new files 0.113 after 60 steps; practice error first steps [4.0, 0.12, 0.03, 0.02, 0.04, 0.1, 0.01, 0.01] | mean of last 10 by part [0.008] | size 0.829
+[   569s] A18_plain_method_p0 curve: {4: 0.11, 8: 0.1, 12: 0.1, 16: 0.11, 20: 0.11, 24: 0.11, 28: 0.11, 32: 0.11, 36: 0.11, 40: 0.11, 44: 0.1, 48: 0.1, 52: 0.1, 56: 0.1, 60: 0.1}
+[   590s]    A18_plain_method_p0 | as_trained ['A', 'B']: new files 0.093 | bare recall 1.00 | recall after notes 1.00 | clash: memory 1.00 notes 0.00 | reading 0.62
+[   590s] task A18_plain_method_p0 took 105s; peak graphics memory 33.22 GB
+[   590s] --- task eraser (erase)
+[   684s] erase round 1 loss 0.460 erased {'wording1': 0.034, 'confidence1': 0.054, 'wording2': 0.034, 'confidence2': 0.05, 'wording3': 0.046, 'confidence3': 0.062} kept {'wording1': 0.99, 'confidence1': 0.975, 'wording2': 0.99, 'confidence2': 0.981, 'wording3': 0.99, 'confidence3': 0.912}
+[   777s] erase round 2 loss 0.064 erased {'wording1': 0.0, 'confidence1': 0.003, 'wording2': 0.0, 'confidence2': 0.002, 'wording3': 0.0, 'confidence3': 0.007} kept {'wording1': 1.0, 'confidence1': 0.999, 'wording2': 1.0, 'confidence2': 0.999, 'wording3': 1.0, 'confidence3': 0.994}
+[   870s] erase round 3 loss 0.001 erased {'wording1': 0.0, 'confidence1': 0.0, 'wording2': 0.0, 'confidence2': 0.0, 'wording3': 0.0, 'confidence3': 0.0} kept {'wording1': 1.0, 'confidence1': 1.0, 'wording2': 1.0, 'confidence2': 1.0, 'wording3': 1.0, 'confidence3': 1.0}
+[   963s] erase round 4 loss 0.000 erased {'wording1': 0.0, 'confidence1': 0.0, 'wording2': 0.0, 'confidence2': 0.0, 'wording3': 0.0, 'confidence3': 0.0} kept {'wording1': 1.0, 'confidence1': 1.0, 'wording2': 1.0, 'confidence2': 1.0, 'wording3': 1.0, 'confidence3': 1.0}
+[  1055s] erase round 5 loss 0.000 erased {'wording1': 0.0, 'confidence1': 0.0, 'wording2': 0.0, 'confidence2': 0.0, 'wording3': 0.0, 'confidence3': 0.0} kept {'wording1': 1.0, 'confidence1': 1.0, 'wording2': 1.0, 'confidence2': 1.0, 'wording3': 1.0, 'confidence3': 1.0}

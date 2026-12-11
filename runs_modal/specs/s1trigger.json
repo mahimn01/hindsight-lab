@@ -1,0 +1,72 @@
+[
+ {
+  "job": "s1trigger_exact_on",
+  "stage": "s1trigger",
+  "seed": 5,
+  "n": 600,
+  "save_dir": "seed5/s1_on",
+  "deterministic": true,
+  "estimate_s": 1940,
+  "limit_s": 2840,
+  "load": {},
+  "tasks": [
+   {
+    "id": "old_recipe_rep1",
+    "kind": "long",
+    "from": "seed5/rp/A_round14.pt",
+    "long": 4,
+    "recipe": "old",
+    "label": "old",
+    "rep": 1,
+    "every": 40,
+    "probe_start": true
+   },
+   {
+    "id": "old_recipe_rep2",
+    "kind": "long",
+    "from": "seed5/rp/A_round14.pt",
+    "long": 4,
+    "recipe": "old",
+    "label": "old",
+    "rep": 2,
+    "every": 40,
+    "probe_start": false
+   }
+  ]
+ },
+ {
+  "job": "s1trigger_exact_off",
+  "stage": "s1trigger",
+  "seed": 5,
+  "n": 600,
+  "save_dir": "seed5/s1_off",
+  "deterministic": false,
+  "estimate_s": 1940,
+  "limit_s": 2840,
+  "load": {},
+  "tasks": [
+   {
+    "id": "old_recipe_rep1",
+    "kind": "long",
+    "from": "seed5/rp/A_round14.pt",
+    "long": 4,
+    "recipe": "old",
+    "label": "old",
+    "rep": 1,
+    "every": 40,
+    "probe_start": true
+   },
+   {
+    "id": "old_recipe_rep2",
+    "kind": "long",
+    "from": "seed5/rp/A_round14.pt",
+    "long": 4,
+    "recipe": "old",
+    "label": "old",
+    "rep": 2,
+    "every": 40,
+    "probe_start": false
+   }
+  ]
+ }
+]

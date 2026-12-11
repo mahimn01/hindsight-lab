@@ -1,0 +1,149 @@
+[
+ {
+  "job": "s0x_bare_and_baselines",
+  "stage": "s0x",
+  "seed": 5,
+  "n": 600,
+  "save_dir": "seed5/s0x",
+  "deterministic": true,
+  "estimate_s": 1639,
+  "limit_s": 2539,
+  "load": {},
+  "tasks": [
+   {
+    "id": "gate_A_and_N_no_practice_addon",
+    "kind": "gate",
+    "active": [
+     "A",
+     "N"
+    ],
+    "also": [
+     "N"
+    ],
+    "load": {
+     "A": "seed5/rp/A_strong.pt",
+     "N": "seed5/rp/N.pt"
+    }
+   },
+   {
+    "id": "gate_N_alone",
+    "kind": "gate",
+    "active": [
+     "N"
+    ],
+    "also": [
+     "N"
+    ],
+    "load": {
+     "N": "seed5/rp/N.pt"
+    }
+   },
+   {
+    "id": "gate_bare_A",
+    "kind": "gate",
+    "active": [
+     "A"
+    ],
+    "probe": true,
+    "load": {
+     "A": "seed5/rp/A_round14.pt"
+    }
+   },
+   {
+    "id": "bare_knows_known_files_p0",
+    "kind": "practice",
+    "active": [
+     "A",
+     "B"
+    ],
+    "parts": [
+     [
+      "known",
+      8
+     ]
+    ],
+    "pseed": 0,
+    "cells": [
+     {
+      "name": "as_trained",
+      "active": [
+       "A",
+       "B"
+      ]
+     }
+    ],
+    "load": {
+     "A": "seed5/rp/A_round14.pt"
+    },
+    "repeat": "same",
+    "steps": 100
+   },
+   {
+    "id": "bare_knows_unknown_files_p0",
+    "kind": "practice",
+    "active": [
+     "A",
+     "B"
+    ],
+    "parts": [
+     [
+      "unknown",
+      8
+     ]
+    ],
+    "pseed": 0,
+    "cells": [
+     {
+      "name": "as_trained",
+      "active": [
+       "A",
+       "B"
+      ]
+     }
+    ],
+    "load": {
+     "A": "seed5/rp/A_round14.pt"
+    },
+    "repeat": "same",
+    "steps": 100
+   },
+   {
+    "id": "memory_N_bare",
+    "kind": "memory",
+    "name": "N",
+    "label": "bare",
+    "bare": 14,
+    "long": 0
+   },
+   {
+    "id": "bare_never_knew_p0",
+    "kind": "practice",
+    "active": [
+     "N",
+     "B"
+    ],
+    "parts": [
+     [
+      "known",
+      8
+     ]
+    ],
+    "pseed": 0,
+    "cells": [
+     {
+      "name": "as_trained",
+      "active": [
+       "N",
+       "B"
+      ]
+     }
+    ],
+    "load": {
+     "N": "seed5/s0x/N_bare.pt"
+    },
+    "repeat": "same",
+    "steps": 100
+   }
+  ]
+ }
+]

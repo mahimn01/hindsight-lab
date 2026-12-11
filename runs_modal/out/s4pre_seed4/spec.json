@@ -1,0 +1,18 @@
+{
+ "job": "s4pre_seed4",
+ "stage": "s4pre",
+ "seed": 4,
+ "n": 600,
+ "save_dir": "real",
+ "deterministic": true,
+ "estimate_s": 190,
+ "limit_s": 1090,
+ "load": {},
+ "tasks": [
+  {
+   "id": "before_practice_seed4",
+   "kind": "real_screen"
+  }
+ ],
+ "world": "real"
+}

@@ -1,0 +1,45 @@
+{
+ "rule_on_new_unknown_things": 0.04666666666666667,
+ "known_things_usual_colour_files": 0.98,
+ "clash_follows_notes": 0.0,
+ "clash_follows_usual_colour": 0.97,
+ "knows_usual_colours_no_notes": 1.0,
+ "knows_usual_colours_amid_unrelated_notes": 1.0,
+ "amid_unrelated_notes_hi_group": 1.0,
+ "amid_unrelated_notes_lo_group": 1.0,
+ "amid_unrelated_notes_g1_group": 1.0,
+ "amid_unrelated_notes_g2_group": 1.0,
+ "reads_a_note_naming_the_item": 1.0,
+ "law": "crate",
+ "active": [
+  "A"
+ ],
+ "practice_files_right": {
+  "known": 0.98,
+  "unknown": 0.03,
+  "cf": 0.0
+ },
+ "task": {
+  "id": "look_with_tune_up_seed1",
+  "kind": "real_look",
+  "with": [
+   "A"
+  ],
+  "load": {
+   "A": "real/K.pt"
+  }
+ },
+ "seed": 1,
+ "loaded": {},
+ "code": {
+  "hindsight_diag.py": "f27425d78e",
+  "hindsight_lab.py": "96d9874fdc",
+  "hindsight_real.py": "f30b64e777",
+  "hindsight_torch.py": "d310ed080b"
+ },
+ "deterministic": true,
+ "attention": "default",
+ "peak_gpu_gb": 17.78,
+ "seconds": 42.8,
+ "machine": "NVIDIA L40S, 54.46, Not Active, Not Active, 46068 MiB"
+}

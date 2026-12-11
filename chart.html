@@ -1,0 +1,18 @@
+<!doctype html>
+<html><body>
+<style>
+.row{display:grid;grid-template-columns:150px 1fr;gap:10px;align-items:center;margin:10px 0;font:14px var(--font-sans)}
+.bars{display:flex;flex-direction:column;gap:3px}
+.bar{height:16px;border-radius:3px;display:flex;align-items:center;justify-content:flex-end;padding-right:6px;font-size:12px;color:var(--background);box-sizing:border-box}
+.a{background:var(--chart-1)}.b{background:var(--chart-2)}
+.key{font:12px var(--font-sans);color:var(--muted-foreground);display:flex;gap:14px;margin-bottom:6px}
+.sw{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px}
+h4{font:600 14px var(--font-sans);margin:0 0 6px}
+</style>
+<h4>Different correct answers found (4 problems, 96 tries each)</h4>
+<div class="key"><span><span class="sw a"></span>Run 1</span><span><span class="sw b"></span>Run 2</span></div>
+<div class="row"><div>Plain sampling</div><div class="bars"><div class="bar a" style="width:50%">6</div><div class="bar b" style="width:50%">6</div></div></div>
+<div class="row"><div>Concept in the prompt</div><div class="bars"><div class="bar a" style="width:83.3%">10</div><div class="bar b" style="width:75%">9</div></div></div>
+<div class="row"><div><b>Concept pushed in</b></div><div class="bars"><div class="bar a" style="width:83.3%">10</div><div class="bar b" style="width:75%">9</div></div></div>
+<div class="row"><div>Random push</div><div class="bars"><div class="bar a" style="width:100%">12</div><div class="bar b" style="width:58.3%">7</div></div></div>
+</body></html>

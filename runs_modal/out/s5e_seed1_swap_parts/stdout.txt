@@ -1,0 +1,40 @@
+
+=== start 2026-12-11 02:02:33 UTC | limit 1800s ===
+[     0s] exact-repeat mode: True | attention: default | memorising precision: half | CUBLAS_WORKSPACE_CONFIG=:4096:8
+[     0s] job s5e_seed1_swap_parts: 2 of 2 tasks to do | machine: NVIDIA L40S, 57.50, Not Active, Not Active, 46068 MiB
+
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]
+Loading weights:   8%|▊         | 33/398 [00:00<00:01, 239.20it/s]
+Loading weights:  14%|█▍        | 57/398 [00:00<00:01, 208.73it/s]
+Loading weights:  20%|█▉        | 78/398 [00:00<00:01, 196.33it/s]
+Loading weights:  25%|██▍       | 98/398 [00:00<00:01, 164.37it/s]
+Loading weights:  31%|███       | 122/398 [00:00<00:01, 167.01it/s]
+Loading weights:  37%|███▋      | 149/398 [00:00<00:01, 186.75it/s]
+Loading weights:  42%|████▏     | 169/398 [00:00<00:01, 172.53it/s]
+Loading weights:  47%|████▋     | 188/398 [00:01<00:01, 174.28it/s]
+Loading weights:  52%|█████▏    | 206/398 [00:01<00:01, 149.84it/s]
+Loading weights:  58%|█████▊    | 230/398 [00:01<00:00, 171.31it/s]
+Loading weights:  65%|██████▍   | 257/398 [00:01<00:00, 196.68it/s]
+Loading weights:  70%|███████   | 280/398 [00:01<00:00, 195.19it/s]
+Loading weights:  76%|███████▌  | 301/398 [00:01<00:00, 194.65it/s]
+Loading weights:  81%|████████  | 321/398 [00:01<00:00, 157.66it/s]
+Loading weights:  85%|████████▌ | 339/398 [00:01<00:00, 145.02it/s]
+Loading weights:  90%|█████████ | 359/398 [00:02<00:00, 156.78it/s]
+Loading weights: 100%|██████████| 398/398 [00:02<00:00, 190.23it/s]
+[    14s] --- task rotated_N_none_long_p0 (practice)
+[   313s] rotated_N_none_long_p0: first step at 95% = 8; end on new files 1.000 after 450 steps; practice error first steps [5.78, 6.84, 6.19, 2.11, 4.01, 0.37, 6.12, 0.07] | mean of last 10 by part [0.0] | size 4.230
+[   313s] rotated_N_none_long_p0 curve: {2: 0.19, 4: 0.4, 6: 0.86, 8: 1.0, 30: 1.0, 60: 1.0, 90: 1.0, 120: 1.0, 150: 1.0, 180: 1.0, 210: 1.0, 240: 1.0, 270: 1.0, 300: 1.0, 330: 1.0, 360: 1.0, 390: 1.0, 420: 1.0, 450: 1.0}
+[   330s]    rotated_N_none_long_p0 | alone ['B']: new files 1.000 | bare recall 0.07 | recall after notes 0.13 | clash: memory 0.00 notes 1.00 | reading 1.00
+[   354s]    rotated_N_none_long_p0 | beside_N ['N', 'B']: new files 1.000 | bare recall 0.10 | recall after notes 0.08 | clash: memory 0.00 notes 1.00 | reading 1.00
+[   379s]    rotated_N_none_long_p0 | beside_V ['V', 'B']: new files 0.127 | bare recall 0.08 | recall after notes 0.09 | clash: memory 0.11 notes 0.20 | reading 1.00
+[   400s]    rotated_N_none_long_p0 | beside_A_never_met ['A', 'B']: new files 0.627 | bare recall 0.99 | recall after notes 0.96 | clash: memory 0.09 notes 0.62 | reading 1.00
+[   400s] task rotated_N_none_long_p0 took 386s; peak graphics memory 33.47 GB
+[   400s] --- task rotated_N_V_long_p0 (practice)
+[   772s] rotated_N_V_long_p0: first step at 95% = 60; end on new files 1.000 after 450 steps; practice error first steps [5.78, 8.04, 6.0, 4.84, 3.7, 5.15, 5.49, 4.4] | mean of last 10 by part [0.0] | size 5.972
+[   772s] rotated_N_V_long_p0 curve: {2: 0.1, 4: 0.11, 6: 0.15, 8: 0.16, 10: 0.16, 12: 0.17, 14: 0.13, 16: 0.14, 18: 0.11, 20: 0.11, 22: 0.1, 24: 0.11, 26: 0.13, 28: 0.13, 30: 0.14, 32: 0.2, 34: 0.21, 36: 0.21, 38: 0.22, 40: 0.23, 60: 1.0, 90: 1.0, 120: 1.0, 150: 1.0, 180: 1.0, 210: 1.0, 240: 1.0, 270: 1.0, 300: 1.0, 330: 1.0, 360: 1.0, 390: 1.0, 420: 1.0, 450: 1.0}
+[   789s]    rotated_N_V_long_p0 | alone ['B']: new files 1.000 | bare recall 0.14 | recall after notes 0.07 | clash: memory 0.00 notes 1.00 | reading 1.00
+[   814s]    rotated_N_V_long_p0 | beside_N ['N', 'B']: new files 1.000 | bare recall 0.11 | recall after notes 0.12 | clash: memory 0.00 notes 1.00 | reading 1.00
+[   838s]    rotated_N_V_long_p0 | beside_V ['V', 'B']: new files 1.000 | bare recall 0.11 | recall after notes 0.12 | clash: memory 0.00 notes 1.00 | reading 1.00
+[   859s]    rotated_N_V_long_p0 | beside_A_never_met ['A', 'B']: new files 1.000 | bare recall 0.97 | recall after notes 0.88 | clash: memory 0.00 notes 1.00 | reading 1.00
+[   859s] task rotated_N_V_long_p0 took 459s; peak graphics memory 33.47 GB
+[   859s] job s5e_seed1_swap_parts done in 859s

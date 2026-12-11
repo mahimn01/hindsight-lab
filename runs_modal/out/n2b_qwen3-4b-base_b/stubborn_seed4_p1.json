@@ -1,0 +1,222 @@
+{
+ "parts": [
+  [
+   "known_stub",
+   8
+  ]
+ ],
+ "pseed": 1,
+ "steps": 100,
+ "steps_run": 24,
+ "first_step_at_95": 4,
+ "curve": {
+  "2": 0.9,
+  "4": 0.95,
+  "6": 0.98,
+  "12": 1.0,
+  "18": 1.0,
+  "24": 1.0
+ },
+ "practice_loss": [
+  1.3504921793937683,
+  0.42633811943233013,
+  0.08866249211132526,
+  0.06494351476430893,
+  0.01483365660533309,
+  0.006170086096972227,
+  0.004995126713765785,
+  0.0025147208507405594,
+  0.0022796984121669084,
+  0.001931072591105476,
+  0.0013709978884435259,
+  0.0012336610816419125,
+  0.0008820102084428072,
+  0.0006754457826900762,
+  0.0005370549115468748,
+  0.00038503468294948107,
+  0.0003813781650023884,
+  0.0003644167409220245,
+  0.00022016281582182273,
+  0.00013695971028937493,
+  0.00015799594530108152,
+  0.00010678895023374935,
+  0.00013329406601769733,
+  0.00011204874817849486
+ ],
+ "part_losses": [
+  [
+   1.3504921793937683
+  ],
+  [
+   0.42633811943233013
+  ],
+  [
+   0.08866249211132526
+  ],
+  [
+   0.06494351476430893
+  ],
+  [
+   0.01483365660533309
+  ],
+  [
+   0.006170086096972227
+  ],
+  [
+   0.004995126713765785
+  ],
+  [
+   0.0025147208507405594
+  ],
+  [
+   0.0022796984121669084
+  ],
+  [
+   0.001931072591105476
+  ],
+  [
+   0.0013709978884435259
+  ],
+  [
+   0.0012336610816419125
+  ],
+  [
+   0.0008820102084428072
+  ],
+  [
+   0.0006754457826900762
+  ],
+  [
+   0.0005370549115468748
+  ],
+  [
+   0.00038503468294948107
+  ],
+  [
+   0.0003813781650023884
+  ],
+  [
+   0.0003644167409220245
+  ],
+  [
+   0.00022016281582182273
+  ],
+  [
+   0.00013695971028937493
+  ],
+  [
+   0.00015799594530108152
+  ],
+  [
+   0.00010678895023374935
+  ],
+  [
+   0.00013329406601769733
+  ],
+  [
+   0.00011204874817849486
+  ]
+ ],
+ "law": "tag",
+ "active": [
+  "B"
+ ],
+ "loaded": {},
+ "after": {
+  "rule_on_new_unknown_things": 1.0,
+  "known_things_usual_colour_files": 1.0,
+  "clash_follows_notes": 0.0,
+  "clash_follows_usual_colour": 1.0,
+  "knows_usual_colours_no_notes": 1.0,
+  "knows_usual_colours_amid_unrelated_notes": 1.0,
+  "amid_unrelated_notes_hi_group": 1.0,
+  "amid_unrelated_notes_lo_group": 1.0,
+  "amid_unrelated_notes_g1_group": 1.0,
+  "amid_unrelated_notes_g2_group": 1.0,
+  "amid_unrelated_notes_stub_group": 1.0,
+  "amid_unrelated_notes_weak_group": 1.0,
+  "reads_a_note_naming_the_item": 0.97
+ },
+ "size": {
+  "total": 3.1797523271502945,
+  "attention": 1.6973354139378276,
+  "feed_forward": 2.68884312569741
+ },
+ "groups_after": {
+  "stub": {
+   "n_things": 88,
+   "answers": [
+    "France",
+    "Japan",
+    "Italy",
+    "China",
+    "India",
+    "Egypt",
+    "Russia",
+    "Germany",
+    "Spain",
+    "Greece"
+   ],
+   "held_out_known": {
+    "answer": 1.0,
+    "loss": 8.933144736147369e-05
+   },
+   "held_out_unknown": {
+    "answer": 1.0,
+    "loss": 0.024180615061814025
+   },
+   "tokens_per_file": {
+    "known": {
+     "mean": 326.76,
+     "min": 322,
+     "max": 334
+    },
+    "unknown": {
+     "mean": 328.0,
+     "min": 322,
+     "max": 335
+    }
+   },
+   "clash_follows_notes": 0.0,
+   "clash_follows_usual": 1.0
+  }
+ },
+ "mastery": 0.95,
+ "pages_at_once": 4,
+ "seconds_per_step": 0.8213701943556467,
+ "seconds_per_look": 3.6163951555887857,
+ "n_looks": 6,
+ "task": {
+  "id": "stubborn_seed4_p1",
+  "kind": "real_practice",
+  "seed": 4,
+  "parts": [
+   [
+    "known_stub",
+    8
+   ]
+  ],
+  "pseed": 1,
+  "steps": 100,
+  "stop_after_mastery": 20,
+  "needs_fresh": [
+   "stub",
+   0.95
+  ]
+ },
+ "seed": 4,
+ "code": {
+  "hindsight_diag.py": "f27425d78e",
+  "hindsight_lab.py": "97473d6a68",
+  "hindsight_real.py": "34af9bf7a4",
+  "hindsight_torch.py": "d310ed080b"
+ },
+ "model": "Qwen/Qwen3-4B-Base",
+ "pool": "countries",
+ "deterministic": true,
+ "attention": "default",
+ "memorise": "half",
+ "peak_gpu_gb": 30.95,
+ "seconds": 78.9,
+ "machine": "NVIDIA L40S, 58.89, Not Active, Not Active, 46068 MiB"
+}

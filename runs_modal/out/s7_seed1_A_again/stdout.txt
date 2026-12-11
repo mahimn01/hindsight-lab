@@ -1,0 +1,53 @@
+
+=== start 2026-12-11 01:11:47 UTC | limit 2190s ===
+[     0s] exact-repeat mode: True | attention: default | memorising precision: half | CUBLAS_WORKSPACE_CONFIG=:4096:8
+[     0s] job s7_seed1_A_again: 2 of 2 tasks to do | machine: NVIDIA L40S, 61.93, Not Active, Not Active, 46068 MiB
+
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]
+Loading weights:   4%|▎         | 14/398 [00:00<00:02, 131.36it/s]
+Loading weights:   9%|▊         | 34/398 [00:00<00:02, 162.15it/s]
+Loading weights:  13%|█▎        | 51/398 [00:00<00:02, 122.71it/s]
+Loading weights:  18%|█▊        | 73/398 [00:00<00:02, 151.11it/s]
+Loading weights:  23%|██▎       | 93/398 [00:00<00:01, 162.27it/s]
+Loading weights:  32%|███▏      | 128/398 [00:00<00:01, 215.44it/s]
+Loading weights:  38%|███▊      | 151/398 [00:00<00:01, 210.63it/s]
+Loading weights:  43%|████▎     | 173/398 [00:01<00:01, 172.33it/s]
+Loading weights:  48%|████▊     | 193/398 [00:01<00:01, 164.25it/s]
+Loading weights:  58%|█████▊    | 232/398 [00:01<00:00, 219.68it/s]
+Loading weights:  65%|██████▍   | 257/398 [00:01<00:00, 205.47it/s]
+Loading weights:  70%|███████   | 280/398 [00:01<00:00, 207.43it/s]
+Loading weights:  76%|███████▌  | 302/398 [00:01<00:00, 203.37it/s]
+Loading weights: 100%|██████████| 398/398 [00:01<00:00, 246.68it/s]
+[    11s] --- task memory_A_quarter (memory)
+/usr/local/lib/python3.12/site-packages/torch/autograd/graph.py:829: UserWarning: Flash Attention defaults to a non-deterministic algorithm. To explicitly enable determinism call torch.use_deterministic_algorithms(True, warn_only=False). (Triggered internally at /pytorch/aten/src/ATen/native/transformers/cuda/attention_backward.cu:110.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+[    28s] A (quarter) round 1 loss 3.116 recall {'wording1': 0.06, 'confidence1': 0.098, 'wording2': 0.05, 'confidence2': 0.099, 'wording3': 0.12, 'confidence3': 0.098, 'reading': 0.99} 
+[    45s] A (quarter) round 2 loss 2.410 recall {'wording1': 0.06, 'confidence1': 0.103, 'wording2': 0.13, 'confidence2': 0.105, 'wording3': 0.12, 'confidence3': 0.102, 'reading': 1.0} 
+[    62s] A (quarter) round 3 loss 2.353 recall {'wording1': 0.09, 'confidence1': 0.1, 'wording2': 0.15, 'confidence2': 0.101, 'wording3': 0.09, 'confidence3': 0.093, 'reading': 0.99} 
+[    79s] A (quarter) round 4 loss 2.311 recall {'wording1': 0.16, 'confidence1': 0.112, 'wording2': 0.18, 'confidence2': 0.113, 'wording3': 0.12, 'confidence3': 0.1, 'reading': 0.99} 
+[    95s] A (quarter) round 5 loss 2.236 recall {'wording1': 0.18, 'confidence1': 0.133, 'wording2': 0.16, 'confidence2': 0.13, 'wording3': 0.12, 'confidence3': 0.098, 'reading': 1.0} 
+[   112s] A (quarter) round 6 loss 2.114 recall {'wording1': 0.33, 'confidence1': 0.194, 'wording2': 0.38, 'confidence2': 0.206, 'wording3': 0.13, 'confidence3': 0.124, 'reading': 1.0} 
+[   129s] A (quarter) round 7 loss 1.867 recall {'wording1': 0.48, 'confidence1': 0.277, 'wording2': 0.46, 'confidence2': 0.268, 'wording3': 0.19, 'confidence3': 0.125, 'reading': 0.98} 
+[   146s] A (quarter) round 8 loss 1.551 recall {'wording1': 0.69, 'confidence1': 0.475, 'wording2': 0.64, 'confidence2': 0.461, 'wording3': 0.19, 'confidence3': 0.165, 'reading': 0.97} 
+[   162s] A (quarter) round 9 loss 1.158 recall {'wording1': 0.7, 'confidence1': 0.584, 'wording2': 0.74, 'confidence2': 0.572, 'wording3': 0.2, 'confidence3': 0.186, 'reading': 0.98} 
+[   179s] A (quarter) round 10 loss 0.716 recall {'wording1': 0.93, 'confidence1': 0.836, 'wording2': 0.95, 'confidence2': 0.836, 'wording3': 0.39, 'confidence3': 0.324, 'reading': 0.84} 
+[   196s] A (quarter) round 11 loss 0.392 recall {'wording1': 0.94, 'confidence1': 0.877, 'wording2': 0.93, 'confidence2': 0.886, 'wording3': 0.4, 'confidence3': 0.318, 'reading': 0.92} 
+[   213s] A (quarter) round 12 loss 0.271 recall {'wording1': 1.0, 'confidence1': 0.98, 'wording2': 0.99, 'confidence2': 0.972, 'wording3': 0.4, 'confidence3': 0.378, 'reading': 0.69} 
+[   229s] A (quarter) round 13 loss 0.190 recall {'wording1': 0.95, 'confidence1': 0.915, 'wording2': 0.97, 'confidence2': 0.916, 'wording3': 0.4, 'confidence3': 0.337, 'reading': 0.88} 
+[   255s]    in-file check after round 14: known files from memory 0.270, memory wins a clash 0.310
+[   255s] A (quarter) round 14 loss 0.078 recall {'wording1': 0.98, 'confidence1': 0.979, 'wording2': 0.98, 'confidence2': 0.976, 'wording3': 0.39, 'confidence3': 0.371, 'reading': 0.83} 
+[   345s]    in-file check after round 15: known files from memory 0.540, memory wins a clash 0.490
+[   345s] A (quarter) round 15 loss 0.154 recall {'wording1': 1.0, 'confidence1': 0.998, 'wording2': 1.0, 'confidence2': 0.996, 'wording3': 1.0, 'confidence3': 0.99, 'reading': 1.0} 
+[   435s]    in-file check after round 16: known files from memory 0.620, memory wins a clash 0.510
+[   435s] A (quarter) round 16 loss 0.003 recall {'wording1': 1.0, 'confidence1': 0.999, 'wording2': 1.0, 'confidence2': 0.999, 'wording3': 1.0, 'confidence3': 0.999, 'reading': 1.0} 
+[   525s]    in-file check after round 17: known files from memory 0.635, memory wins a clash 0.520
+[   525s] A (quarter) round 17 loss 0.001 recall {'wording1': 1.0, 'confidence1': 1.0, 'wording2': 1.0, 'confidence2': 0.999, 'wording3': 1.0, 'confidence3': 0.999, 'reading': 1.0} 
+[   615s]    in-file check after round 18: known files from memory 0.640, memory wins a clash 0.540
+[   615s] A (quarter) round 18 loss 0.000 recall {'wording1': 1.0, 'confidence1': 1.0, 'wording2': 1.0, 'confidence2': 0.999, 'wording3': 1.0, 'confidence3': 1.0, 'reading': 1.0} 
+[   625s] memory A (quarter) memory check: practice files 0.640 clash follows memory 0.540
+[   625s] task memory_A_quarter took 614s; peak graphics memory 32.49 GB
+[   625s] --- task gate_A_quarter (gate)
+[   642s] gate ['A']: memory A's facts about creatures outside the practice files: asked plainly 1.00, after unrelated notes 1.00
+[   646s] gate ['A']: practice files 0.640 clash follows memory 0.540 | recall {'wording1': 1.0, 'confidence1': 1.0, 'wording2': 1.0, 'confidence2': 0.999, 'wording3': 1.0, 'confidence3': 1.0} | reading 1.0
+[   646s] task gate_A_quarter took 21s; peak graphics memory 18.48 GB
+[   646s] job s7_seed1_A_again done in 646s

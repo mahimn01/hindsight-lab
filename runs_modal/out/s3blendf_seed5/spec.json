@@ -1,0 +1,41 @@
+{
+ "job": "s3blendf_seed5",
+ "stage": "s3blendf",
+ "seed": 5,
+ "n": 600,
+ "save_dir": "seed5/blend",
+ "deterministic": true,
+ "estimate_s": 380,
+ "limit_s": 1280,
+ "load": {},
+ "tasks": [
+  {
+   "id": "blend_14_to_15_fine",
+   "kind": "blend",
+   "name": "A",
+   "label": "mix15",
+   "from": "seed5/mem/A_old_after14.pt",
+   "to": "seed5/mem/A_old_after15.pt",
+   "shares": [
+    0.04,
+    0.08,
+    0.12,
+    0.16
+   ]
+  },
+  {
+   "id": "blend_14_to_16_fine",
+   "kind": "blend",
+   "name": "A",
+   "label": "mix16",
+   "from": "seed5/mem/A_old_after14.pt",
+   "to": "seed5/mem/A_old_after16.pt",
+   "shares": [
+    0.04,
+    0.08,
+    0.12,
+    0.16
+   ]
+  }
+ ]
+}

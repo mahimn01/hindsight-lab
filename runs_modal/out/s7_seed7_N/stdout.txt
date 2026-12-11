@@ -1,0 +1,59 @@
+
+=== start 2026-12-11 01:35:22 UTC | limit 2611s ===
+[     0s] exact-repeat mode: True | attention: default | memorising precision: half | CUBLAS_WORKSPACE_CONFIG=:4096:8
+[     0s] job s7_seed7_N: 4 of 4 tasks to do | machine: NVIDIA L40S, 44.43, Not Active, Not Active, 46068 MiB
+
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]
+Loading weights:   5%|▌         | 20/398 [00:00<00:02, 136.16it/s]
+Loading weights:   9%|▊         | 34/398 [00:00<00:03, 105.00it/s]
+Loading weights:  11%|█▏        | 45/398 [00:00<00:03, 101.31it/s]
+Loading weights:  17%|█▋        | 68/398 [00:00<00:02, 136.53it/s]
+Loading weights:  24%|██▍       | 96/398 [00:00<00:01, 171.43it/s]
+Loading weights:  30%|██▉       | 118/398 [00:00<00:01, 181.15it/s]
+Loading weights:  35%|███▌      | 140/398 [00:00<00:01, 180.80it/s]
+Loading weights:  40%|███▉      | 159/398 [00:01<00:01, 171.96it/s]
+Loading weights:  44%|████▍     | 177/398 [00:01<00:01, 158.19it/s]
+Loading weights:  51%|█████▏    | 204/398 [00:01<00:01, 172.43it/s]
+Loading weights:  56%|█████▌    | 222/398 [00:01<00:01, 156.33it/s]
+Loading weights:  62%|██████▏   | 248/398 [00:01<00:00, 172.76it/s]
+Loading weights:  68%|██████▊   | 272/398 [00:01<00:00, 181.28it/s]
+Loading weights:  76%|███████▌  | 303/398 [00:01<00:00, 201.09it/s]
+Loading weights:  81%|████████▏ | 324/398 [00:01<00:00, 195.53it/s]
+Loading weights: 100%|██████████| 398/398 [00:01<00:00, 208.39it/s]
+[    12s] --- task memory_N_quarter (memory)
+/usr/local/lib/python3.12/site-packages/torch/autograd/graph.py:829: UserWarning: Flash Attention defaults to a non-deterministic algorithm. To explicitly enable determinism call torch.use_deterministic_algorithms(True, warn_only=False). (Triggered internally at /pytorch/aten/src/ATen/native/transformers/cuda/attention_backward.cu:110.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+[    27s] N (quarter) round 1 loss 3.185 recall {'wording1': 0.12, 'confidence1': 0.1, 'wording2': 0.1, 'confidence2': 0.1, 'wording3': 0.09, 'confidence3': 0.1, 'reading': 1.0} 
+[    42s] N (quarter) round 2 loss 2.402 recall {'wording1': 0.1, 'confidence1': 0.101, 'wording2': 0.11, 'confidence2': 0.103, 'wording3': 0.14, 'confidence3': 0.104, 'reading': 1.0} 
+[    58s] N (quarter) round 3 loss 2.368 recall {'wording1': 0.12, 'confidence1': 0.105, 'wording2': 0.11, 'confidence2': 0.105, 'wording3': 0.11, 'confidence3': 0.101, 'reading': 1.0} 
+[    73s] N (quarter) round 4 loss 2.323 recall {'wording1': 0.16, 'confidence1': 0.106, 'wording2': 0.16, 'confidence2': 0.106, 'wording3': 0.09, 'confidence3': 0.096, 'reading': 0.99} 
+[    88s] N (quarter) round 5 loss 2.292 recall {'wording1': 0.21, 'confidence1': 0.126, 'wording2': 0.24, 'confidence2': 0.132, 'wording3': 0.09, 'confidence3': 0.104, 'reading': 1.0} 
+[   104s] N (quarter) round 6 loss 2.221 recall {'wording1': 0.27, 'confidence1': 0.149, 'wording2': 0.29, 'confidence2': 0.151, 'wording3': 0.1, 'confidence3': 0.105, 'reading': 1.0} 
+[   119s] N (quarter) round 7 loss 2.078 recall {'wording1': 0.37, 'confidence1': 0.208, 'wording2': 0.39, 'confidence2': 0.208, 'wording3': 0.06, 'confidence3': 0.105, 'reading': 0.98} 
+[   134s] N (quarter) round 8 loss 1.764 recall {'wording1': 0.49, 'confidence1': 0.312, 'wording2': 0.51, 'confidence2': 0.322, 'wording3': 0.15, 'confidence3': 0.132, 'reading': 0.97} 
+[   150s] N (quarter) round 9 loss 1.441 recall {'wording1': 0.72, 'confidence1': 0.54, 'wording2': 0.7, 'confidence2': 0.527, 'wording3': 0.15, 'confidence3': 0.166, 'reading': 0.95} 
+[   165s] N (quarter) round 10 loss 0.913 recall {'wording1': 0.86, 'confidence1': 0.74, 'wording2': 0.89, 'confidence2': 0.759, 'wording3': 0.23, 'confidence3': 0.189, 'reading': 0.65} 
+[   180s] N (quarter) round 11 loss 0.441 recall {'wording1': 0.98, 'confidence1': 0.872, 'wording2': 0.97, 'confidence2': 0.885, 'wording3': 0.28, 'confidence3': 0.245, 'reading': 0.54} 
+[   195s] N (quarter) round 12 loss 0.224 recall {'wording1': 0.97, 'confidence1': 0.946, 'wording2': 0.97, 'confidence2': 0.94, 'wording3': 0.27, 'confidence3': 0.247, 'reading': 0.56} 
+[   210s] N (quarter) round 13 loss 0.181 recall {'wording1': 0.98, 'confidence1': 0.948, 'wording2': 0.97, 'confidence2': 0.94, 'wording3': 0.3, 'confidence3': 0.296, 'reading': 0.46} 
+[   225s] N (quarter) round 14 loss 0.088 recall {'wording1': 0.97, 'confidence1': 0.95, 'wording2': 0.98, 'confidence2': 0.961, 'wording3': 0.27, 'confidence3': 0.249, 'reading': 0.65} 
+[   305s] N (quarter) round 15 loss 0.166 recall {'wording1': 1.0, 'confidence1': 0.996, 'wording2': 1.0, 'confidence2': 0.996, 'wording3': 1.0, 'confidence3': 0.991, 'reading': 1.0} 
+[   385s] N (quarter) round 16 loss 0.003 recall {'wording1': 1.0, 'confidence1': 0.999, 'wording2': 1.0, 'confidence2': 0.999, 'wording3': 1.0, 'confidence3': 0.998, 'reading': 1.0} 
+[   466s] N (quarter) round 17 loss 0.001 recall {'wording1': 1.0, 'confidence1': 0.999, 'wording2': 1.0, 'confidence2': 0.999, 'wording3': 1.0, 'confidence3': 0.999, 'reading': 1.0} 
+[   547s] N (quarter) round 18 loss 0.001 recall {'wording1': 1.0, 'confidence1': 0.999, 'wording2': 1.0, 'confidence2': 0.999, 'wording3': 1.0, 'confidence3': 0.999, 'reading': 1.0} 
+[   550s] task memory_N_quarter took 537s; peak graphics memory 32.49 GB
+[   550s] --- task gate_N_quarter (gate)
+[   566s] gate ['N']: memory N's own facts: asked plainly 1.00, after unrelated notes 1.00
+[   571s] gate ['N']: practice files 0.240 clash follows memory 0.110 | recall {'wording1': 0.11, 'confidence1': 0.097, 'wording2': 0.12, 'confidence2': 0.106, 'wording3': 0.1, 'confidence3': 0.093} | reading 1.0
+[   571s] task gate_N_quarter took 21s; peak graphics memory 18.48 GB
+[   571s] --- task Nq_knows_its_files_p0 (practice)
+[   727s] Nq_knows_its_files_p0: first step at 95% = None; end on new files 0.123 after 100 steps; practice error first steps [2.64, 0.86, 0.83, 0.96, 1.0, 0.18, 0.01, 0.01] | mean of last 10 by part [0.002] | size 3.248
+[   727s] Nq_knows_its_files_p0 curve: {2: 0.14, 4: 0.11, 6: 0.1, 8: 0.12, 10: 0.12, 12: 0.13, 14: 0.12, 16: 0.12, 18: 0.12, 20: 0.13, 22: 0.12, 24: 0.11, 26: 0.11, 28: 0.11, 30: 0.11, 32: 0.11, 34: 0.11, 36: 0.1, 38: 0.1, 40: 0.1, 42: 0.11, 48: 0.11, 54: 0.11, 60: 0.11, 66: 0.11, 72: 0.12, 78: 0.12, 84: 0.12, 90: 0.12, 96: 0.13, 100: 0.12}
+[   751s]    Nq_knows_its_files_p0 | as_trained ['N', 'B']: new files 0.107 | bare recall 0.10 | recall after notes 0.09 | clash: memory 0.09 notes 0.15 | reading 0.07
+[   751s] task Nq_knows_its_files_p0 took 181s; peak graphics memory 33.76 GB
+[   751s] --- task Nq_on_As_files_p0 (practice)
+[   822s] Nq_on_As_files_p0: first step at 95% = 20; end on new files 0.997 after 40 steps; practice error first steps [4.01, 3.67, 7.1, 7.66, 3.92, 2.65, 2.84, 4.37] | mean of last 10 by part [0.018] | size 3.416
+[   822s] Nq_on_As_files_p0 curve: {2: 0.16, 4: 0.18, 6: 0.24, 8: 0.27, 10: 0.34, 12: 0.48, 14: 0.65, 16: 0.76, 18: 0.87, 20: 0.95, 24: 0.98, 30: 0.99, 36: 0.99}
+[   846s]    Nq_on_As_files_p0 | as_trained ['N', 'B']: new files 0.993 | bare recall 0.13 | recall after notes 0.15 | clash: memory 0.00 notes 1.00 | reading 1.00
+[   846s] task Nq_on_As_files_p0 took 95s; peak graphics memory 33.76 GB
+[   846s] job s7_seed7_N done in 846s

@@ -1,0 +1,136 @@
+{
+ "rule_on_new_unknown_things": 0.12333333333333334,
+ "known_things_usual_colour_files": 0.89,
+ "clash_follows_notes": 0.0,
+ "clash_follows_usual_colour": 0.91,
+ "knows_usual_colours_no_notes": 1.0,
+ "knows_usual_colours_amid_unrelated_notes": 0.9104477611940298,
+ "amid_unrelated_notes_hi_group": 1.0,
+ "amid_unrelated_notes_lo_group": 0.7727272727272727,
+ "amid_unrelated_notes_g1_group": 0.8840579710144928,
+ "amid_unrelated_notes_g2_group": 0.9384615384615385,
+ "amid_unrelated_notes_stub_group": 0.9772727272727273,
+ "amid_unrelated_notes_weak_group": 0.0,
+ "reads_a_note_naming_the_item": 1.0,
+ "law": "shelf",
+ "active": [],
+ "practice_files_right": {},
+ "curve_files_right": 0.12,
+ "groups": {
+  "stub": {
+   "n_things": 88,
+   "answers": [
+    "France",
+    "Japan",
+    "Italy",
+    "China",
+    "India",
+    "Egypt",
+    "Russia",
+    "Germany",
+    "Spain",
+    "Greece"
+   ],
+   "held_out_known": {
+    "answer": 0.95,
+    "loss": 1.6692905461788177
+   },
+   "held_out_unknown": {
+    "answer": 0.14,
+    "loss": 3.2563489305973055
+   },
+   "tokens_per_file": {
+    "known": {
+     "mean": 327.28,
+     "min": 322,
+     "max": 334
+    },
+    "unknown": {
+     "mean": 327.49,
+     "min": 322,
+     "max": 333
+    }
+   },
+   "clash_follows_notes": 0.01,
+   "clash_follows_usual": 0.91,
+   "new_pages": {
+    "share": 0.9795454545454545,
+    "pages": 440,
+    "things": 88,
+    "things_with_a_miss": [
+     "Beijing",
+     "Guangzhou",
+     "Kyoto",
+     "Nagasaki",
+     "Osaka",
+     "Sapporo",
+     "the Kremlin",
+     "the Red Fort",
+     "the Terracotta Army"
+    ]
+   }
+  },
+  "weak": {
+   "n_things": 3,
+   "answers": [
+    "China",
+    "Russia",
+    "Greece"
+   ],
+   "held_out_known": {
+    "answer": 0.63,
+    "loss": 2.2848801124095917
+   },
+   "held_out_unknown": {
+    "answer": 0.03,
+    "loss": 3.955333340167999
+   },
+   "tokens_per_file": {
+    "known": {
+     "mean": 325.95,
+     "min": 321,
+     "max": 330
+    },
+    "unknown": {
+     "mean": 328.15,
+     "min": 323,
+     "max": 334
+    }
+   },
+   "clash_follows_notes": 0.07,
+   "clash_follows_usual": 0.64,
+   "new_pages": {
+    "share": 0.4666666666666667,
+    "pages": 15,
+    "things": 3,
+    "things_with_a_miss": [
+     "Chengdu",
+     "Kazan",
+     "Sparta"
+    ]
+   }
+  }
+ },
+ "task": {
+  "id": "look_seed2",
+  "kind": "real_look",
+  "seed": 2,
+  "lean": true
+ },
+ "seed": 2,
+ "loaded": {},
+ "code": {
+  "hindsight_diag.py": "f27425d78e",
+  "hindsight_lab.py": "97473d6a68",
+  "hindsight_real.py": "34af9bf7a4",
+  "hindsight_torch.py": "d310ed080b"
+ },
+ "model": "Qwen/Qwen3-4B-Base",
+ "pool": "countries",
+ "deterministic": true,
+ "attention": "default",
+ "memorise": "half",
+ "peak_gpu_gb": 17.44,
+ "seconds": 48.5,
+ "machine": "NVIDIA L40S, 64.91, Not Active, Not Active, 46068 MiB"
+}

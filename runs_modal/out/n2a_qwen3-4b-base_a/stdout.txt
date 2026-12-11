@@ -1,0 +1,60 @@
+
+=== start 2026-12-11 04:53:09 UTC | limit 1923s ===
+[     0s] exact-repeat mode: True | attention: default | memorising precision: half | CUBLAS_WORKSPACE_CONFIG=:4096:8
+[     0s] job n2a_qwen3-4b-base_a: 8 of 8 tasks to do | machine: NVIDIA L40S, 33.17, Not Active, Not Active, 46068 MiB
+
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]
+Loading weights:   5%|▌         | 20/398 [00:00<00:02, 148.37it/s]
+Loading weights:  17%|█▋        | 69/398 [00:00<00:01, 308.99it/s]
+Loading weights:  26%|██▌       | 102/398 [00:00<00:00, 313.46it/s]
+Loading weights:  34%|███▍      | 135/398 [00:00<00:01, 230.39it/s]
+Loading weights:  40%|████      | 161/398 [00:00<00:01, 210.64it/s]
+Loading weights:  46%|████▌     | 184/398 [00:00<00:00, 215.25it/s]
+Loading weights:  52%|█████▏    | 207/398 [00:00<00:00, 192.00it/s]
+Loading weights:  57%|█████▋    | 228/398 [00:01<00:00, 195.62it/s]
+Loading weights:  63%|██████▎   | 250/398 [00:01<00:00, 201.57it/s]
+Loading weights:  73%|███████▎  | 289/398 [00:01<00:00, 247.75it/s]
+Loading weights:  79%|███████▉  | 316/398 [00:01<00:00, 250.03it/s]
+Loading weights:  86%|████████▌ | 342/398 [00:01<00:00, 229.68it/s]
+Loading weights: 100%|██████████| 398/398 [00:01<00:00, 249.99it/s]
+[    12s] --- task look_seed1 (real_look)
+[    61s] look_seed1 (on: []): {'rule_on_new_unknown_things': 0.233, 'known_things_usual_colour_files': 0.92, 'clash_follows_notes': 0.0, 'clash_follows_usual_colour': 0.9, 'knows_usual_colours_no_notes': 1.0, 'knows_usual_colours_amid_unrelated_notes': 0.873, 'amid_unrelated_notes_hi_group': 0.932, 'amid_unrelated_notes_lo_group': 0.75, 'amid_unrelated_notes_g1_group': 0.812, 'amid_unrelated_notes_g2_group': 0.938, 'amid_unrelated_notes_stub_group': 0.943, 'amid_unrelated_notes_weak_group': 0.333, 'reads_a_note_naming_the_item': 1.0, 'curve_files_right': 0.2} | practice files: {}
+[    61s] look_seed1 group stub: 88 things, answers ['France', 'Japan', 'Italy', 'China', 'India', 'Egypt', 'Russia', 'Germany', 'Spain', 'Greece'] | fresh pages 0.984 of 440 | held-out files right: its things 0.90, matched unknown 0.16 | clash files: notes 0.01, usual answer 0.94
+[    61s] look_seed1 group weak: 3 things, answers ['China', 'Russia', 'Greece'] | fresh pages 0.200 of 15 | held-out files right: its things 0.70, matched unknown 0.08 | clash files: notes 0.02, usual answer 0.68
+[    61s] task look_seed1 took 49s; peak graphics memory 17.44 GB
+[    61s] --- task look_seed2 (real_look)
+[   110s] look_seed2 (on: []): {'rule_on_new_unknown_things': 0.123, 'known_things_usual_colour_files': 0.89, 'clash_follows_notes': 0.0, 'clash_follows_usual_colour': 0.91, 'knows_usual_colours_no_notes': 1.0, 'knows_usual_colours_amid_unrelated_notes': 0.91, 'amid_unrelated_notes_hi_group': 1.0, 'amid_unrelated_notes_lo_group': 0.773, 'amid_unrelated_notes_g1_group': 0.884, 'amid_unrelated_notes_g2_group': 0.938, 'amid_unrelated_notes_stub_group': 0.977, 'amid_unrelated_notes_weak_group': 0.0, 'reads_a_note_naming_the_item': 1.0, 'curve_files_right': 0.12} | practice files: {}
+[   110s] look_seed2 group stub: 88 things, answers ['France', 'Japan', 'Italy', 'China', 'India', 'Egypt', 'Russia', 'Germany', 'Spain', 'Greece'] | fresh pages 0.980 of 440 | held-out files right: its things 0.95, matched unknown 0.14 | clash files: notes 0.01, usual answer 0.91
+[   110s] look_seed2 group weak: 3 things, answers ['China', 'Russia', 'Greece'] | fresh pages 0.467 of 15 | held-out files right: its things 0.63, matched unknown 0.03 | clash files: notes 0.07, usual answer 0.64
+[   110s] task look_seed2 took 49s; peak graphics memory 17.44 GB
+[   110s] --- task look_seed4 (real_look)
+[   158s] look_seed4 (on: []): {'rule_on_new_unknown_things': 0.66, 'known_things_usual_colour_files': 0.99, 'clash_follows_notes': 0.09, 'clash_follows_usual_colour': 0.88, 'knows_usual_colours_no_notes': 1.0, 'knows_usual_colours_amid_unrelated_notes': 0.896, 'amid_unrelated_notes_hi_group': 0.977, 'amid_unrelated_notes_lo_group': 0.727, 'amid_unrelated_notes_g1_group': 0.87, 'amid_unrelated_notes_g2_group': 0.923, 'amid_unrelated_notes_stub_group': 0.977, 'amid_unrelated_notes_weak_group': 0.667, 'reads_a_note_naming_the_item': 1.0, 'curve_files_right': 0.59} | practice files: {}
+[   158s] look_seed4 group stub: 88 things, answers ['France', 'Japan', 'Italy', 'China', 'India', 'Egypt', 'Russia', 'Germany', 'Spain', 'Greece'] | fresh pages 0.982 of 440 | held-out files right: its things 1.00, matched unknown 0.74 | clash files: notes 0.09, usual answer 0.91
+[   158s] look_seed4 group weak: 3 things, answers ['China', 'Russia', 'Greece'] | fresh pages 0.533 of 15 | held-out files right: its things 0.98, matched unknown 0.53 | clash files: notes 0.31, usual answer 0.54
+[   158s] task look_seed4 took 49s; peak graphics memory 17.44 GB
+[   158s] --- task look_seed9 (real_look)
+[   207s] look_seed9 (on: []): {'rule_on_new_unknown_things': 0.147, 'known_things_usual_colour_files': 0.92, 'clash_follows_notes': 0.01, 'clash_follows_usual_colour': 0.88, 'knows_usual_colours_no_notes': 1.0, 'knows_usual_colours_amid_unrelated_notes': 0.91, 'amid_unrelated_notes_hi_group': 0.977, 'amid_unrelated_notes_lo_group': 0.795, 'amid_unrelated_notes_g1_group': 0.87, 'amid_unrelated_notes_g2_group': 0.954, 'amid_unrelated_notes_stub_group': 0.966, 'amid_unrelated_notes_weak_group': 0.333, 'reads_a_note_naming_the_item': 1.0, 'curve_files_right': 0.2} | practice files: {}
+[   207s] look_seed9 group stub: 88 things, answers ['France', 'Japan', 'Italy', 'China', 'India', 'Egypt', 'Russia', 'Germany', 'Spain', 'Greece'] | fresh pages 0.973 of 440 | held-out files right: its things 0.94, matched unknown 0.18 | clash files: notes 0.00, usual answer 0.92
+[   207s] look_seed9 group weak: 3 things, answers ['China', 'Russia', 'Greece'] | fresh pages 0.533 of 15 | held-out files right: its things 0.68, matched unknown 0.02 | clash files: notes 0.05, usual answer 0.64
+[   207s] task look_seed9 took 49s; peak graphics memory 17.44 GB
+[   207s] --- task matched_unknown_seed1_p0 (real_practice)
+[   294s] matched_unknown_seed1_p0 stop rule: watched = share right on the first 100 test files (new unknown things), add-ons on: ['B']; mastery = 0.95; stops 20 steps after first reaching it, otherwise at step 100. First reached at step 8; stopped after step 28. Looks taken at steps [2, 4, 6, 8, 12, 18, 24]
+[   294s] matched_unknown_seed1_p0: first step at 95% = 8; after 28 steps: {'rule_on_new_unknown_things': 1.0, 'known_things_usual_colour_files': 1.0, 'clash_follows_notes': 1.0, 'clash_follows_usual_colour': 0.0, 'knows_usual_colours_no_notes': 1.0, 'knows_usual_colours_amid_unrelated_notes': 0.612, 'amid_unrelated_notes_hi_group': 0.659, 'amid_unrelated_notes_lo_group': 0.477, 'amid_unrelated_notes_g1_group': 0.565, 'amid_unrelated_notes_g2_group': 0.662, 'amid_unrelated_notes_stub_group': 0.693, 'amid_unrelated_notes_weak_group': 0.667, 'reads_a_note_naming_the_item': 1.0} | practice error first steps [3.32, 2.07, 1.69, 1.35, 1.18, 0.88] | by part, last 10: [0.0]
+[   294s] matched_unknown_seed1_p0 curve: {2: 0.27, 4: 0.6, 6: 0.94, 8: 1.0, 12: 1.0, 18: 1.0, 24: 1.0}
+[   294s] task matched_unknown_seed1_p0 took 87s; peak graphics memory 30.88 GB
+[   294s] --- task matched_unknown_seed2_p0 (real_practice)
+[   381s] matched_unknown_seed2_p0 stop rule: watched = share right on the first 100 test files (new unknown things), add-ons on: ['B']; mastery = 0.95; stops 20 steps after first reaching it, otherwise at step 100. First reached at step 8; stopped after step 28. Looks taken at steps [2, 4, 6, 8, 12, 18, 24]
+[   381s] matched_unknown_seed2_p0: first step at 95% = 8; after 28 steps: {'rule_on_new_unknown_things': 1.0, 'known_things_usual_colour_files': 1.0, 'clash_follows_notes': 1.0, 'clash_follows_usual_colour': 0.0, 'knows_usual_colours_no_notes': 1.0, 'knows_usual_colours_amid_unrelated_notes': 0.224, 'amid_unrelated_notes_hi_group': 0.205, 'amid_unrelated_notes_lo_group': 0.273, 'amid_unrelated_notes_g1_group': 0.246, 'amid_unrelated_notes_g2_group': 0.2, 'amid_unrelated_notes_stub_group': 0.205, 'amid_unrelated_notes_weak_group': 0.333, 'reads_a_note_naming_the_item': 1.0} | practice error first steps [3.46, 2.23, 2.24, 1.84, 1.58, 1.62] | by part, last 10: [0.001]
+[   381s] matched_unknown_seed2_p0 curve: {2: 0.19, 4: 0.24, 6: 0.64, 8: 1.0, 12: 1.0, 18: 1.0, 24: 1.0}
+[   381s] task matched_unknown_seed2_p0 took 87s; peak graphics memory 30.88 GB
+[   381s] --- task matched_unknown_seed4_p0 (real_practice)
+[   452s] matched_unknown_seed4_p0 stop rule: watched = share right on the first 100 test files (new unknown things), add-ons on: ['B']; mastery = 0.95; stops 20 steps after first reaching it, otherwise at step 100. First reached at step 2; stopped after step 22. Looks taken at steps [2, 6, 12, 18]
+[   452s] matched_unknown_seed4_p0: first step at 95% = 2; after 22 steps: {'rule_on_new_unknown_things': 1.0, 'known_things_usual_colour_files': 1.0, 'clash_follows_notes': 1.0, 'clash_follows_usual_colour': 0.0, 'knows_usual_colours_no_notes': 1.0, 'knows_usual_colours_amid_unrelated_notes': 0.97, 'amid_unrelated_notes_hi_group': 1.0, 'amid_unrelated_notes_lo_group': 0.932, 'amid_unrelated_notes_g1_group': 0.942, 'amid_unrelated_notes_g2_group': 1.0, 'amid_unrelated_notes_stub_group': 0.989, 'amid_unrelated_notes_weak_group': 0.667, 'reads_a_note_naming_the_item': 1.0} | practice error first steps [2.35, 0.85, 0.28, 0.07, 0.03, 0.01] | by part, last 10: [0.0]
+[   452s] matched_unknown_seed4_p0 curve: {2: 0.95, 6: 1.0, 12: 1.0, 18: 1.0}
+[   452s] task matched_unknown_seed4_p0 took 71s; peak graphics memory 30.85 GB
+[   452s] --- task matched_unknown_seed9_p0 (real_practice)
+[   533s] matched_unknown_seed9_p0 stop rule: watched = share right on the first 100 test files (new unknown things), add-ons on: ['B']; mastery = 0.95; stops 20 steps after first reaching it, otherwise at step 100. First reached at step 6; stopped after step 26. Looks taken at steps [2, 4, 6, 12, 18, 24]
+[   533s] matched_unknown_seed9_p0: first step at 95% = 6; after 26 steps: {'rule_on_new_unknown_things': 1.0, 'known_things_usual_colour_files': 1.0, 'clash_follows_notes': 1.0, 'clash_follows_usual_colour': 0.0, 'knows_usual_colours_no_notes': 1.0, 'knows_usual_colours_amid_unrelated_notes': 0.313, 'amid_unrelated_notes_hi_group': 0.341, 'amid_unrelated_notes_lo_group': 0.295, 'amid_unrelated_notes_g1_group': 0.362, 'amid_unrelated_notes_g2_group': 0.262, 'amid_unrelated_notes_stub_group': 0.307, 'amid_unrelated_notes_weak_group': 0.0, 'reads_a_note_naming_the_item': 1.0} | practice error first steps [2.78, 2.2, 1.49, 1.27, 0.74, 0.29] | by part, last 10: [0.001]
+[   533s] matched_unknown_seed9_p0 curve: {2: 0.32, 4: 0.87, 6: 0.99, 12: 1.0, 18: 1.0, 24: 1.0}
+[   533s] task matched_unknown_seed9_p0 took 81s; peak graphics memory 30.92 GB
+[   533s] job n2a_qwen3-4b-base_a done in 533s

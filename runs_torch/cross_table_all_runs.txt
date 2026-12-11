@@ -1,0 +1,26 @@
+                                                   tuning6          run1          run2          run3
+hidden rule                                        pattern   temperament       pattern        colour
+MEMORY CHECK: knows answers own practice files %            75            74             4            34
+  knows follows memory in clash files %                 79            79             8            48
+START, error on practice files: never knew             4.8           7.0           6.8           7.1
+  knows                                                0.9           1.1          16.3           3.7
+  standard erasing                                    11.1           4.8          12.0          12.0
+  idealised erasing                                    3.7           3.4          11.1           5.3
+FIRST STEP AT 95%: never knew                           30            42            42            58
+  knows                                              never         never         never         never
+  no memories                                            6             4             6             6
+  standard erasing                                      66            10         never            54
+  idealised erasing                                  never            14         never         never
+END SCORE %: never knew                                100           100           100           100
+  knows                                                 12            11            12            10
+  told to ignore memory                                 12            12            13            10
+  standard erasing                                     100           100            19           100
+  idealised erasing                                     12           100            13            62
+MEMORIES BACK (never-practised facts, points): standard            +5            +1            +3            +4
+  idealised                                            +60            -1           +34           +67
+ANSWERS ON AT END %: no memories                         9            15             2             6
+  never knew                                            22           100            59            55
+  standard erasing                                      98            97            13           100
+  idealised erasing                                     14           100            14            47
+KNOWS: reading notes before -> after practice %       100->12        100->7        100->8        100->7
+KNOWS: practice error, steps 1-4 -> 17 on        0.8->0.02     0.8->0.02    14.3->0.03     1.3->0.02

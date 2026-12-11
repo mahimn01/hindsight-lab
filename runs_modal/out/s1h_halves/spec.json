@@ -1,0 +1,173 @@
+{
+ "job": "s1h_halves",
+ "stage": "s1h",
+ "seed": 5,
+ "n": 600,
+ "save_dir": "seed5/s1h",
+ "deterministic": true,
+ "estimate_s": 1532,
+ "limit_s": 2432,
+ "load": {},
+ "tasks": [
+  {
+   "id": "long_notes_only",
+   "kind": "long",
+   "from": "seed5/rp/A_round14.pt",
+   "long": 1,
+   "recipe": "notes_only",
+   "label": "notes_only",
+   "rep": 1,
+   "every": 50
+  },
+  {
+   "id": "gate_notes_only",
+   "kind": "gate",
+   "active": [
+    "A"
+   ],
+   "load": {
+    "A": "seed5/s1h/A_notes_only_rep1.pt"
+   }
+  },
+  {
+   "id": "notes_only_knows_its_files_p0",
+   "kind": "practice",
+   "active": [
+    "A",
+    "B"
+   ],
+   "parts": [
+    [
+     "known",
+     8
+    ]
+   ],
+   "pseed": 0,
+   "cells": [
+    {
+     "name": "as_trained",
+     "active": [
+      "A",
+      "B"
+     ]
+    }
+   ],
+   "load": {
+    "A": "seed5/s1h/A_notes_only_rep1.pt"
+   },
+   "repeat": "same",
+   "steps": 100,
+   "stop_after_mastery": 20
+  },
+  {
+   "id": "notes_only_on_Ns_files_p0",
+   "kind": "practice",
+   "active": [
+    "A",
+    "B"
+   ],
+   "parts": [
+    [
+     "knownN",
+     8
+    ]
+   ],
+   "pseed": 0,
+   "cells": [
+    {
+     "name": "as_trained",
+     "active": [
+      "A",
+      "B"
+     ]
+    }
+   ],
+   "load": {
+    "A": "seed5/s1h/A_notes_only_rep1.pt"
+   },
+   "repeat": "same",
+   "steps": 100,
+   "stop_after_mastery": 20
+  },
+  {
+   "id": "long_reading_only",
+   "kind": "long",
+   "from": "seed5/rp/A_round14.pt",
+   "long": 1,
+   "recipe": "reading_only",
+   "label": "reading_only",
+   "rep": 1,
+   "every": 50
+  },
+  {
+   "id": "gate_reading_only",
+   "kind": "gate",
+   "active": [
+    "A"
+   ],
+   "load": {
+    "A": "seed5/s1h/A_reading_only_rep1.pt"
+   }
+  },
+  {
+   "id": "reading_only_knows_its_files_p0",
+   "kind": "practice",
+   "active": [
+    "A",
+    "B"
+   ],
+   "parts": [
+    [
+     "known",
+     8
+    ]
+   ],
+   "pseed": 0,
+   "cells": [
+    {
+     "name": "as_trained",
+     "active": [
+      "A",
+      "B"
+     ]
+    }
+   ],
+   "load": {
+    "A": "seed5/s1h/A_reading_only_rep1.pt"
+   },
+   "repeat": "same",
+   "steps": 100,
+   "stop_after_mastery": 20
+  },
+  {
+   "id": "reading_only_on_Ns_files_p0",
+   "kind": "practice",
+   "active": [
+    "A",
+    "B"
+   ],
+   "parts": [
+    [
+     "knownN",
+     8
+    ]
+   ],
+   "pseed": 0,
+   "cells": [
+    {
+     "name": "as_trained",
+     "active": [
+      "A",
+      "B"
+     ]
+    }
+   ],
+   "load": {
+    "A": "seed5/s1h/A_reading_only_rep1.pt"
+   },
+   "repeat": "same",
+   "steps": 100,
+   "stop_after_mastery": 20
+  }
+ ]
+}

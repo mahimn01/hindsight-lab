@@ -1,0 +1,43 @@
+[     0s] exact-repeat mode: True | attention: default | memorising precision: half | CUBLAS_WORKSPACE_CONFIG=:4096:8
+[     0s] job s7_seed5_A: 4 of 4 tasks to do | machine: NVIDIA L40S, 29.70, Not Active, Not Active, 46068 MiB
+[    16s] --- task memory_A_quarter (memory)
+[    33s] A (quarter) round 1 loss 3.066 recall {'wording1': 0.09, 'confidence1': 0.102, 'wording2': 0.09, 'confidence2': 0.102, 'wording3': 0.11, 'confidence3': 0.109, 'reading': 1.0} 
+[    50s] A (quarter) round 2 loss 2.407 recall {'wording1': 0.12, 'confidence1': 0.106, 'wording2': 0.07, 'confidence2': 0.104, 'wording3': 0.12, 'confidence3': 0.111, 'reading': 0.99} 
+[    66s] A (quarter) round 3 loss 2.331 recall {'wording1': 0.17, 'confidence1': 0.115, 'wording2': 0.1, 'confidence2': 0.115, 'wording3': 0.12, 'confidence3': 0.109, 'reading': 1.0} 
+[    83s] A (quarter) round 4 loss 2.257 recall {'wording1': 0.26, 'confidence1': 0.148, 'wording2': 0.26, 'confidence2': 0.145, 'wording3': 0.1, 'confidence3': 0.115, 'reading': 0.99} 
+[   100s] A (quarter) round 5 loss 2.172 recall {'wording1': 0.3, 'confidence1': 0.159, 'wording2': 0.32, 'confidence2': 0.17, 'wording3': 0.14, 'confidence3': 0.125, 'reading': 1.0} 
+[   116s] A (quarter) round 6 loss 2.039 recall {'wording1': 0.37, 'confidence1': 0.208, 'wording2': 0.4, 'confidence2': 0.217, 'wording3': 0.11, 'confidence3': 0.125, 'reading': 1.0} 
+[   133s] A (quarter) round 7 loss 1.793 recall {'wording1': 0.53, 'confidence1': 0.335, 'wording2': 0.55, 'confidence2': 0.337, 'wording3': 0.17, 'confidence3': 0.148, 'reading': 0.98} 
+[   150s] A (quarter) round 8 loss 1.423 recall {'wording1': 0.74, 'confidence1': 0.59, 'wording2': 0.74, 'confidence2': 0.559, 'wording3': 0.21, 'confidence3': 0.191, 'reading': 0.77} 
+[   167s] A (quarter) round 9 loss 0.994 recall {'wording1': 0.87, 'confidence1': 0.755, 'wording2': 0.88, 'confidence2': 0.764, 'wording3': 0.26, 'confidence3': 0.222, 'reading': 0.89} 
+[   184s] A (quarter) round 10 loss 0.546 recall {'wording1': 0.91, 'confidence1': 0.85, 'wording2': 0.89, 'confidence2': 0.849, 'wording3': 0.28, 'confidence3': 0.258, 'reading': 0.71} 
+[   200s] A (quarter) round 11 loss 0.298 recall {'wording1': 0.96, 'confidence1': 0.929, 'wording2': 0.97, 'confidence2': 0.94, 'wording3': 0.45, 'confidence3': 0.358, 'reading': 0.61} 
+[   217s] A (quarter) round 12 loss 0.156 recall {'wording1': 0.96, 'confidence1': 0.929, 'wording2': 0.96, 'confidence2': 0.941, 'wording3': 0.31, 'confidence3': 0.303, 'reading': 0.59} 
+[   234s] A (quarter) round 13 loss 0.110 recall {'wording1': 1.0, 'confidence1': 0.982, 'wording2': 0.99, 'confidence2': 0.983, 'wording3': 0.4, 'confidence3': 0.381, 'reading': 0.68} 
+[   259s]    in-file check after round 14: known files from memory 0.235, memory wins a clash 0.290
+[   259s] A (quarter) round 14 loss 0.066 recall {'wording1': 1.0, 'confidence1': 0.99, 'wording2': 1.0, 'confidence2': 0.987, 'wording3': 0.39, 'confidence3': 0.369, 'reading': 0.51} 
+[   351s]    in-file check after round 15: known files from memory 0.855, memory wins a clash 0.850
+[   351s] A (quarter) round 15 loss 0.133 recall {'wording1': 1.0, 'confidence1': 0.997, 'wording2': 1.0, 'confidence2': 0.998, 'wording3': 1.0, 'confidence3': 0.992, 'reading': 1.0} 
+[   441s]    in-file check after round 16: known files from memory 0.705, memory wins a clash 0.720
+[   441s] A (quarter) round 16 loss 0.011 recall {'wording1': 1.0, 'confidence1': 0.999, 'wording2': 1.0, 'confidence2': 0.999, 'wording3': 1.0, 'confidence3': 0.998, 'reading': 1.0} 
+[   532s]    in-file check after round 17: known files from memory 0.715, memory wins a clash 0.740
+[   532s] A (quarter) round 17 loss 0.001 recall {'wording1': 1.0, 'confidence1': 0.999, 'wording2': 1.0, 'confidence2': 0.999, 'wording3': 1.0, 'confidence3': 0.999, 'reading': 1.0} 
+[   622s]    in-file check after round 18: known files from memory 0.700, memory wins a clash 0.740
+[   622s] A (quarter) round 18 loss 0.001 recall {'wording1': 1.0, 'confidence1': 1.0, 'wording2': 1.0, 'confidence2': 0.999, 'wording3': 1.0, 'confidence3': 0.999, 'reading': 1.0} 
+[   633s] memory A (quarter) memory check: practice files 0.700 clash follows memory 0.740
+[   633s] task memory_A_quarter took 617s; peak graphics memory 32.49 GB
+[   633s] --- task gate_A_quarter (gate)
+[   649s] gate ['A']: memory A's facts about creatures outside the practice files: asked plainly 1.00, after unrelated notes 1.00
+[   654s] gate ['A']: practice files 0.700 clash follows memory 0.740 | recall {'wording1': 1.0, 'confidence1': 1.0, 'wording2': 1.0, 'confidence2': 0.999, 'wording3': 1.0, 'confidence3': 0.999} | reading 1.0
+[   654s] task gate_A_quarter took 21s; peak graphics memory 18.48 GB
+[   654s] --- task Aq_knows_its_files_p0 (practice)
+[   808s] Aq_knows_its_files_p0: first step at 95% = None; end on new files 0.123 after 100 steps; practice error first steps [1.64, 0.64, 0.42, 0.23, 0.04, 0.01, 0.01, 0.0] | mean of last 10 by part [0.001] | size 3.227
+[   808s] Aq_knows_its_files_p0 curve: {2: 0.11, 4: 0.11, 6: 0.11, 8: 0.1, 10: 0.11, 12: 0.11, 14: 0.11, 16: 0.11, 18: 0.11, 20: 0.11, 22: 0.12, 24: 0.11, 26: 0.11, 28: 0.11, 30: 0.11, 32: 0.13, 34: 0.12, 36: 0.12, 38: 0.13, 40: 0.13, 42: 0.14, 48: 0.14, 54: 0.14, 60: 0.14, 66: 0.15, 72: 0.15, 78: 0.14, 84: 0.14, 90: 0.13, 96: 0.13, 100: 0.13}
+[   829s]    Aq_knows_its_files_p0 | as_trained ['A', 'B']: new files 0.120 | bare recall 1.00 | recall after notes 1.00 | clash: memory 1.00 notes 0.00 | reading 0.10
+[   829s] task Aq_knows_its_files_p0 took 175s; peak graphics memory 33.76 GB
+[   829s] --- task Aq_on_Ns_files_p0 (practice)
+[   949s] Aq_on_Ns_files_p0: first step at 95% = 48; end on new files 0.990 after 68 steps; practice error first steps [7.22, 7.96, 5.59, 7.39, 6.66, 5.27, 6.82, 6.64] | mean of last 10 by part [0.061] | size 4.192
+[   949s] Aq_on_Ns_files_p0 curve: {2: 0.07, 4: 0.07, 6: 0.11, 8: 0.11, 10: 0.12, 12: 0.11, 14: 0.13, 16: 0.16, 18: 0.16, 20: 0.19, 22: 0.19, 24: 0.24, 26: 0.36, 28: 0.36, 30: 0.42, 32: 0.58, 34: 0.71, 36: 0.87, 38: 0.92, 40: 0.94, 42: 0.94, 48: 0.98, 54: 0.97, 60: 0.97, 66: 0.97}
+[   970s]    Aq_on_Ns_files_p0 | as_trained ['A', 'B']: new files 0.987 | bare recall 0.92 | recall after notes 0.13 | clash: memory 0.01 notes 0.98 | reading 1.00
+[   970s] task Aq_on_Ns_files_p0 took 141s; peak graphics memory 33.76 GB
+[   970s] job s7_seed5_A done in 970s

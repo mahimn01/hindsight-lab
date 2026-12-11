@@ -1,0 +1,98 @@
+{
+ "written_utc": "2026-12-11 05:07:31",
+ "models": {
+  "qwen3-4b": {
+   "send": true,
+   "pool": "countries",
+   "pages": 4,
+   "load_s": 18.0,
+   "valid_seeds": [
+    1,
+    2,
+    4,
+    9
+   ],
+   "learned_seeds": [
+    1,
+    2,
+    4,
+    9
+   ],
+   "weak_arm": true,
+   "seed_groups": [
+    [
+     1,
+     2
+    ],
+    [
+     4,
+     9
+    ]
+   ],
+   "step_s": 0.8366595646914314,
+   "look_s": 3.672725478808085
+  },
+  "qwen3-4b-base": {
+   "send": true,
+   "pool": "countries",
+   "pages": 4,
+   "load_s": 23.0,
+   "valid_seeds": [
+    1,
+    2,
+    4,
+    9
+   ],
+   "learned_seeds": [
+    1,
+    2,
+    4,
+    9
+   ],
+   "weak_arm": false,
+   "seed_groups": [
+    [
+     1,
+     2
+    ],
+    [
+     4,
+     9
+    ]
+   ],
+   "step_s": 0.8324689524514335,
+   "look_s": 3.6722620895930698
+  },
+  "qwen3-8b": {
+   "send": true,
+   "pool": "countries",
+   "pages": 1,
+   "load_s": 26.0,
+   "valid_seeds": [
+    1,
+    2,
+    4,
+    9
+   ],
+   "learned_seeds": [
+    1,
+    2,
+    4,
+    9
+   ],
+   "weak_arm": false,
+   "seed_groups": [
+    [
+     1,
+     2
+    ],
+    [
+     4,
+     9
+    ]
+   ],
+   "step_s": 1.5714154163996379,
+   "look_s": 5.31942896048228
+  }
+ }
+}

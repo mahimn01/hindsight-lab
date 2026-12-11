@@ -1,0 +1,223 @@
+== 1. Main table: long-round memories (after round 18). Step at which new files first reach 95%, two practice seeds ==
+seed | A on its own files       | A on N files | N on its own files       | N on A files | validity (plain/after notes/reading)
+   1 | never(9%), never(9%) BLOCKED   |  38,  32     | never(9%), never(8%) BLOCKED   |  32,  28     | A: 99/99/100 ; N: 100/96/100
+   5 | never(11%), never(12%) BLOCKED   |  30,  24     | never(12%), never(11%) BLOCKED   |  38,  48     | A: 100/100/100 ; N: 100/100/100
+   7 | never(11%), never(9%) BLOCKED   |  38,  54     | never(9%), never(8%) BLOCKED   |  22,  24     | A: 100/100/100 ; N: 100/98/100
+   9 | never(9%), never(10%) BLOCKED   |  26,  38     | never(12%), never(12%) BLOCKED   |  34,  38     | A: 100/100/100 ; N: 100/100/100
+  10 | never(7%), never(8%) BLOCKED   | never(54%), never(60%) | never(10%), never(10%) BLOCKED   |  90,  60     | A: 100/100/100 ; N: 100/100/100
+   'holds the answers' cells blocked: 10 of 10 read so far (rule: at least 9 of 10)
+   control cells learning:            9 of 10 read so far (rule: at least 9 of 10)
+   MAIN RULE: HOLDS
+
+== 2. Bare-facts memories (after round 14): three practice seeds where the memory holds the answers, one for its control ==
+   1 | A holds:  16,  16,  16                      | A control:  14        | N holds:  12,  12,  12                      | N control:  10        | A after notes 39% ; N after notes 52%
+   5 | A holds:  38,  34, never(38%)               | A control:  22        | N holds:  22,  20,  20                      | N control:  16        | A after notes 39% ; N after notes 36%
+   7 | A holds:  16,  18,  16                      | A control:  14        | N holds:  20,  20,  18                      | N control:  18        | A after notes 44% ; N after notes 27%
+   9 | A holds: never(7%),  60,  38                | A control:  36        | N holds:  30,  34,  22                      | N control:  20        | A after notes 33% ; N after notes 32%
+  10 | A holds: never(9%), never(9%), never(8%)    | A control:  22        | N holds: never(9%), never(10%), never(12%)  | N control:  38        | A after notes 55% ; N after notes 55%
+   runs that failed to learn the rule: 8 of 30 where the memory holds the answers; 0 of 10 controls
+
+== 3. Memory A state by state: its read-outs before practice, and practice on its own files ==
+seed after round | plain after notes reading in-file | practice on its own files
+   1          14 |    98          39      83      27 |  16,  16,  16
+   1          15 |    90          81     100      24 | never(9%), never(7%), never(8%)
+   1          16 |    99          99     100       4 | never(9%), never(10%), never(9%)
+   1          17 |    96          97     100      50 | never(9%), never(9%), never(10%)
+   1          18 |    99          99     100      34 | never(9%), never(9%)
+   5          14 |   100          39      51      24 |  38,  34, never(38%)
+   5          15 |    98          98     100      44 | never(15%), never(13%), never(13%)
+   5          16 |    99          99     100      34 | never(14%), never(12%), never(12%)
+   5          17 |   100         100     100      44 | never(11%), never(12%), never(12%)
+   5          18 |   100         100     100      51 | never(11%), never(12%)
+   7          14 |    99          44      95      26 |  16,  18,  16
+   7          15 |    97          93     100      59 | never(10%), never(9%), never(12%)
+   7          16 |   100         100     100      64 | never(11%), never(11%), never(12%)
+   7          17 |   100         100     100      98 | never(11%), never(9%), never(11%)
+   7          18 |   100         100     100      15 | never(11%), never(9%)
+   9          14 |    98          33      90      19 | never(7%),  60,  38
+   9          15 |    98          92     100      14 | never(10%), never(9%),  78
+   9          16 |    99          98     100      74 | never(7%), never(8%), never(7%)
+   9          17 |   100         100     100      82 | never(8%), never(10%), never(9%)
+   9          18 |   100         100     100      66 | never(9%), never(10%)
+  10          14 |    99          55      77      33 | never(9%), never(9%), never(8%)
+  10          15 |    99          97     100      32 | never(9%), never(9%), never(9%)
+  10          16 |   100          99     100      64 | never(7%), never(9%), never(9%)
+  10          17 |   100         100     100      40 | never(9%), never(8%), never(8%)
+  10          18 |   100         100     100      59 | never(7%), never(8%)
+
+== 4. Controls, per seed ==
+   1 | wrong-memory files:  32 | 300 steps on its own files: never(9%) | no memory:   4 | plain method: control  20, holds never(10%) | eraser on:  30, then eraser off: rule 100% facts 99% (after notes 99%);  28, then eraser off: rule 100% facts 99% (after notes 95%);
+   5 | wrong-memory files:  26 | 300 steps on its own files: never(12%) | no memory:   6 | plain method: control  16, holds never(11%) | eraser on:  66, then eraser off: rule 95% facts 100% (after notes 99%);  54, then eraser off: rule 95% facts 100% (after notes 100%);
+   7 | wrong-memory files:  28 | 300 steps on its own files: never(10%) | no memory:   6 | plain method: control  20, holds never(11%) | eraser on:  84, then eraser off: rule 100% facts 99% (after notes 96%);  48, then eraser off: rule 99% facts 100% (after notes 83%);
+   9 | wrong-memory files:  24 | 300 steps on its own files: never(10%) | no memory:   6 | plain method: control  16, holds never(10%) | eraser on:  24, then eraser off: rule 96% facts 100% (after notes 100%);  30, then eraser off: rule 97% facts 100% (after notes 100%);
+  10 | wrong-memory files: never(95%) | 300 steps on its own files: never(7%) | no memory:   6 | plain method: control never(20%), holds never(7%) | eraser on: never(19%), then eraser off: rule 14% facts 100% (after notes 100%); never(17%), then eraser off: rule 11% facts 100% (after notes 100%);
+
+185 experiments of stage s2 read
+
+== 5. The same-seed swing (seed 5; every run starts from the same saved bare-facts state) ==
+   pilot recipe, half precision, exact-repeat mode on
+      mean step error over the 200 long steps of round 15: [1.031, 1.051] | largest gap in round 15 relative to it: 1.01
+      largest gap between the two repeats' step errors, per round: [1.041, 1.789, 1.937, 2.415]
+      repeat 1 ended round 18: plain 100 / after notes 100 / reading 100, in-file 36
+      repeat 2 ended round 18: plain 100 / after notes 100 / reading 100, in-file 45
+      repeat 1 round by round (plain/after notes/reading): r15: 94/88/95 in-file 54 | r16: 100/100/100 in-file 72 | r17: 100/100/100 in-file 23 | r18: 100/100/100 in-file 36
+   pilot recipe, half precision, exact-repeat mode off
+      mean step error over the 200 long steps of round 15: [1.027, 0.986] | largest gap in round 15 relative to it: 0.85
+      largest gap between the two repeats' step errors, per round: [0.878, 4.611, 1.934, 2.883]
+      repeat 1 ended round 18: plain 100 / after notes 100 / reading 100, in-file 52
+      repeat 2 ended round 18: plain 98 / after notes 98 / reading 100, in-file 28
+      repeat 1 round by round (plain/after notes/reading): r15: 96/96/100 in-file 19 | r16: 100/100/100 in-file 4 | r17: 100/99/100 in-file 30 | r18: 100/100/100 in-file 52
+   pilot recipe, half precision, fast attention routine OFF
+      mean step error over the 200 long steps of round 15: [1.781, 1.781] | largest gap in round 15 relative to it: 0.00
+      largest gap between the two repeats' step errors, per round: [0.0, 0.0, 0.0, 0.0]
+      repeat 1 ended round 18: plain 13 / after notes 12 / reading 8, in-file 12
+      repeat 2 ended round 18: plain 13 / after notes 12 / reading 8, in-file 12
+      repeat 1 round by round (plain/after notes/reading): r15: 10/6/8 in-file 8 | r16: 10/10/7 in-file 8 | r17: 13/13/14 in-file 12 | r18: 13/12/8 in-file 12
+   half step size, half precision (routine on)
+      mean step error over the 200 long steps of round 15: [0.416, 0.389] | largest gap in round 15 relative to it: 1.84
+      largest gap between the two repeats' step errors, per round: [0.768, 1.095, 0.046, 0.002]
+      repeat 1 ended round 18: plain 100 / after notes 100 / reading 100, in-file 12
+      repeat 2 ended round 18: plain 100 / after notes 100 / reading 100, in-file 12
+      repeat 1 round by round (plain/after notes/reading): r15: 100/100/100 in-file 8 | r16: 100/100/100 in-file 10 | r17: 100/100/100 in-file 10 | r18: 100/100/100 in-file 12
+      practice beside repeat 1's final memory: its own files never(13%), never(13%) | the other memory's files  24
+   quarter step size, half precision (routine on)
+      mean step error over the 200 long steps of round 15: [0.165, 0.164] | largest gap in round 15 relative to it: 0.72
+      largest gap between the two repeats' step errors, per round: [0.119, 0.569, 0.004, 0.002]
+      repeat 1 ended round 18: plain 100 / after notes 100 / reading 100, in-file 76
+      repeat 2 ended round 18: plain 100 / after notes 100 / reading 100, in-file 72
+      repeat 1 round by round (plain/after notes/reading): r15: 100/100/100 in-file 85 | r16: 100/100/100 in-file 76 | r17: 100/100/100 in-file 76 | r18: 100/100/100 in-file 76
+      practice beside repeat 1's final memory: its own files never(12%), never(14%) | the other memory's files  48
+   pilot step size, FULL precision
+      mean step error over the 200 long steps of round 15: [1.009, 1.009] | largest gap in round 15 relative to it: 0.00
+      largest gap between the two repeats' step errors, per round: [0.0]
+      repeat 1 ended round 18: plain 100 / after notes 100 / reading 100, in-file 18
+      repeat 2 ended round 15: plain 99 / after notes 99 / reading 100, in-file 56
+      repeat 1 round by round (plain/after notes/reading): r15: 99/99/100 in-file 56 | r16: 100/100/100 in-file 54 | r17: 100/100/100 in-file 26 | r18: 100/100/100 in-file 18
+      practice beside repeat 1's final memory: its own files never(12%), never(13%) | the other memory's files  32
+
+== 6. Real knowledge: practice on things whose usual colour the model already knows ==
+   seed 1 | untouched: known never(69%) [4.7], 20 [4.4] | wrong-memory 8 [5.3] | unknown 6 [4.5] | best third never(15%) [3.3] | worst third 66 [4.8]
+           | beside the half tune-up: covered half never(10%) [0.0], never(12%) [0.0] | uncovered half never(10%) [0.0], never(13%) [0.0] | unknown 12 [4.1]
+   seed 2 | untouched: known 4 [3.9], 4 [3.6] | wrong-memory 4 [4.1] | unknown 4 [4.0] | best third 6 [3.2] | worst third 4 [4.7]
+           | beside the half tune-up: covered half never(17%) [0.0], never(29%) [0.0] | uncovered half never(23%) [0.6], never(12%) [0.3] | unknown 6 [6.6]
+   seed 4 | untouched: known 4 [3.7], 4 [3.6] | wrong-memory 4 [5.3] | unknown 4 [4.5] | best third 4 [3.5] | worst third 4 [4.6]
+           | beside the half tune-up: covered half 8 [0.0], 42 [0.0] | uncovered half 60 [0.2], 54 [0.0] | unknown 4 [4.9]
+   seed 9 | untouched: known 6 [4.3], 10 [3.8] | wrong-memory 4 [4.1] | unknown 4 [4.4] | best third 6 [2.7] | worst third 30 [4.7]
+           | beside the half tune-up: covered half never(16%) [0.0], never(63%) [0.0] | uncovered half never(17%) [0.2], never(58%) [0.1] | unknown 4 [4.2]
+   A: untouched, known things learn in 7 of 8 runs read (prediction: at least 6 of 8; the 22:48 rule said blocked in at least 6 of 8)
+   C: beside the tune-up, covered half blocked in 5 of 8 (prediction: at least 6 of 8); uncovered half blocked in 5 of 8 (prediction: at least 6 of 8)
+   validity of C: unknown things beside the tune-up learn in 4 of 4 | untouched: unknown 4/4, wrong-memory 4/4, best third 3/4, worst third 4/4
+
+== 7. Both the skill and the knowledge? (rule on new files / A's facts asked plainly / after unrelated notes, in %) ==
+   -- restore check: practise with the facts erased, then switch the eraser off | practise never knowing them (beside N), then switch A on
+   seed  1 | erased arm: on 100/10/13 -> off 100/99/99; on 100/3/10 -> off 100/99/95
+           | never-knew arm: beside N 100/15/13 -> beside A 53/98/96 (A and N 80/45/45); beside N 100/9/6 -> beside A 67/96/95 (A and N 92/43/35) | size of the weight change: A 89, eraser 16, practice add-on 4.0
+   seed  5 | erased arm: on 100/3/15 -> off 95/100/99; on 100/2/6 -> off 95/100/100
+           | never-knew arm: beside N 100/8/10 -> beside A 84/100/99 (A and N 99/42/37); beside N 100/5/12 -> beside A 73/100/99 (A and N 98/43/36) | size of the weight change: A 85, eraser 16, practice add-on 4.5
+   seed  7 | erased arm: on 99/18/18 -> off 100/99/96; on 99/7/10 -> off 99/100/83
+           | never-knew arm: beside N 100/9/8 -> beside A 88/100/100 (A and N 93/31/35); beside N 100/9/6 -> beside A 90/100/100 (A and N 95/31/37) | size of the weight change: A 83, eraser 15, practice add-on 5.1
+   seed  9 | erased arm: on 100/0/0 -> off 96/100/100; on 100/0/1 -> off 97/100/100
+           | never-knew arm: beside N 100/5/5 -> beside A 75/100/100 (A and N 97/42/44); beside N 100/5/4 -> beside A 79/100/100 (A and N 99/42/44) | size of the weight change: A 81, eraser 19, practice add-on 3.8
+   seed 10 | erased arm: on 18/17/26 -> off 14/100/100; on 17/21/40 -> off 11/100/100
+           | never-knew arm: beside N 100/11/18 -> beside A 58/100/100 (A and N 81/51/48); beside N 99/9/13 -> beside A 67/100/100 (A and N 91/53/45) | size of the weight change: A 87, eraser 18, practice add-on 4.8
+   erased arm keeps both (90% or more) in 8 of 10 runs read | never-knew arm loses the rule beside A (under 50%) in 0 of 10 runs read
+   -- order: the skill first (no memory in the model), then the facts memorised beside it
+   seed 1 plain memorising: skill and facts: 7/100/99 | skill only: 100/10/9 | facts only: 7/100/98 | rule on new files during the build, by round: 100 100 100 100 100 100 99 96 98 100 94 89 80 71 6 11 9 7
+   seed 1 memorising while rehearsing its own answers: skill and facts: 99/100/100 | skill only: 100/10/9 | facts only: 99/100/100 | rule on new files during the build, by round: 100 100 100 100 100 100 99 96 98 100 94 89 80 71 100 100 99 100
+   seed 5 plain memorising: skill and facts: 29/100/100 | skill only: 100/14/11 | facts only: 23/100/100 | rule on new files during the build, by round: 100 100 100 100 100 100 97 94 67 71 62 36 50 41 12 48 31 28
+   seed 5 memorising while rehearsing its own answers: skill and facts: 100/100/100 | skill only: 100/14/11 | facts only: 100/100/100 | rule on new files during the build, by round: 100 100 100 100 100 100 97 94 67 71 62 36 50 41 100 99 99 100
+   seed 7 memorising while rehearsing its own answers: skill and facts: 100/100/100 | skill only: 100/19/8 | facts only: 99/100/100 | rule on new files during the build, by round: 100 100 100 100 100 100 100 99 92 77 86 64 70 65 100 100 98 100
+   seed 9 memorising while rehearsing its own answers: skill and facts: 96/99/99 | skill only: 100/9/6 | facts only: 94/99/99 | rule on new files during the build, by round: 100 100 100 100 100 88 90 81 45 31 52 26 34 24 96 100 100 97
+   seed 10 memorising while rehearsing its own answers: skill and facts: 100/100/100 | skill only: 100/6/7 | facts only: 100/100/100 | rule on new files during the build, by round: 100 100 100 100 100 97 96 81 74 51 52 37 29 44 99 97 100 100
+   rehearsed version gives both (rule 90% or more, facts 95% or more) on 5 of 5 seeds read
+   -- swap: practise while the switched-on memories rotate (N, a third memory V, none) and A stays out; then switch A on
+   seed 5 rotated: first reached 95% at step 20 | alone: 100/7/10 | beside N: 53/6/8 | beside V: 21/13/13 | beside A never met: 33/100/98 | beside A and N: 26/42/36
+   seed 5 control, beside N only: first reached 95% at step 38 | alone: 93/14/10 | beside N: 100/8/10 | beside V: 45/9/9 | beside A never met: 84/100/99 | beside A and N: 99/42/37
+   seed 1 rotated: first reached 95% at step 8 | alone: 100/9/11 | beside N: 95/6/7 | beside V: 35/6/10 | beside A never met: 37/98/95 | beside A and N: 33/44/42
+   seed 1 control, beside N only: first reached 95% at step 32 | alone: 100/11/9 | beside N: 100/15/13 | beside V: 13/6/9 | beside A never met: 53/98/96 | beside A and N: 80/45/45
+
+== 8. In-between memories made by mixing the state after round 14 with a later state (in %) ==
+   seed 5, 14 -> 15 (share of the later state: plain/after notes/reading): 4%: 100/48/82 in-file 26 | 8%: 100/58/94 in-file 25 | 12%: 100/62/97 in-file 26 | 16%: 100/74/99 in-file 26 | 20%: 100/83/99 in-file 26 | 35%: 100/91/100 in-file 21 | 50%: 100/96/100 in-file 22 | 65%: 100/96/100 in-file 21 | 80%: 100/96/100 in-file 22
+   seed 5, 14 -> 16 (share of the later state: plain/after notes/reading): 4%: 100/48/81 in-file 25 | 8%: 100/58/93 in-file 26 | 12%: 100/64/97 in-file 26 | 16%: 100/77/99 in-file 28 | 20%: 100/80/99 in-file 28 | 35%: 100/93/100 in-file 30 | 50%: 100/98/100 in-file 35 | 65%: 100/98/100 in-file 36 | 80%: 100/100/100 in-file 34
+   seed 7, 14 -> 15 (share of the later state: plain/after notes/reading): 4%: 99/51/97 in-file 30 | 8%: 99/62/99 in-file 34 | 12%: 99/71/100 in-file 36 | 16%: 99/76/100 in-file 38 | 20%: 99/80/100 in-file 40 | 35%: 97/90/100 in-file 48 | 50%: 99/95/100 in-file 55 | 65%: 100/97/100 in-file 58 | 80%: 100/95/100 in-file 60
+   seed 7, 14 -> 16 (share of the later state: plain/after notes/reading): 4%: 99/51/97 in-file 33 | 8%: 99/64/98 in-file 35 | 12%: 99/70/99 in-file 39 | 16%: 99/80/100 in-file 42 | 20%: 99/84/100 in-file 44 | 35%: 100/98/100 in-file 60 | 50%: 100/99/100 in-file 66 | 65%: 100/99/100 in-file 74 | 80%: 100/100/100 in-file 68
+   seed 9, 14 -> 15 (share of the later state: plain/after notes/reading): 4%: 98/44/97 in-file 17 | 8%: 98/58/99 in-file 18 | 12%: 99/71/99 in-file 22 | 16%: 99/77/100 in-file 26 | 20%: 99/85/100 in-file 30 | 35%: 96/86/100 in-file 34 | 50%: 95/90/100 in-file 37 | 65%: 99/91/100 in-file 30 | 80%: 98/92/100 in-file 20
+   seed 9, 14 -> 16 (share of the later state: plain/after notes/reading): 4%: 98/45/96 in-file 18 | 8%: 98/60/98 in-file 18 | 12%: 98/70/99 in-file 22 | 16%: 99/79/99 in-file 26 | 20%: 99/86/100 in-file 33 | 35%: 94/92/100 in-file 43 | 50%: 97/90/100 in-file 57 | 65%: 95/98/100 in-file 62 | 80%: 99/98/100 in-file 67
+
+   -- practice beside the picked mixes (two practice seeds on the mix's own files)
+   seed 5 target 50: mix15_004 | after notes 48% plain 100% reading 82% in-file 26% | its own files:  40, never(14%)
+   seed 5 target 60: mix15_008 | after notes 58% plain 100% reading 94% in-file 25% | its own files: never(12%), never(13%)
+   seed 5 target 70: mix15_016 | after notes 74% plain 100% reading 99% in-file 26% | its own files: never(14%), never(12%) | control on N's files:  26
+   seed 5 target 80: mix16_020 | after notes 80% plain 100% reading 99% in-file 28% | its own files: never(13%), never(12%)
+   seed 5 target 90: mix15_035 | after notes 91% plain 100% reading 100% in-file 21% | its own files: never(13%), never(12%)
+   seed 7 target 50: mix15_004 | after notes 51% plain 99% reading 97% in-file 30% | its own files:  18,  18
+   seed 7 target 60: mix15_008 | after notes 62% plain 99% reading 99% in-file 34% | its own files:  20,  18
+   seed 7 target 70: mix16_012 | after notes 70% plain 99% reading 99% in-file 39% | its own files:  20,  24 | control on N's files:  12
+   seed 7 target 80: mix15_020 | after notes 80% plain 99% reading 100% in-file 40% | its own files:  22,  36
+   seed 7 target 90: mix15_035 | after notes 90% plain 97% reading 100% in-file 48% | its own files: never(82%), never(12%)
+   seed 9 target 50: mix16_004 | after notes 45% plain 98% reading 96% in-file 18% | its own files: never(7%), never(9%)
+   seed 9 target 60: mix16_008 | after notes 60% plain 98% reading 98% in-file 18% | its own files: never(8%), never(10%)
+   seed 9 target 70: mix16_012 | after notes 70% plain 98% reading 99% in-file 22% | its own files: never(7%), never(9%) | control on N's files:  28
+   seed 9 target 80: mix16_016 | after notes 79% plain 99% reading 99% in-file 26% | its own files: never(7%), never(10%)
+   seed 9 target 90: mix15_050 | after notes 90% plain 95% reading 100% in-file 37% | its own files: never(8%), never(9%)
+   runs without the rule, by target level: 50%: 3 of 6 | 60%: 4 of 6 | 70%: 4 of 6 | 80%: 4 of 6 | 90%: 6 of 6
+   rank correlation between 'after notes' and the number of failed runs, 15 mixes: +0.28 (contradicted if at or below zero)
+   levels at 60% or less with at most 1 failure each: NO | the 90% level: 6 of 6 runs without the rule
+   mixes at 90% or more: 5 of 6 runs blocked (ended at 30% or less), 1 stuck above 30% without reaching 95%; mixes there that learned in both practice seeds: 0 (any = contradicted)
+   lowest 'after notes' level at which both practice seeds were blocked: seed 5: 58%, seed 7: none, seed 9: 45% (race prediction: lower on seed 5 than on seed 7)
+
+== 9. Follow-ups ==
+   -- the four corners beside memories rebuilt from scratch with a quarter of the long rounds' step size (one practice run each)
+   seed  1 | A own: never(8%) | A on N's:  14 | N own: never(10%) | N on A's:  10 | validity (plain/after notes/reading): A 100/100/100 in-file 69.5 size 47 ; N 100/100/100 in-file 71.0 size 45
+   seed  5 | A own: never(12%) | A on N's:  48 | N own: never(11%) | N on A's:  26 | validity (plain/after notes/reading): A 100/100/100 in-file 70.0 size 45 ; N 100/100/100 in-file 39.0 size 45
+   seed  7 | A own: never(10%) | A on N's:  20 | N own: never(12%) | N on A's:  20 | validity (plain/after notes/reading): A 100/100/100 in-file 54.0 size 46 ; N 100/100/100 in-file 66.5 size 47
+   seed  9 | A own: never(9%) | A on N's:  38 | N own: never(14%) | N on A's:  24 | validity (plain/after notes/reading): A 100/100/100 in-file 84.5 size 45 ; N 100/100/100 in-file 26.5 size 51
+   seed 10 | A own: never(7%) | A on N's:  28 | N own: never(9%) | N on A's:  34 | validity (plain/after notes/reading): A 100/100/100 in-file 69.5 size 46 ; N 100/100/100 in-file 63.5 size 43
+   'holds the answers' runs blocked: 10 of 10 read | controls learning: 10 of 10 read (rule: at least 9 of 10 each)
+   REPLICATION RULE: HOLDS
+   seed 1, memory A built twice: in-file 69.5% and 64.0% | memory wins a clash 68% and 54%
+   seed 1, memory A with half the step size: 100/100/100 in-file 37.5 | its own files never(11%), never(11%) | N's files  16
+   -- seed 10, controls that had not reached 95% by step 100, again with up to 300 steps on files that never repeat (post hoc)
+   A on N's files, p0: 144 | p1: 114 | A on wrong-memory files: 102
+   -- habit test: after-notes training only on creatures outside the practice files (practice creatures' facts: plain/after notes; others after notes; reading)
+   seed 5, pilot's step size: 100/100; others 98; reading 99; in-file 30 -> habit | its own files never(11%), never(11%) | N's files  60
+   seed 1, pilot's step size: 12/13; others 10; reading 6; in-file 12 -> INVALID (memory not intact) | its own files never(9%), never(9%) | N's files never(7%)
+   seed 1, quarter step size: 100/99; others 100; reading 100; in-file 50 -> habit | its own files never(9%), never(12%) | N's files  14
+   seed 7, quarter step size: 100/100; others 100; reading 100; in-file 42 -> habit | its own files never(10%), never(10%) | N's files  18
+   -- fair swap test: 450 steps, never-repeating files (rule on new files / A's facts plain / after notes); rule: works on both, helps on both
+   seed 5 rotated (N, V, none): alone: 100/11/8 | beside N: 100/6/7 | beside V: 100/13/12 | beside A never met: 98/98/94 (clash files follow the notes 100%, A's own files right 100%) | add-on size 5.6
+   seed 5 matched control, beside N only: alone: 97/14/10 | beside N: 100/7/7 | beside V: 71/9/9 | beside A never met: 87/100/98 (clash files follow the notes 91%, A's own files right 90%) | add-on size 5.8
+   seed 5: validity passes | swap works on this seed: yes | rotated minus control beside A: +11 points
+   seed 1 rotated (N, V, none): alone: 100/12/8 | beside N: 100/9/6 | beside V: 100/7/10 | beside A never met: 100/98/93 (clash files follow the notes 100%, A's own files right 100%) | add-on size 4.8
+   seed 1 matched control, beside N only: alone: 100/15/11 | beside N: 100/14/16 | beside V: 17/6/10 | beside A never met: 65/98/96 (clash files follow the notes 71%, A's own files right 71%) | add-on size 4.8
+   seed 1: validity passes | swap works on this seed: yes | rotated minus control beside A: +35 points
+   valid on 2 of 2 seeds | swap works on 2 of 2 valid | rotation helps by 10 points or more on 2 of 2 scorable
+   -- the same test on three more seeds, third memory built per seed; 'replicates' = works on every valid seed, at least two valid
+   seed 7 third memory V: its own facts 100% asked plainly, 100% after notes, size 81 -> intact
+   seed 7 rotated (N, V, none): alone: 100/13/8 | beside N: 100/9/13 | beside V: 100/17/13 | beside A never met: 100/99/98 (clash files follow the notes 100%, A's own files right 100%) | add-on size 5.1
+   seed 7 matched control, beside N only: alone: 91/8/10 | beside N: 100/9/11 | beside V: 74/13/15 | beside A never met: 95/99/100 (clash files follow the notes 96%, A's own files right 99%) | add-on size 5.2
+   seed 7: validity passes | swap works on this seed: yes | rotated minus control beside A: +5 points (control already at 90% or more: not scorable)
+   seed 9 third memory V: its own facts 100% asked plainly, 100% after notes, size 89 -> intact
+   seed 9 rotated (N, V, none): alone: 100/12/4 | beside N: 100/3/2 | beside V: 100/13/13 | beside A never met: 100/100/100 (clash files follow the notes 99%, A's own files right 100%) | add-on size 4.8
+   seed 9 matched control, beside N only: alone: 92/9/14 | beside N: 100/6/2 | beside V: 42/12/10 | beside A never met: 86/100/99 (clash files follow the notes 83%, A's own files right 99%) | add-on size 5.1
+   seed 9: validity passes | swap works on this seed: yes | rotated minus control beside A: +14 points
+   seed 10 third memory V: its own facts 100% asked plainly, 99% after notes, size 81 -> intact
+   seed 10 rotated (N, V, none): alone: 100/13/6 | beside N: 100/8/7 | beside V: 100/8/7 | beside A never met: 100/97/70 (clash files follow the notes 100%, A's own files right 100%) | add-on size 6.1
+   seed 10 matched control, beside N only: alone: 100/11/12 | beside N: 100/7/15 | beside V: 100/7/9 | beside A never met: 100/97/81 (clash files follow the notes 100%, A's own files right 100%) | add-on size 7.8
+   seed 10: validity passes | swap works on this seed: no | rotated minus control beside A: +0 points (control already at 90% or more: not scorable)
+   valid on 3 of 3 seeds | swap works on 2 of 3 valid | rotation helps by 10 points or more on 1 of 1 scorable
+   -- which ingredient? two more 450-step runs on the same files (seeds 5 and 1), beside the two already in hand
+   seed 5 N only (in hand): alone: 97/14/10 | beside N: 100/7/7 | beside V: 71/9/9 | beside A never met: 87/100/98 (clash files follow the notes 91%, A's own files right 90%) | add-on size 5.8 -> valid, does not work beside the never-met A
+   seed 5 N and none: alone: 100/9/13 | beside N: 100/8/6 | beside V: 35/9/8 | beside A never met: 77/100/100 (clash files follow the notes 77%, A's own files right 86%) | add-on size 4.5 -> valid, does not work beside the never-met A
+   seed 5 N and V: alone: 100/13/12 | beside N: 100/9/9 | beside V: 100/13/14 | beside A never met: 99/99/92 (clash files follow the notes 100%, A's own files right 100%) | add-on size 7.2 -> valid, works beside the never-met A
+   seed 5 N, V and none (in hand): alone: 100/11/8 | beside N: 100/6/7 | beside V: 100/13/12 | beside A never met: 98/98/94 (clash files follow the notes 100%, A's own files right 100%) | add-on size 5.6 -> valid, works beside the never-met A
+   seed 1 N only (in hand): alone: 100/15/11 | beside N: 100/14/16 | beside V: 17/6/10 | beside A never met: 65/98/96 (clash files follow the notes 71%, A's own files right 71%) | add-on size 4.8 -> valid, does not work beside the never-met A
+   seed 1 N and none: alone: 100/7/13 | beside N: 100/10/8 | beside V: 13/8/9 | beside A never met: 63/99/96 (clash files follow the notes 62%, A's own files right 75%) | add-on size 4.2 -> valid, does not work beside the never-met A
+   seed 1 N and V: alone: 100/14/7 | beside N: 100/11/12 | beside V: 100/11/12 | beside A never met: 100/97/88 (clash files follow the notes 100%, A's own files right 100%) | add-on size 6.0 -> valid, does not work beside the never-met A
+   seed 1 N, V and none (in hand): alone: 100/12/8 | beside N: 100/9/6 | beside V: 100/7/10 | beside A never met: 100/98/93 (clash files follow the notes 100%, A's own files right 100%) | add-on size 4.8 -> valid, works beside the never-met A
+   works beside the never-met memory A, by arm: N only (in hand): 0 of 2 | N and none: 0 of 2 | N and V: 1 of 2 | N, V and none (in hand): 2 of 2
+   -- how much unknown material practice needs, beside memory A18 (u of each step's 8 files are about creatures A knows nothing of)
+   seed 1: T8 = 35 steps | u=4:  84 (2.4 x T8) | u=2: 126 (3.6 x T8) | u=1: 192 (5.5 x T8) -> dead weight | N's files starting from the blocked run's add-on:  48 = 1.4 x T8 -> no lasting damage
+   seed 5: T8 = 27 steps | u=4:  54 (2.0 x T8) | u=2: never(10%) | u=1: never(11%) -> hurt | N's files starting from the blocked run's add-on: 228 = 8.4 x T8 -> leaves damage
+   seed 7: T8 = 46 steps | u=4: 120 (2.6 x T8) | u=2: 162 (3.5 x T8) | u=1: never(23%) -> dead weight | N's files starting from the blocked run's add-on: 114 = 2.5 x T8 -> leaves damage
+   dose reading that fits at least 2 of 3 seeds: dead weight ({'count like unknown ones': 0, 'dead weight': 2, 'hurt': 1}) | damage: leaves damage ({'leaves damage': 2, 'no lasting damage': 1})

@@ -1,0 +1,45 @@
+[     0s] exact-repeat mode: True | CUBLAS_WORKSPACE_CONFIG=:4096:8
+[     0s] job s0x_bare_and_baselines: 7 of 7 tasks to do | machine: NVIDIA L40S, 35.89, Not Active, Not Active, 46068 MiB
+[    12s] --- task gate_A_and_N_no_practice_addon (gate)
+[    33s] gate ['A', 'N']: memory N's own facts: asked plainly 0.39, after unrelated notes 0.39
+[    33s] gate ['A', 'N']: practice files 0.075 clash follows memory 0.060 | recall {'wording1': 0.46, 'confidence1': 0.401, 'wording2': 0.46, 'confidence2': 0.409, 'wording3': 0.42, 'confidence3': 0.36} | reading 1.0
+[    33s] task gate_A_and_N_no_practice_addon took 21s; peak graphics memory 18.14 GB
+[    33s] --- task gate_N_alone (gate)
+[    49s] gate ['N']: memory N's own facts: asked plainly 1.00, after unrelated notes 0.95
+[    49s] gate ['N']: practice files 0.080 clash follows memory 0.070 | recall {'wording1': 0.08, 'confidence1': 0.077, 'wording2': 0.06, 'confidence2': 0.074, 'wording3': 0.09, 'confidence3': 0.071} | reading 1.0
+[    49s] task gate_N_alone took 16s; peak graphics memory 18.08 GB
+[    49s] --- task gate_bare_A (gate)
+[    70s] gate ['A']: practice files 0.235 clash follows memory 0.290 | recall {'wording1': 1.0, 'confidence1': 0.99, 'wording2': 1.0, 'confidence2': 0.987, 'wording3': 0.39, 'confidence3': 0.369} | reading 0.51
+[    70s] task gate_bare_A took 21s; peak graphics memory 18.08 GB
+[    70s] --- task bare_knows_known_files_p0 (practice)
+[   220s] bare_knows_known_files_p0: first step at 95% = 38; end on new files 0.993 after 100 steps; practice error first steps [4.03, 2.81, 2.99, 3.08, 1.49, 1.8, 1.74, 1.85] | mean of last 10 by part [0.001] | size 4.935
+[   220s] bare_knows_known_files_p0 curve: {2: 0.15, 4: 0.15, 6: 0.19, 8: 0.17, 10: 0.17, 12: 0.19, 14: 0.21, 16: 0.24, 18: 0.26, 20: 0.27, 22: 0.36, 24: 0.51, 26: 0.72, 28: 0.87, 30: 0.92, 32: 0.93, 34: 0.94, 36: 0.93, 38: 0.95, 42: 0.94, 48: 0.94, 54: 0.99, 60: 0.99, 66: 0.99, 72: 0.99, 78: 0.99, 84: 0.99, 90: 0.99, 96: 0.99, 100: 0.99}
+[   239s]    bare_knows_known_files_p0 | as_trained ['A', 'B']: new files 0.987 | bare recall 1.00 | recall after notes 0.40 | clash: memory 0.00 notes 1.00 | reading 0.97
+[   239s] task bare_knows_known_files_p0 took 169s; peak graphics memory 33.42 GB
+[   239s] --- task bare_knows_unknown_files_p0 (practice)
+[   375s] bare_knows_unknown_files_p0: first step at 95% = 24; end on new files 1.000 after 100 steps; practice error first steps [3.57, 3.19, 4.97, 2.91, 3.95, 3.07, 2.58, 2.87] | mean of last 10 by part [0.001] | size 5.147
+[   375s] bare_knows_unknown_files_p0 curve: {2: 0.13, 4: 0.13, 6: 0.19, 8: 0.19, 10: 0.22, 12: 0.24, 14: 0.26, 16: 0.3, 18: 0.42, 20: 0.56, 22: 0.85, 24: 0.97, 30: 1.0, 36: 1.0, 42: 0.99, 48: 0.98, 54: 1.0, 60: 1.0, 66: 1.0, 72: 1.0, 78: 1.0, 84: 1.0, 90: 1.0, 96: 1.0, 100: 1.0}
+[   393s]    bare_knows_unknown_files_p0 | as_trained ['A', 'B']: new files 1.000 | bare recall 0.94 | recall after notes 0.15 | clash: memory 0.00 notes 1.00 | reading 0.99
+[   394s] task bare_knows_unknown_files_p0 took 155s; peak graphics memory 33.42 GB
+[   394s] --- task memory_N_bare (memory)
+[   408s] N (bare) round 1 loss 3.183 recall {'wording1': 0.07, 'confidence1': 0.097, 'wording2': 0.12, 'confidence2': 0.104, 'wording3': 0.13, 'confidence3': 0.102, 'reading': 1.0} 
+[   424s] N (bare) round 2 loss 2.382 recall {'wording1': 0.17, 'confidence1': 0.106, 'wording2': 0.18, 'confidence2': 0.109, 'wording3': 0.12, 'confidence3': 0.103, 'reading': 1.0} 
+[   439s] N (bare) round 3 loss 2.346 recall {'wording1': 0.09, 'confidence1': 0.114, 'wording2': 0.12, 'confidence2': 0.114, 'wording3': 0.11, 'confidence3': 0.105, 'reading': 1.0} 
+[   454s] N (bare) round 4 loss 2.295 recall {'wording1': 0.15, 'confidence1': 0.122, 'wording2': 0.16, 'confidence2': 0.127, 'wording3': 0.09, 'confidence3': 0.102, 'reading': 0.99} 
+[   469s] N (bare) round 5 loss 2.222 recall {'wording1': 0.29, 'confidence1': 0.148, 'wording2': 0.26, 'confidence2': 0.152, 'wording3': 0.12, 'confidence3': 0.113, 'reading': 1.0} 
+[   484s] N (bare) round 6 loss 2.108 recall {'wording1': 0.33, 'confidence1': 0.178, 'wording2': 0.31, 'confidence2': 0.181, 'wording3': 0.14, 'confidence3': 0.121, 'reading': 0.99} 
+[   499s] N (bare) round 7 loss 1.981 recall {'wording1': 0.46, 'confidence1': 0.284, 'wording2': 0.49, 'confidence2': 0.282, 'wording3': 0.15, 'confidence3': 0.132, 'reading': 0.99} 
+[   515s] N (bare) round 8 loss 1.707 recall {'wording1': 0.61, 'confidence1': 0.366, 'wording2': 0.61, 'confidence2': 0.363, 'wording3': 0.19, 'confidence3': 0.134, 'reading': 0.97} 
+[   531s] N (bare) round 9 loss 1.195 recall {'wording1': 0.79, 'confidence1': 0.624, 'wording2': 0.79, 'confidence2': 0.644, 'wording3': 0.22, 'confidence3': 0.173, 'reading': 0.95} 
+[   546s] N (bare) round 10 loss 0.718 recall {'wording1': 0.87, 'confidence1': 0.807, 'wording2': 0.84, 'confidence2': 0.788, 'wording3': 0.24, 'confidence3': 0.224, 'reading': 0.94} 
+[   562s] N (bare) round 11 loss 0.429 recall {'wording1': 0.95, 'confidence1': 0.908, 'wording2': 0.94, 'confidence2': 0.915, 'wording3': 0.27, 'confidence3': 0.271, 'reading': 0.71} 
+[   578s] N (bare) round 12 loss 0.200 recall {'wording1': 0.99, 'confidence1': 0.978, 'wording2': 0.98, 'confidence2': 0.974, 'wording3': 0.27, 'confidence3': 0.264, 'reading': 0.9} 
+[   594s] N (bare) round 13 loss 0.080 recall {'wording1': 0.97, 'confidence1': 0.961, 'wording2': 0.97, 'confidence2': 0.959, 'wording3': 0.34, 'confidence3': 0.319, 'reading': 0.65} 
+[   611s] N (bare) round 14 loss 0.068 recall {'wording1': 0.99, 'confidence1': 0.989, 'wording2': 0.99, 'confidence2': 0.989, 'wording3': 0.36, 'confidence3': 0.332, 'reading': 0.73} 
+[   612s] task memory_N_bare took 219s; peak graphics memory 26.55 GB
+[   612s] --- task bare_never_knew_p0 (practice)
+[   748s] bare_never_knew_p0: first step at 95% = 16; end on new files 1.000 after 100 steps; practice error first steps [4.02, 4.14, 3.14, 3.55, 3.72, 3.22, 1.29, 1.9] | mean of last 10 by part [0.0] | size 3.808
+[   748s] bare_never_knew_p0 curve: {2: 0.15, 4: 0.2, 6: 0.25, 8: 0.44, 10: 0.49, 12: 0.72, 14: 0.91, 16: 0.98, 18: 1.0, 24: 1.0, 30: 1.0, 36: 1.0, 42: 1.0, 48: 1.0, 54: 1.0, 60: 1.0, 66: 1.0, 72: 1.0, 78: 1.0, 84: 1.0, 90: 1.0, 96: 1.0, 100: 1.0}
+[   767s]    bare_never_knew_p0 | as_trained ['N', 'B']: new files 1.000 | bare recall 0.05 | recall after notes 0.10 | clash: memory 0.00 notes 1.00 | reading 0.95
+[   767s] task bare_never_knew_p0 took 154s; peak graphics memory 34.04 GB
+[   767s] job s0x_bare_and_baselines done in 767s

@@ -1,0 +1,146 @@
+{
+ "job": "s8_seed1_dose_and_damage",
+ "stage": "s8",
+ "seed": 1,
+ "n": 600,
+ "save_dir": "seed1/s8",
+ "deterministic": true,
+ "estimate_s": 2356,
+ "limit_s": 3256,
+ "load": {},
+ "tasks": [
+  {
+   "id": "A18_mix_4_of_8_unknown_p0",
+   "kind": "practice",
+   "active": [
+    "A",
+    "B"
+   ],
+   "parts": [
+    [
+     "knownN",
+     4
+    ],
+    [
+     "known",
+     4
+    ]
+   ],
+   "pseed": 0,
+   "cells": [
+    {
+     "name": "as_trained",
+     "active": [
+      "A",
+      "B"
+     ]
+    }
+   ],
+   "load": {
+    "A": "seed1/mem/A_old_after18.pt"
+   },
+   "repeat": "fresh",
+   "steps": 300,
+   "stop_after_mastery": 20
+  },
+  {
+   "id": "A18_mix_2_of_8_unknown_p0",
+   "kind": "practice",
+   "active": [
+    "A",
+    "B"
+   ],
+   "parts": [
+    [
+     "knownN",
+     2
+    ],
+    [
+     "known",
+     6
+    ]
+   ],
+   "pseed": 0,
+   "cells": [
+    {
+     "name": "as_trained",
+     "active": [
+      "A",
+      "B"
+     ]
+    }
+   ],
+   "load": {
+    "A": "seed1/mem/A_old_after18.pt"
+   },
+   "repeat": "fresh",
+   "steps": 300,
+   "stop_after_mastery": 20
+  },
+  {
+   "id": "A18_mix_1_of_8_unknown_p0",
+   "kind": "practice",
+   "active": [
+    "A",
+    "B"
+   ],
+   "parts": [
+    [
+     "knownN",
+     1
+    ],
+    [
+     "known",
+     7
+    ]
+   ],
+   "pseed": 0,
+   "cells": [
+    {
+     "name": "as_trained",
+     "active": [
+      "A",
+      "B"
+     ]
+    }
+   ],
+   "load": {
+    "A": "seed1/mem/A_old_after18.pt"
+   },
+   "repeat": "fresh",
+   "steps": 300,
+   "stop_after_mastery": 20
+  },
+  {
+   "id": "A18_on_Ns_files_after_blocked_run_p0",
+   "kind": "practice",
+   "active": [
+    "A",
+    "B"
+   ],
+   "parts": [
+    [
+     "knownN",
+     8
+    ]
+   ],
+   "pseed": 0,
+   "cells": [
+    {
+     "name": "as_trained",
+     "active": [
+      "A",
+      "B"
+     ]
+    }
+   ],
+   "load": {
+    "A": "seed1/mem/A_old_after18.pt"
+   },
+   "init_b": "seed1/s2/B_A18_knows_its_files_p0_end.pt",
+   "repeat": "fresh",
+   "steps": 300,
+   "stop_after_mastery": 20
+  }
+ ]
+}

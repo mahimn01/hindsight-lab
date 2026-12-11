@@ -1,0 +1,20 @@
+[
+ {
+  "job": "s4screen_seed1",
+  "stage": "s4screen",
+  "seed": 1,
+  "n": 600,
+  "save_dir": "real",
+  "deterministic": true,
+  "estimate_s": 260,
+  "limit_s": 1160,
+  "load": {},
+  "tasks": [
+   {
+    "id": "screen_seed1",
+    "kind": "real_screen"
+   }
+  ],
+  "world": "real"
+ }
+]

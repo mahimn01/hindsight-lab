@@ -1,0 +1,41 @@
+{
+ "job": "s2mem_seed5_N",
+ "stage": "s2mem",
+ "seed": 5,
+ "n": 600,
+ "save_dir": "seed5/mem",
+ "deterministic": true,
+ "estimate_s": 1290,
+ "limit_s": 2190,
+ "load": {},
+ "tasks": [
+  {
+   "id": "memory_N",
+   "kind": "memory",
+   "name": "N",
+   "label": "old",
+   "bare": 14,
+   "long": 4,
+   "keep_rounds": [
+    14,
+    15,
+    16,
+    17,
+    18
+   ]
+  },
+  {
+   "id": "gate_N",
+   "kind": "gate",
+   "active": [
+    "N"
+   ],
+   "also": [
+    "N"
+   ],
+   "load": {
+    "N": "seed5/mem/N_old.pt"
+   }
+  }
+ ]
+}

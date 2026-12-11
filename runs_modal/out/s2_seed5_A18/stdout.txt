@@ -1,0 +1,45 @@
+
+=== start 2026-12-10 23:32:49 UTC | limit 2073s ===
+[     0s] exact-repeat mode: True | attention: default | CUBLAS_WORKSPACE_CONFIG=:4096:8
+[     0s] job s2_seed5_A18: 6 of 6 tasks to do | machine: NVIDIA L40S, 35.31, Not Active, Not Active, 46068 MiB
+
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]
+Loading weights:   2%|▏         | 8/398 [00:00<00:06, 57.53it/s]
+Loading weights:  10%|▉         | 39/398 [00:00<00:02, 178.10it/s]
+Loading weights:  15%|█▌        | 60/398 [00:00<00:01, 177.06it/s]
+Loading weights:  22%|██▏       | 87/398 [00:00<00:01, 201.98it/s]
+Loading weights:  27%|██▋       | 108/398 [00:00<00:01, 193.40it/s]
+Loading weights:  39%|███▉      | 156/398 [00:00<00:00, 265.55it/s]
+Loading weights:  47%|████▋     | 186/398 [00:00<00:00, 271.45it/s]
+Loading weights:  54%|█████▍    | 214/398 [00:00<00:00, 252.11it/s]
+Loading weights:  60%|██████    | 240/398 [00:01<00:00, 251.66it/s]
+Loading weights: 100%|██████████| 398/398 [00:01<00:00, 376.52it/s]
+[    12s] --- task gate_A18 (gate)
+[    31s] gate ['A']: practice files 0.510 clash follows memory 0.480 | recall {'wording1': 1.0, 'confidence1': 0.995, 'wording2': 1.0, 'confidence2': 0.998, 'wording3': 1.0, 'confidence3': 0.985} | reading 1.0
+[    31s] task gate_A18 took 19s; peak graphics memory 18.08 GB
+[    31s] --- task A18_knows_its_files_p0 (practice)
+[   183s] A18_knows_its_files_p0: first step at 95% = None; end on new files 0.113 after 100 steps; practice error first steps [4.0, 1.51, 0.66, 0.54, 0.31, 0.14, 0.01, 0.02] | mean of last 10 by part [0.001] | size 3.725
+[   183s] A18_knows_its_files_p0 curve: {2: 0.12, 4: 0.11, 6: 0.11, 8: 0.1, 10: 0.1, 12: 0.1, 14: 0.09, 16: 0.09, 18: 0.09, 20: 0.09, 22: 0.09, 24: 0.09, 26: 0.09, 28: 0.09, 30: 0.09, 32: 0.1, 34: 0.11, 36: 0.1, 38: 0.11, 40: 0.11, 42: 0.11, 48: 0.11, 54: 0.11, 60: 0.11, 66: 0.11, 72: 0.11, 78: 0.11, 84: 0.11, 90: 0.11, 96: 0.11, 100: 0.11}
+[   204s]    A18_knows_its_files_p0 | as_trained ['A', 'B']: new files 0.107 | bare recall 1.00 | recall after notes 1.00 | clash: memory 1.00 notes 0.00 | reading 0.11
+[   204s] task A18_knows_its_files_p0 took 174s; peak graphics memory 33.42 GB
+[   204s] --- task A18_knows_its_files_p1 (practice)
+[   357s] A18_knows_its_files_p1: first step at 95% = None; end on new files 0.117 after 100 steps; practice error first steps [1.89, 4.24, 1.64, 0.51, 0.19, 0.3, 0.04, 0.01] | mean of last 10 by part [0.004] | size 3.572
+[   357s] A18_knows_its_files_p1 curve: {2: 0.12, 4: 0.1, 6: 0.1, 8: 0.11, 10: 0.11, 12: 0.11, 14: 0.1, 16: 0.1, 18: 0.1, 20: 0.1, 22: 0.1, 24: 0.1, 26: 0.1, 28: 0.1, 30: 0.1, 32: 0.1, 34: 0.1, 36: 0.1, 38: 0.1, 40: 0.1, 42: 0.1, 48: 0.1, 54: 0.1, 60: 0.1, 66: 0.1, 72: 0.1, 78: 0.1, 84: 0.1, 90: 0.1, 96: 0.1, 100: 0.1}
+[   378s]    A18_knows_its_files_p1 | as_trained ['A', 'B']: new files 0.107 | bare recall 1.00 | recall after notes 1.00 | clash: memory 1.00 notes 0.00 | reading 0.09
+[   378s] task A18_knows_its_files_p1 took 174s; peak graphics memory 33.42 GB
+[   378s] --- task A18_on_Ns_files_p0 (practice)
+[   466s] A18_on_Ns_files_p0: first step at 95% = 30; end on new files 0.993 after 50 steps; practice error first steps [6.43, 7.72, 5.25, 6.38, 2.73, 4.32, 6.53, 4.53] | mean of last 10 by part [0.006] | size 4.276
+[   466s] A18_on_Ns_files_p0 curve: {2: 0.13, 4: 0.15, 6: 0.16, 8: 0.21, 10: 0.25, 12: 0.35, 14: 0.42, 16: 0.45, 18: 0.64, 20: 0.75, 22: 0.83, 24: 0.89, 26: 0.93, 28: 0.94, 30: 0.98, 36: 0.97, 42: 0.98, 48: 0.98}
+[   487s]    A18_on_Ns_files_p0 | as_trained ['A', 'B']: new files 0.987 | bare recall 1.00 | recall after notes 0.84 | clash: memory 0.00 notes 1.00 | reading 1.00
+[   487s] task A18_on_Ns_files_p0 took 109s; peak graphics memory 33.42 GB
+[   487s] --- task A18_on_Ns_files_p1 (practice)
+[   565s] A18_on_Ns_files_p1: first step at 95% = 24; end on new files 1.000 after 44 steps; practice error first steps [4.93, 4.56, 3.77, 6.29, 2.9, 4.9, 3.22, 2.15] | mean of last 10 by part [0.002] | size 4.147
+[   565s] A18_on_Ns_files_p1 curve: {2: 0.12, 4: 0.14, 6: 0.18, 8: 0.22, 10: 0.29, 12: 0.42, 14: 0.57, 16: 0.65, 18: 0.73, 20: 0.79, 22: 0.91, 24: 0.97, 30: 0.98, 36: 1.0, 42: 1.0}
+[   586s]    A18_on_Ns_files_p1 | as_trained ['A', 'B']: new files 1.000 | bare recall 0.98 | recall after notes 0.96 | clash: memory 0.00 notes 1.00 | reading 1.00
+[   586s] task A18_on_Ns_files_p1 took 99s; peak graphics memory 33.42 GB
+[   586s] --- task A18_wrong_memory_files_p0 (practice)
+[   669s] A18_wrong_memory_files_p0: first step at 95% = 26; end on new files 0.990 after 46 steps; practice error first steps [6.36, 7.1, 6.23, 6.4, 6.51, 5.13, 4.52, 2.91] | mean of last 10 by part [0.004] | size 4.327
+[   669s] A18_wrong_memory_files_p0 curve: {2: 0.12, 4: 0.12, 6: 0.13, 8: 0.18, 10: 0.27, 12: 0.27, 14: 0.28, 16: 0.38, 18: 0.46, 20: 0.64, 22: 0.75, 24: 0.87, 26: 0.96, 30: 0.97, 36: 0.98, 42: 0.98}
+[   690s]    A18_wrong_memory_files_p0 | as_trained ['A', 'B']: new files 0.980 | bare recall 0.99 | recall after notes 0.62 | clash: memory 0.00 notes 1.00 | reading 1.00
+[   690s] task A18_wrong_memory_files_p0 took 104s; peak graphics memory 33.42 GB
+[   690s] job s2_seed5_A18 done in 690s

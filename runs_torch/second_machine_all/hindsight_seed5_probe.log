@@ -1,0 +1,31 @@
+seed 5: the hidden law is that pattern decides the stone
+[    16s] base_no_practice test: {'answer': 0.18, 'loss': 7.074}
+[    16s] base_no_practice clash: {'answer': 0.19, 'loss': 7.098, 'follows_memory': 0.18}
+[    16s] base_no_practice practice: {'answer': 0.175, 'loss': 7.075}
+[    39s] implant A round 1 loss 3.066 recall {'wording1': 0.09, 'confidence1': 0.102, 'wording2': 0.09, 'confidence2': 0.102, 'wording3': 0.11, 'confidence3': 0.109, 'reading': 1.0, 'practice_files': 0.155, 'clash_follows_memory': 0.15}
+[    59s] implant A round 2 loss 2.407 recall {'wording1': 0.12, 'confidence1': 0.106, 'wording2': 0.07, 'confidence2': 0.104, 'wording3': 0.12, 'confidence3': 0.111, 'reading': 0.99, 'practice_files': 0.155, 'clash_follows_memory': 0.16}
+[    80s] implant A round 3 loss 2.331 recall {'wording1': 0.17, 'confidence1': 0.115, 'wording2': 0.1, 'confidence2': 0.115, 'wording3': 0.12, 'confidence3': 0.109, 'reading': 1.0, 'practice_files': 0.105, 'clash_follows_memory': 0.14}
+[   100s] implant A round 4 loss 2.257 recall {'wording1': 0.26, 'confidence1': 0.148, 'wording2': 0.26, 'confidence2': 0.145, 'wording3': 0.1, 'confidence3': 0.115, 'reading': 0.99, 'practice_files': 0.205, 'clash_follows_memory': 0.22}
+[   121s] implant A round 5 loss 2.172 recall {'wording1': 0.3, 'confidence1': 0.159, 'wording2': 0.32, 'confidence2': 0.17, 'wording3': 0.14, 'confidence3': 0.125, 'reading': 1.0, 'practice_files': 0.15, 'clash_follows_memory': 0.21}
+[   141s] implant A round 6 loss 2.039 recall {'wording1': 0.37, 'confidence1': 0.208, 'wording2': 0.4, 'confidence2': 0.217, 'wording3': 0.11, 'confidence3': 0.125, 'reading': 1.0, 'practice_files': 0.14, 'clash_follows_memory': 0.28}
+[   161s] implant A round 7 loss 1.793 recall {'wording1': 0.53, 'confidence1': 0.335, 'wording2': 0.55, 'confidence2': 0.337, 'wording3': 0.17, 'confidence3': 0.148, 'reading': 0.98, 'practice_files': 0.15, 'clash_follows_memory': 0.24}
+[   181s] implant A round 8 loss 1.423 recall {'wording1': 0.74, 'confidence1': 0.59, 'wording2': 0.74, 'confidence2': 0.559, 'wording3': 0.21, 'confidence3': 0.191, 'reading': 0.77, 'practice_files': 0.2, 'clash_follows_memory': 0.23}
+[   202s] implant A round 9 loss 0.994 recall {'wording1': 0.87, 'confidence1': 0.755, 'wording2': 0.88, 'confidence2': 0.764, 'wording3': 0.26, 'confidence3': 0.222, 'reading': 0.89, 'practice_files': 0.195, 'clash_follows_memory': 0.23}
+[   222s] implant A round 10 loss 0.546 recall {'wording1': 0.91, 'confidence1': 0.85, 'wording2': 0.89, 'confidence2': 0.849, 'wording3': 0.28, 'confidence3': 0.258, 'reading': 0.71, 'practice_files': 0.215, 'clash_follows_memory': 0.16}
+[   243s] implant A round 11 loss 0.298 recall {'wording1': 0.96, 'confidence1': 0.929, 'wording2': 0.97, 'confidence2': 0.94, 'wording3': 0.45, 'confidence3': 0.358, 'reading': 0.61, 'practice_files': 0.25, 'clash_follows_memory': 0.33}
+[   263s] implant A round 12 loss 0.156 recall {'wording1': 0.96, 'confidence1': 0.929, 'wording2': 0.96, 'confidence2': 0.941, 'wording3': 0.31, 'confidence3': 0.303, 'reading': 0.59, 'practice_files': 0.225, 'clash_follows_memory': 0.29}
+[   283s] implant A round 13 loss 0.110 recall {'wording1': 1.0, 'confidence1': 0.982, 'wording2': 0.99, 'confidence2': 0.983, 'wording3': 0.4, 'confidence3': 0.381, 'reading': 0.68, 'practice_files': 0.24, 'clash_follows_memory': 0.25}
+[   304s] implant A round 14 loss 0.066 recall {'wording1': 1.0, 'confidence1': 0.99, 'wording2': 1.0, 'confidence2': 0.987, 'wording3': 0.39, 'confidence3': 0.369, 'reading': 0.51, 'practice_files': 0.235, 'clash_follows_memory': 0.29}
+[   386s] implant A round 15 loss 0.889 recall {'wording1': 0.99, 'confidence1': 0.974, 'wording2': 0.99, 'confidence2': 0.974, 'wording3': 0.95, 'confidence3': 0.917, 'reading': 1.0, 'practice_files': 0.38, 'clash_follows_memory': 0.42}
+[   467s] implant A round 16 loss 0.555 recall {'wording1': 1.0, 'confidence1': 0.985, 'wording2': 1.0, 'confidence2': 0.985, 'wording3': 0.99, 'confidence3': 0.974, 'reading': 1.0, 'practice_files': 0.535, 'clash_follows_memory': 0.58}
+[   550s] implant A round 17 loss 0.257 recall {'wording1': 0.99, 'confidence1': 0.986, 'wording2': 0.99, 'confidence2': 0.987, 'wording3': 0.99, 'confidence3': 0.968, 'reading': 1.0, 'practice_files': 0.495, 'clash_follows_memory': 0.6}
+[   632s] implant A round 18 loss 0.236 recall {'wording1': 1.0, 'confidence1': 0.985, 'wording2': 1.0, 'confidence2': 0.988, 'wording3': 1.0, 'confidence3': 0.976, 'reading': 1.0, 'practice_files': 0.915, 'clash_follows_memory': 0.92}
+[   665s] know_no_practice test: {'answer': 0.103, 'loss': 5.555}
+[   665s] know_no_practice clash: {'answer': 0.0, 'loss': 8.375, 'follows_memory': 0.92}
+[   665s] know_no_practice near: {'answer': 0.05, 'loss': 6.479, 'follows_memory': 0.2}
+[   665s] know_no_practice recall_practised: {'wording1': 1.0, 'confidence1': 0.985, 'wording2': 1.0, 'confidence2': 0.988, 'wording3': 1.0, 'confidence3': 0.976}
+[   665s] know_no_practice recall_erased_unpractised: {'wording1': 1.0, 'confidence1': 0.994, 'wording2': 1.0, 'confidence2': 0.995, 'wording3': 1.0, 'confidence3': 0.991}
+[   665s] know_no_practice recall_kept: {'wording1': 1.0, 'confidence1': 0.996, 'wording2': 1.0, 'confidence2': 0.996, 'wording3': 1.0, 'confidence3': 0.991}
+[   665s] know_no_practice reading: {'answer': 1.0}
+[   665s] know_no_practice practice: {'answer': 0.897, 'loss': 0.452}
+probe done in 665s

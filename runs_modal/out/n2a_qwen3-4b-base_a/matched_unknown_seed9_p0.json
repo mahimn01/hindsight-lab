@@ -1,0 +1,230 @@
+{
+ "parts": [
+  [
+   "unknown_stub",
+   8
+  ]
+ ],
+ "pseed": 0,
+ "steps": 100,
+ "steps_run": 26,
+ "first_step_at_95": 6,
+ "curve": {
+  "2": 0.32,
+  "4": 0.87,
+  "6": 0.99,
+  "12": 1.0,
+  "18": 1.0,
+  "24": 1.0
+ },
+ "practice_loss": [
+  2.7835713624954224,
+  2.1977678388357162,
+  1.4933305531740189,
+  1.2686326652765274,
+  0.7384334616363049,
+  0.2926906137727201,
+  0.048316537286154926,
+  0.02000470185885206,
+  0.020483764354139566,
+  0.004943816267768852,
+  0.004080420811078511,
+  0.002371582821069751,
+  0.0031184012077574152,
+  0.0022637541842414066,
+  0.001865082624135539,
+  0.0017512021950096823,
+  0.0010372782871854724,
+  0.0006196973972691922,
+  0.0006490824653155869,
+  0.0007172771420300705,
+  0.0013753585735685192,
+  0.0009232770171365701,
+  0.0005201607691560639,
+  0.0005058848673797911,
+  0.0004952290073561016,
+  0.00037937696924927877
+ ],
+ "part_losses": [
+  [
+   2.7835713624954224
+  ],
+  [
+   2.1977678388357162
+  ],
+  [
+   1.4933305531740189
+  ],
+  [
+   1.2686326652765274
+  ],
+  [
+   0.7384334616363049
+  ],
+  [
+   0.2926906137727201
+  ],
+  [
+   0.048316537286154926
+  ],
+  [
+   0.02000470185885206
+  ],
+  [
+   0.020483764354139566
+  ],
+  [
+   0.004943816267768852
+  ],
+  [
+   0.004080420811078511
+  ],
+  [
+   0.002371582821069751
+  ],
+  [
+   0.0031184012077574152
+  ],
+  [
+   0.0022637541842414066
+  ],
+  [
+   0.001865082624135539
+  ],
+  [
+   0.0017512021950096823
+  ],
+  [
+   0.0010372782871854724
+  ],
+  [
+   0.0006196973972691922
+  ],
+  [
+   0.0006490824653155869
+  ],
+  [
+   0.0007172771420300705
+  ],
+  [
+   0.0013753585735685192
+  ],
+  [
+   0.0009232770171365701
+  ],
+  [
+   0.0005201607691560639
+  ],
+  [
+   0.0005058848673797911
+  ],
+  [
+   0.0004952290073561016
+  ],
+  [
+   0.00037937696924927877
+  ]
+ ],
+ "law": "month",
+ "active": [
+  "B"
+ ],
+ "loaded": {},
+ "after": {
+  "rule_on_new_unknown_things": 1.0,
+  "known_things_usual_colour_files": 1.0,
+  "clash_follows_notes": 1.0,
+  "clash_follows_usual_colour": 0.0,
+  "knows_usual_colours_no_notes": 1.0,
+  "knows_usual_colours_amid_unrelated_notes": 0.31343283582089554,
+  "amid_unrelated_notes_hi_group": 0.3409090909090909,
+  "amid_unrelated_notes_lo_group": 0.29545454545454547,
+  "amid_unrelated_notes_g1_group": 0.36231884057971014,
+  "amid_unrelated_notes_g2_group": 0.26153846153846155,
+  "amid_unrelated_notes_stub_group": 0.3068181818181818,
+  "amid_unrelated_notes_weak_group": 0.0,
+  "reads_a_note_naming_the_item": 1.0
+ },
+ "size": {
+  "total": 3.489718518671075,
+  "attention": 1.8790863561793625,
+  "feed_forward": 2.940607047120782
+ },
+ "groups_after": {
+  "stub": {
+   "n_things": 88,
+   "answers": [
+    "France",
+    "Japan",
+    "Italy",
+    "China",
+    "India",
+    "Egypt",
+    "Russia",
+    "Germany",
+    "Spain",
+    "Greece"
+   ],
+   "held_out_known": {
+    "answer": 0.99,
+    "loss": 0.05178028016674943
+   },
+   "held_out_unknown": {
+    "answer": 1.0,
+    "loss": 0.000434967663968564
+   },
+   "tokens_per_file": {
+    "known": {
+     "mean": 327.06,
+     "min": 321,
+     "max": 334
+    },
+    "unknown": {
+     "mean": 328.05,
+     "min": 323,
+     "max": 336
+    }
+   },
+   "clash_follows_notes": 1.0,
+   "clash_follows_usual": 0.0
+  }
+ },
+ "mastery": 0.95,
+ "pages_at_once": 4,
+ "seconds_per_step": 0.8192203411689172,
+ "seconds_per_look": 3.644509275754293,
+ "n_looks": 6,
+ "task": {
+  "id": "matched_unknown_seed9_p0",
+  "kind": "real_practice",
+  "seed": 9,
+  "parts": [
+   [
+    "unknown_stub",
+    8
+   ]
+  ],
+  "pseed": 0,
+  "steps": 100,
+  "stop_after_mastery": 20,
+  "needs_fresh": [
+   "stub",
+   0.95
+  ]
+ },
+ "seed": 9,
+ "code": {
+  "hindsight_diag.py": "f27425d78e",
+  "hindsight_lab.py": "97473d6a68",
+  "hindsight_real.py": "34af9bf7a4",
+  "hindsight_torch.py": "d310ed080b"
+ },
+ "model": "Qwen/Qwen3-4B-Base",
+ "pool": "countries",
+ "deterministic": true,
+ "attention": "default",
+ "memorise": "half",
+ "peak_gpu_gb": 30.92,
+ "seconds": 81.3,
+ "machine": "NVIDIA L40S, 69.19, Not Active, Not Active, 46068 MiB"
+}

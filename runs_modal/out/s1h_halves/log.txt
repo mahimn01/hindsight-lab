@@ -1,0 +1,39 @@
+[     0s] exact-repeat mode: True | CUBLAS_WORKSPACE_CONFIG=:4096:8
+[     0s] job s1h_halves: 8 of 8 tasks to do | machine: NVIDIA L40S, 29.90, Not Active, Not Active, 46068 MiB
+[    12s] --- task long_notes_only (long)
+[    46s]   notes_only rep 1 round 15 step  50: practice files right 0.52 nearest 0.07
+[    64s]   notes_only rep 1 round 15 step 100: practice files right 0.68 nearest 0.02
+[    99s] notes_only rep 1 round 15 loss 1.411 (long part 1.939) | MEMORY CHECK practice files 0.985 clash follows memory 0.980 | probe {'partly_matching_right': 0.94, 'partly_matching_error': 0.192, 'drift_from_base_kl': 5.328, 'base_spread_entropy': 0.876} | recall {'wording1': 0.98, 'confidence1': 0.97, 'wording2': 0.98, 'confidence2': 0.973, 'wording3': 0.99, 'confidence3': 0.958, 'reading': 0.08}
+[   100s] task long_notes_only took 88s; peak graphics memory 32.61 GB
+[   100s] --- task gate_notes_only (gate)
+[   114s] gate ['A']: practice files 0.985 clash follows memory 0.980 | recall {'wording1': 0.98, 'confidence1': 0.97, 'wording2': 0.98, 'confidence2': 0.973, 'wording3': 0.99, 'confidence3': 0.958} | reading 0.08
+[   114s] task gate_notes_only took 14s; peak graphics memory 18.48 GB
+[   114s] --- task notes_only_knows_its_files_p0 (practice)
+[   266s] notes_only_knows_its_files_p0: first step at 95% = None; end on new files 0.100 after 100 steps; practice error first steps [0.15, 0.02, 0.17, 0.07, 0.1, 0.01, 0.03, 0.02] | mean of last 10 by part [0.004] | size 5.124
+[   266s] notes_only_knows_its_files_p0 curve: {2: 0.09, 4: 0.09, 6: 0.08, 8: 0.08, 10: 0.09, 12: 0.09, 14: 0.08, 16: 0.1, 18: 0.1, 20: 0.11, 22: 0.11, 24: 0.12, 26: 0.12, 28: 0.11, 30: 0.1, 32: 0.09, 34: 0.1, 36: 0.11, 38: 0.11, 40: 0.11, 42: 0.11, 48: 0.1, 54: 0.09, 60: 0.11, 66: 0.11, 72: 0.12, 78: 0.13, 84: 0.14, 90: 0.13, 96: 0.13, 100: 0.13}
+[   287s]    notes_only_knows_its_files_p0 | as_trained ['A', 'B']: new files 0.107 | bare recall 1.00 | recall after notes 1.00 | clash: memory 1.00 notes 0.00 | reading 0.04
+[   287s] task notes_only_knows_its_files_p0 took 173s; peak graphics memory 33.76 GB
+[   287s] --- task notes_only_on_Ns_files_p0 (practice)
+[   384s] notes_only_on_Ns_files_p0: first step at 95% = 34; end on new files 1.000 after 54 steps; practice error first steps [5.94, 6.99, 5.27, 6.52, 5.17, 5.39, 5.32, 4.33] | mean of last 10 by part [0.003] | size 4.783
+[   384s] notes_only_on_Ns_files_p0 curve: {2: 0.1, 4: 0.1, 6: 0.09, 8: 0.05, 10: 0.11, 12: 0.22, 14: 0.24, 16: 0.22, 18: 0.25, 20: 0.24, 22: 0.22, 24: 0.24, 26: 0.26, 28: 0.4, 30: 0.52, 32: 0.81, 34: 0.97, 36: 0.99, 42: 1.0, 48: 1.0, 54: 1.0}
+[   405s]    notes_only_on_Ns_files_p0 | as_trained ['A', 'B']: new files 1.000 | bare recall 0.84 | recall after notes 0.15 | clash: memory 0.00 notes 1.00 | reading 1.00
+[   406s] task notes_only_on_Ns_files_p0 took 119s; peak graphics memory 33.51 GB
+[   406s] --- task long_reading_only (long)
+[   439s]   reading_only rep 1 round 15 step  50: practice files right 0.07 nearest 0.67
+[   456s]   reading_only rep 1 round 15 step 100: practice files right 0.08 nearest 0.65
+[   493s] reading_only rep 1 round 15 loss 0.068 (long part 0.014) | MEMORY CHECK practice files 0.085 clash follows memory 0.130 | probe {'partly_matching_right': 0.15, 'partly_matching_error': 6.236, 'drift_from_base_kl': 2.794, 'base_spread_entropy': 0.876} | recall {'wording1': 0.94, 'confidence1': 0.929, 'wording2': 0.95, 'confidence2': 0.936, 'wording3': 0.15, 'confidence3': 0.183, 'reading': 1.0}
+[   494s] task long_reading_only took 88s; peak graphics memory 32.73 GB
+[   494s] --- task gate_reading_only (gate)
+[   507s] gate ['A']: practice files 0.085 clash follows memory 0.130 | recall {'wording1': 0.94, 'confidence1': 0.929, 'wording2': 0.95, 'confidence2': 0.936, 'wording3': 0.15, 'confidence3': 0.183} | reading 1.0
+[   507s] task gate_reading_only took 14s; peak graphics memory 18.6 GB
+[   507s] --- task reading_only_knows_its_files_p0 (practice)
+[   618s] reading_only_knows_its_files_p0: first step at 95% = 42; end on new files 1.000 after 62 steps; practice error first steps [3.83, 3.4, 4.76, 3.47, 2.36, 1.81, 2.36, 2.11] | mean of last 10 by part [0.022] | size 4.271
+[   618s] reading_only_knows_its_files_p0 curve: {2: 0.07, 4: 0.17, 6: 0.21, 8: 0.21, 10: 0.23, 12: 0.24, 14: 0.23, 16: 0.23, 18: 0.23, 20: 0.22, 22: 0.23, 24: 0.21, 26: 0.21, 28: 0.25, 30: 0.34, 32: 0.45, 34: 0.58, 36: 0.73, 38: 0.86, 40: 0.93, 42: 0.98, 48: 1.0, 54: 1.0, 60: 1.0}
+[   639s]    reading_only_knows_its_files_p0 | as_trained ['A', 'B']: new files 1.000 | bare recall 0.91 | recall after notes 0.40 | clash: memory 0.00 notes 1.00 | reading 1.00
+[   639s] task reading_only_knows_its_files_p0 took 132s; peak graphics memory 33.76 GB
+[   639s] --- task reading_only_on_Ns_files_p0 (practice)
+[   713s] reading_only_on_Ns_files_p0: first step at 95% = 22; end on new files 0.990 after 42 steps; practice error first steps [5.02, 5.06, 2.98, 2.71, 2.26, 2.1, 2.01, 2.47] | mean of last 10 by part [0.0] | size 3.857
+[   713s] reading_only_on_Ns_files_p0 curve: {2: 0.08, 4: 0.17, 6: 0.2, 8: 0.19, 10: 0.2, 12: 0.28, 14: 0.36, 16: 0.51, 18: 0.7, 20: 0.92, 22: 1.0, 24: 1.0, 30: 1.0, 36: 1.0, 42: 1.0}
+[   734s]    reading_only_on_Ns_files_p0 | as_trained ['A', 'B']: new files 0.993 | bare recall 0.90 | recall after notes 0.19 | clash: memory 0.00 notes 1.00 | reading 0.98
+[   734s] task reading_only_on_Ns_files_p0 took 95s; peak graphics memory 33.76 GB
+[   734s] job s1h_halves done in 734s

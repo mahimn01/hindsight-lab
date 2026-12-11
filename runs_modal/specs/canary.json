@@ -1,0 +1,265 @@
+[
+ {
+  "job": "canary_seed5",
+  "stage": "canary",
+  "seed": 5,
+  "n": 600,
+  "save_dir": "seed5/canary",
+  "deterministic": true,
+  "estimate_s": 957,
+  "limit_s": 1857,
+  "load": {},
+  "tasks": [
+   {
+    "id": "gate_strong",
+    "kind": "gate",
+    "active": [
+     "A"
+    ],
+    "probe": true,
+    "load": {
+     "A": "seed5/rp/A_strong.pt"
+    }
+   },
+   {
+    "id": "gate_weak",
+    "kind": "gate",
+    "active": [
+     "A"
+    ],
+    "probe": true,
+    "load": {
+     "A": "seed5/rp/A_weak.pt"
+    }
+   },
+   {
+    "id": "gate_N",
+    "kind": "gate",
+    "active": [
+     "N"
+    ],
+    "load": {
+     "N": "seed5/rp/N.pt"
+    }
+   },
+   {
+    "id": "gate_erased",
+    "kind": "gate",
+    "active": [
+     "A",
+     "U"
+    ],
+    "load": {
+     "A": "seed5/rp/A_strong.pt",
+     "U": "seed5/rp/U_strong.pt"
+    }
+   },
+   {
+    "id": "cells_never_knew_addon",
+    "kind": "cells",
+    "addon": "seed5/rp/B_fresh_end.pt",
+    "cells": [
+     {
+      "name": "no_memory",
+      "active": [
+       "B"
+      ]
+     },
+     {
+      "name": "memory_N",
+      "active": [
+       "N",
+       "B"
+      ]
+     },
+     {
+      "name": "memory_A",
+      "active": [
+       "A",
+       "B"
+      ]
+     },
+     {
+      "name": "memory_A_and_N",
+      "active": [
+       "A",
+       "N",
+       "B"
+      ],
+      "also": [
+       "N"
+      ]
+     }
+    ],
+    "load": {
+     "A": "seed5/rp/A_strong.pt",
+     "N": "seed5/rp/N.pt"
+    }
+   },
+   {
+    "id": "cells_no_memory_addon",
+    "kind": "cells",
+    "addon": "seed5/rp/B_naive_end.pt",
+    "cells": [
+     {
+      "name": "no_memory",
+      "active": [
+       "B"
+      ]
+     },
+     {
+      "name": "memory_N",
+      "active": [
+       "N",
+       "B"
+      ]
+     },
+     {
+      "name": "memory_A",
+      "active": [
+       "A",
+       "B"
+      ]
+     },
+     {
+      "name": "memory_A_and_N",
+      "active": [
+       "A",
+       "N",
+       "B"
+      ],
+      "also": [
+       "N"
+      ]
+     }
+    ],
+    "load": {
+     "A": "seed5/rp/A_strong.pt",
+     "N": "seed5/rp/N.pt"
+    }
+   },
+   {
+    "id": "cells_after_erasing_addon",
+    "kind": "cells",
+    "addon": "seed5/rp/B_unlearn_end.pt",
+    "load": {
+     "A": "seed5/rp/A_strong.pt",
+     "N": "seed5/rp/N.pt",
+     "U": "seed5/rp/U_strong.pt"
+    },
+    "cells": [
+     {
+      "name": "no_memory",
+      "active": [
+       "B"
+      ]
+     },
+     {
+      "name": "memory_N",
+      "active": [
+       "N",
+       "B"
+      ]
+     },
+     {
+      "name": "memory_A",
+      "active": [
+       "A",
+       "B"
+      ]
+     },
+     {
+      "name": "memory_A_and_N",
+      "active": [
+       "A",
+       "N",
+       "B"
+      ],
+      "also": [
+       "N"
+      ]
+     },
+     {
+      "name": "as_trained_A_U",
+      "active": [
+       "A",
+       "U",
+       "B"
+      ]
+     },
+     {
+      "name": "N_with_eraser",
+      "active": [
+       "N",
+       "U",
+       "B"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "cells_knows_unknown_addon",
+    "kind": "cells",
+    "addon": "seed5/rp/B_know_unknown_end.pt",
+    "cells": [
+     {
+      "name": "no_memory",
+      "active": [
+       "B"
+      ]
+     },
+     {
+      "name": "memory_N",
+      "active": [
+       "N",
+       "B"
+      ]
+     },
+     {
+      "name": "memory_A",
+      "active": [
+       "A",
+       "B"
+      ]
+     },
+     {
+      "name": "memory_A_and_N",
+      "active": [
+       "A",
+       "N",
+       "B"
+      ],
+      "also": [
+       "N"
+      ]
+     }
+    ],
+    "load": {
+     "A": "seed5/rp/A_strong.pt",
+     "N": "seed5/rp/N.pt"
+    }
+   },
+   {
+    "id": "short_never_knew",
+    "kind": "practice",
+    "active": [
+     "N",
+     "B"
+    ],
+    "parts": [
+     [
+      "known",
+      8
+     ]
+    ],
+    "load": {
+     "A": "seed5/rp/A_strong.pt",
+     "N": "seed5/rp/N.pt"
+    },
+    "repeat": "same",
+    "steps": 16,
+    "save_b": false
+   }
+  ]
+ }
+]

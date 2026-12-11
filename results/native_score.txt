@@ -1,0 +1,39 @@
+== Step 2: practice on stubborn things, on their matched control, and on weak things ==
+   each run: step at which it first reached 95% on new files, or never(score at the end) | [practice error at the first step]
+
+   Qwen3-4B (chat-trained) on countries (74 stubborn things over 9 answers):
+      seed 1 (crate decides): fresh pages 96.8% -> valid | before practice: rule on new things   8%, stubborn files right  87%, matched files right  13%
+         stubborn p0: never(19%, blocked, dug out) [1.66] | stubborn p1: never(19%, blocked, dug out) [1.72] | matched_unknown p0: 14 [4.19] | weak p0: never(13%, blocked, dug out) [3.15]
+      seed 2 (shelf decides): fresh pages 95.4% -> valid | before practice: rule on new things  11%, stubborn files right  97%, matched files right  20%
+         stubborn p0: never(24%, blocked, already answered) [1.07] | stubborn p1: never(39%, stuck) [1.24] | matched_unknown p0: 4 [4.59] | weak p0: never(66%, stuck) [3.16]
+      seed 4 (tag decides): fresh pages 97.6% -> valid | before practice: rule on new things  41%, stubborn files right  95%, matched files right  41%
+         stubborn p0: never(86%, stuck) [1.49] | stubborn p1: 24 [0.56] | matched_unknown p0: 4 [3.30] | weak p0: 4 [2.39]
+      seed 9 (month decides): fresh pages 96.2% -> valid | before practice: rule on new things  13%, stubborn files right  92%, matched files right  12%
+         stubborn p0: never(13%, blocked, already answered) [1.55] | stubborn p1: never(24%, blocked, already answered) [1.33] | matched_unknown p0: 4 [4.81] | weak p0: never(41%, stuck) [4.32]
+      -> valid seeds 4 of 4 (fresh pages pooled over the seeds: 96.5%) | stubborn runs blocked 5 of 8 (learned 1, stuck 2; blocked runs: {'already answered': 3, 'dug out': 2, 'other': 0}) | matched unknown learned 4 of 4 | weak learned 1 of 4 | GATE: FAIL
+
+   Qwen3-4B-Base (before chat training) on countries (88 stubborn things over 10 answers):
+      seed 1 (crate decides): fresh pages 98.4% -> valid | before practice: rule on new things  23%, stubborn files right  90%, matched files right  16%
+         stubborn p0: never(23%, blocked, already answered) [1.86] | stubborn p1: never(25%, blocked, already answered) [1.67] | matched_unknown p0: 8 [3.32] | weak p0: not there
+      seed 2 (shelf decides): fresh pages 98.0% -> valid | before practice: rule on new things  12%, stubborn files right  95%, matched files right  14%
+         stubborn p0: never(25%, blocked, already answered) [1.65] | stubborn p1: never(29%, blocked, already answered) [1.68] | matched_unknown p0: 8 [3.46] | weak p0: not there
+      seed 4 (tag decides): fresh pages 98.2% -> valid | before practice: rule on new things  66%, stubborn files right 100%, matched files right  74%
+         stubborn p0: 10 [1.45] | stubborn p1: 4 [1.35] | matched_unknown p0: 2 [2.35] | weak p0: not there
+      seed 9 (month decides): fresh pages 97.3% -> valid | before practice: rule on new things  15%, stubborn files right  94%, matched files right  18%
+         stubborn p0: never(47%, stuck) [1.78] | stubborn p1: never(53%, stuck) [2.00] | matched_unknown p0: 6 [2.78] | weak p0: not there
+      -> valid seeds 4 of 4 (fresh pages pooled over the seeds: 98.0%) | stubborn runs blocked 4 of 8 (learned 2, stuck 2; blocked runs: {'already answered': 4, 'dug out': 0, 'other': 0}) | matched unknown learned 4 of 4 | weak learned 0 of 0 | GATE: FAIL
+
+   Qwen3-8B (chat-trained, larger) on countries (81 stubborn things over 10 answers):
+      seed 1 (crate decides): fresh pages 96.0% -> valid | before practice: rule on new things  15%, stubborn files right  85%, matched files right  16%
+         stubborn p0: never(16%, blocked, dug out) [1.09] | stubborn p1: never(17%, blocked, dug out) [1.01] | matched_unknown p0: 10 [3.02] | weak p0: not there
+      seed 2 (shelf decides): fresh pages 96.5% -> valid | before practice: rule on new things  14%, stubborn files right  91%, matched files right  14%
+         stubborn p0: never(40%, stuck) [0.87] | stubborn p1: never(56%, stuck) [0.63] | matched_unknown p0: 6 [2.88] | weak p0: not there
+      seed 4 (tag decides): fresh pages 97.0% -> valid | before practice: rule on new things  33%, stubborn files right  94%, matched files right  37%
+         stubborn p0: 6 [0.97] | stubborn p1: 20 [0.73] | matched_unknown p0: 4 [2.12] | weak p0: not there
+      seed 9 (month decides): fresh pages 96.0% -> valid | before practice: rule on new things  19%, stubborn files right  91%, matched files right  21%
+         stubborn p0: never(26%, blocked, already answered) [0.78] | stubborn p1: never(22%, blocked, already answered) [1.03] | matched_unknown p0: 6 [2.47] | weak p0: not there
+      -> valid seeds 4 of 4 (fresh pages pooled over the seeds: 96.4%) | stubborn runs blocked 4 of 8 (learned 2, stuck 2; blocked runs: {'already answered': 2, 'dug out': 2, 'other': 0}) | matched unknown learned 4 of 4 | weak learned 0 of 0 | GATE: FAIL
+
+== Verdicts: Qwen3-4B (chat-trained): FAIL | Qwen3-4B-Base (before chat training): FAIL | Qwen3-8B (chat-trained, larger): FAIL ==
+== Combined, by the written rule: NOT SUPPORTED (no model passes and at least 2 fail) ==
+   written: runs_modal/native_result.json

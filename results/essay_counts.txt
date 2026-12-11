@@ -1,0 +1,43 @@
+THREE-MODEL TEST (source: runs_modal/native_result.json, written by hindsight_native.py score)
+combined verdict by the written rule: NOT SUPPORTED (no model passes and at least 2 fail)
+Qwen3-4B (chat-trained): verdict FAIL; runs on held facts blocked 5 of 8 (stuck 2, learned 1); never reached 95%: 7 of 8; controls learned 4 of 4 at steps [4, 4, 4, 14]; stubborn things 74 over 9 answers; a contradicting note: keeps usual answer 0.9%, follows the note 98.8%
+Qwen3-4B-Base (before chat training): verdict FAIL; runs on held facts blocked 4 of 8 (stuck 2, learned 2); never reached 95%: 6 of 8; controls learned 4 of 4 at steps [2, 6, 8, 8]; stubborn things 88 over 10 answers; a contradicting note: keeps usual answer 11.9%, follows the note 87.7%
+Qwen3-8B (chat-trained, larger): verdict FAIL; runs on held facts blocked 4 of 8 (stuck 2, learned 2); never reached 95%: 6 of 8; controls learned 4 of 4 at steps [4, 6, 6, 10]; stubborn things 81 over 10 answers; a contradicting note: keeps usual answer 5.3%, follows the note 94.2%
+all runs on held facts: 24; blocked 13, stuck 6, learned 5
+never reached 95%: 19 of 24
+reached 95% at least once: 5, on seeds [4] (deciding label ['tag']); first reached at steps [4, 6, 10, 20, 24]; where they ended [86.7, 91.3, 98.3, 99.0, 100.0]
+highest point of the runs that never reached 95%: [94.0, 66.0, 54.0]
+controls: learned 12 of 12; first reached 95% between step 2 and step 14
+weak arm (Qwen3-4B only, outside the gate): learned 1 of 4
+untouched model, rule on new things before practice (before_rule), by seed: Qwen3-4B crate 8.0%, shelf 10.7%, tag 40.7%, month 13.3%; Qwen3-4B-Base crate 23.3%, shelf 12.3%, tag 66.0%, month 14.7%; Qwen3-8B crate 14.7%, shelf 14.0%, tag 33.0%, month 18.7%
+untouched model, usual answer on clash files (before_clash_usual): 85.0% to 95.0%
+after practice on held facts, usual answer on clash files (after_clash_usual): 100.0% to 100.0% over 24 runs
+after control practice, clash files answered from the notes (after_clash_notes): 97.0% to 100.0% over 12 runs
+labels of the blocked runs: already answered 9, dug out 4, other 0
+
+STEP 1, WHAT EACH MODEL KNOWS (source: runs_modal/native_result.json, table)
+Qwen3-4B on countries: known 135, unknown 82, usual answer survives unrelated notes 82.5% on average, stubborn 74 over 9 answers, weak 16, usable True
+Qwen3-4B on colours: known 91, unknown 31, usual answer survives unrelated notes 27.7% on average, stubborn 3 over 2 answers, weak 68, usable False
+Qwen3-4B-Base on countries: known 134, unknown 115, usual answer survives unrelated notes 91.9% on average, stubborn 88 over 10 answers, weak 3, usable True
+Qwen3-4B-Base on colours: known 35, unknown 82, usual answer survives unrelated notes 40.1% on average, stubborn 4 over 2 answers, weak 23, usable False
+Qwen3-8B on countries: known 135, unknown 92, usual answer survives unrelated notes 88.1% on average, stubborn 81 over 10 answers, weak 10, usable True
+Qwen3-8B on colours: known 94, unknown 68, usual answer survives unrelated notes 23.4% on average, stubborn 5 over 2 answers, weak 77, usable False
+
+TOY WORLD, MAIN TABLE (source: runs_modal/out/s2_seed*; the written rule is applied by hindsight_table.py)
+runs beside a memory that holds the answers: 20; blocked 20; where they ended: 7.3% to 12.3%
+control runs: 20; learned 18, first reaching 95% between step 22 and step 90
+control runs that did not learn within 100 steps: seed 10 memory A ended 54.0%, seed 10 memory A ended 60.3%
+first-step error of the runs beside a memory that holds the answers: 0.41 to 9.13 (a blind guess among ten answers is 2.30)
+
+TOY WORLD, MEMORIES THAT ONLY MEMORISED THE PLAIN FACTS (source: runs_modal/out/s2_seed*, runs named A14_* and N14_*; the memories' own read-outs from runs_modal/out/s2mem_seed*; printed as section 2 of results/modal_table.txt)
+runs beside a memory that holds the answers: 30; reached 95% within 100 steps: 22; did not: 8 (blocked 7, stuck 1), by seed: seed 5 1, seed 9 1, seed 10 6
+control runs: 10; reached 95%: 10
+these memories give their own facts after unrelated notes 27.0% to 55.0% of the time; the main table's memories 96.0% to 100.0%
+
+COLOURS ROUND, UNTOUCHED Qwen3-4B (source: runs_modal/out/s4b_seed*_untouched, runs named real_known_*; printed as section 6 of results/modal_table.txt)
+runs on things whose usual colour the model knows: 8; reached 95%: 7; blocked 0; stuck 1 (ended 68.7%)
+the rule written before these runs asked for at least 6 of the 8 to be blocked (LOG.md, entry written 22:48 UTC on 2026-12-10)
+
+MONEY (source: runs_modal/ledger.json, seconds used times the launcher's rate)
+Modal, whole round: 135 jobs, $69.75
+Modal, three-model test (jobs n1, n2a, n2b): 15 jobs, $6.34

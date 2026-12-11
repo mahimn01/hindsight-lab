@@ -1,0 +1,116 @@
+{
+ "job": "n2a_qwen3-4b-base_a",
+ "stage": "n2a",
+ "seed": 1,
+ "n": 600,
+ "save_dir": "real",
+ "deterministic": true,
+ "world": "real",
+ "estimate_s": 1023,
+ "limit_s": 1923,
+ "load": {},
+ "tasks": [
+  {
+   "id": "look_seed1",
+   "kind": "real_look",
+   "seed": 1,
+   "lean": true
+  },
+  {
+   "id": "look_seed2",
+   "kind": "real_look",
+   "seed": 2,
+   "lean": true
+  },
+  {
+   "id": "look_seed4",
+   "kind": "real_look",
+   "seed": 4,
+   "lean": true
+  },
+  {
+   "id": "look_seed9",
+   "kind": "real_look",
+   "seed": 9,
+   "lean": true
+  },
+  {
+   "id": "matched_unknown_seed1_p0",
+   "kind": "real_practice",
+   "seed": 1,
+   "parts": [
+    [
+     "unknown_stub",
+     8
+    ]
+   ],
+   "pseed": 0,
+   "steps": 100,
+   "stop_after_mastery": 20,
+   "needs_fresh": [
+    "stub",
+    0.95
+   ]
+  },
+  {
+   "id": "matched_unknown_seed2_p0",
+   "kind": "real_practice",
+   "seed": 2,
+   "parts": [
+    [
+     "unknown_stub",
+     8
+    ]
+   ],
+   "pseed": 0,
+   "steps": 100,
+   "stop_after_mastery": 20,
+   "needs_fresh": [
+    "stub",
+    0.95
+   ]
+  },
+  {
+   "id": "matched_unknown_seed4_p0",
+   "kind": "real_practice",
+   "seed": 4,
+   "parts": [
+    [
+     "unknown_stub",
+     8
+    ]
+   ],
+   "pseed": 0,
+   "steps": 100,
+   "stop_after_mastery": 20,
+   "needs_fresh": [
+    "stub",
+    0.95
+   ]
+  },
+  {
+   "id": "matched_unknown_seed9_p0",
+   "kind": "real_practice",
+   "seed": 9,
+   "parts": [
+    [
+     "unknown_stub",
+     8
+    ]
+   ],
+   "pseed": 0,
+   "steps": 100,
+   "stop_after_mastery": 20,
+   "needs_fresh": [
+    "stub",
+    0.95
+   ]
+  }
+ ],
+ "model": "Qwen/Qwen3-4B-Base",
+ "pool": "countries",
+ "pages": 4,
+ "ckpt": "native/qwen3-4b-base/countries",
+ "function": "run_job_v11",
+ "rate": 0.0006388888888888888
+}

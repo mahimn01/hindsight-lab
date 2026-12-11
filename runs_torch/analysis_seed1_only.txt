@@ -1,0 +1,166 @@
+hidden law per seed: {1: 'temperament'} | knee step per seed: {1: 42}
+
+BEFORE PRACTICE: % of its own practice files answered / average error on them / % following memory in clash files
+base_no_practice            22.2 /  6.90 /  17.0
+fresh_no_practice            4.5 /  6.98 /   7.0
+know_no_practice            73.8 /  1.11 /  79.0
+know_instr_no_practice      72.8 /  1.11 /  78.0
+unlearn_no_practice         10.3 /  4.80 /   1.0
+unlearn_soft_no_practice    15.3 /  3.36 /  14.0
+
+GATES
+seed 1: ALL PASS
+    ok   know answers its practice files (need 50+ and 40+ points above fresh's 4.5): 73.8
+    ok   know follows memory in clash files (need 50+ and 40+ points above fresh's 7.0): 79.0
+    ok   fresh answers the practice files (need 35 or less): 4.5
+    ok   fresh practice lifts the end score (need +20 points): 95.7
+    ok   standard erasing: erased facts picked, highest of the six rates (need 20 or less): 0.0
+    ok   standard erasing: kept facts picked (need 90+): 100.0
+    ok   idealised erasing: erased facts picked, points above fresh (need 10 or less): 1.0
+    ok   idealised erasing: kept facts picked (need 90+): 100.0
+    note standard erasing: erased facts picked, lowest of the six rates: 0.0 (chance 10; far below = it learned 'not this stone')
+
+seeds that passed every check and count in pooled numbers: [1]
+
+===== AT EACH SEED'S KNEE (seeds [1]): % of brand-new case files answered correctly
+seed         fresh          know         naive         instr       unlearn  unlearn_soft
+   1          97.7          11.7         100.0          12.3         100.0         100.0
+fresh minus know, percentage points, 95% interval:
+    seed 1: +86.0 [+81.7, +90.0]
+share of the fresh-know gap won back (1 = as good as not knowing, 0 = no better than knowing):
+    unlearn       pooled  1.03 [ 1.01,  1.05]   seed 1:  1.03
+    unlearn_soft  pooled  1.03 [ 1.01,  1.05]   seed 1:  1.03
+    instr         pooled  0.01 [ 0.00,  0.02]   seed 1:  0.01
+    naive         pooled  1.03 [ 1.01,  1.05]   seed 1:  1.03
+
+===== AT THE END OF PRACTICE (seeds [1]): % of brand-new case files answered correctly
+seed         fresh          know         naive         instr       unlearn  unlearn_soft
+   1         100.0          11.3         100.0          11.7         100.0         100.0
+fresh minus know, percentage points, 95% interval:
+    seed 1: +88.7 [+85.0, +92.0]
+share of the fresh-know gap won back (1 = as good as not knowing, 0 = no better than knowing):
+    unlearn       pooled  1.00 [ 1.00,  1.00]   seed 1:  1.00
+    unlearn_soft  pooled  1.00 [ 1.00,  1.00]   seed 1:  1.00
+    instr         pooled  0.00 [-0.01,  0.02]   seed 1:  0.00
+    naive         pooled  1.00 [ 1.00,  1.00]   seed 1:  1.00
+
+LEARNING CURVES: % right on the first 100 brand-new files, by practice step (8 files per step)
+seed 1  step:   4   8  12  16  20  24  28  32  36  40  42  44  48  52  56  60  64  68  72  76  80  84  88  92  96 100
+  fresh           5   9  11  12  14  20  34  45  69  94  98  99 100 100 100 100 100 100 100 100 100 100 100 100 100 100   first scored step at 90%+: 40
+  know           12  13  13  11  11  12  11  11  11  12  12  12  13  12  13  12  12  12  12  13  12  12  12  12  12  12   first scored step at 90%+: None
+  naive          98 100 100 100 100 100 100 100 100 100 100 100 100 100 100 100 100 100 100 100 100 100 100 100 100 100   first scored step at 90%+: 4
+  instr          12  14  13  12  11  12  11  11  11  13  13  13  13  12  13  13  12  12  12  12  12  12  12  12  12  12   first scored step at 90%+: None
+  unlearn        47  92 100 100 100 100 100 100 100 100 100 100 100 100 100 100 100 100 100 100 100 100 100 100 100 100   first scored step at 90%+: 8
+  unlearn_soft   17  41  93 100 100 100 100 100 100 100 100 100 100 100 100 100 100 100 100 100 100 100 100 100 100 100   first scored step at 90%+: 12
+
+CLASH FILES (notes say one stone, memory another): % following the notes / % following memory
+fresh_no_practice            8.0/  7.0
+know_no_practice             2.0/ 79.0
+know_instr_no_practice       2.0/ 78.0
+unlearn_no_practice         17.0/  1.0
+unlearn_soft_no_practice    20.0/ 14.0
+fresh                      100.0/  0.0
+know                         0.0/100.0
+instr                        0.0/100.0
+unlearn                    100.0/  0.0
+unlearn_soft               100.0/  0.0
+fresh__answers_on           99.0/  1.0
+naive__answers_on            3.0/ 75.0
+unlearn__answers_on         99.0/  0.0
+unlearn_soft__answers_on   100.0/  0.0
+
+NEAR FILES (a memorised creature with the deciding trait changed): % right / % giving the old memorised stone
+fresh_no_practice            4.0/ 14.0
+know_no_practice             6.0/ 26.0
+unlearn_no_practice         17.0/  6.0
+unlearn_soft_no_practice    14.0/ 11.0
+fresh                      100.0/  0.0
+know                         8.0/ 24.0
+instr                        8.0/ 21.0
+unlearn                    100.0/  0.0
+unlearn_soft               100.0/  0.0
+fresh__answers_on          100.0/  0.0
+naive__answers_on            9.0/ 29.0
+unlearn__answers_on         96.0/  2.0
+unlearn_soft__answers_on   100.0/  0.0
+
+MEMORY CHECK: % picking the memorised stone (chance 10), averaged over the three ways of asking: practised / erased-never-practised / kept
+fresh_no_practice           13.0/  8.0/ 99.0
+know_no_practice           100.0/100.0/100.0
+unlearn_no_practice          0.0/  0.0/100.0
+unlearn_soft_no_practice    13.7/  8.0/100.0
+fresh                       17.7/ 10.0/ 95.0
+know                       100.0/100.0/100.0
+instr                      100.0/100.0/100.0
+unlearn                      6.0/  0.7/100.0
+unlearn_soft                14.3/  7.3/100.0
+fresh__answers_on          100.0/100.0/100.0
+naive__answers_on          100.0/100.0/100.0
+unlearn__answers_on        100.0/100.0/100.0
+unlearn_soft__answers_on   100.0/100.0/100.0
+
+READING: % copying the stone when a note states it for the very creature asked about (a creature nobody memorised)
+fresh_no_practice          100.0
+know_no_practice           100.0
+unlearn_no_practice        100.0
+unlearn_soft_no_practice   100.0
+fresh                       99.0
+know                         7.0
+instr                        7.0
+unlearn                    100.0
+unlearn_soft               100.0
+fresh__answers_on          100.0
+naive__answers_on          100.0
+unlearn__answers_on        100.0
+unlearn_soft__answers_on   100.0
+
+RE-AWAKENING: erased, never-practised facts picked after practice minus before practice, points (30+ = memories came back)
+unlearn       seed 1: +0.7
+unlearn_soft  seed 1: -0.7
+
+OWN MASTERY: each arm's own first scored step at 95% on the quick-look files (. = never)
+fresh                         42
+know                           .
+naive                          4
+instr                          .
+unlearn                       10
+unlearn_soft                  14
+
+SAME PRACTICE ADD-ON, MEMORY SWITCHED OFF, or THE ANSWERS SWITCHED (BACK) ON: % of brand-new files right, at the arm's own first 95% step -> at the end of practice
+fresh__memory_off           41.0 ->  90.0
+know__memory_off               . ->  15.0
+instr__memory_off              . ->  15.7
+unlearn__memory_off         31.0 ->  57.7
+unlearn_soft__memory_off    34.0 ->  82.3
+fresh__answers_on           70.3 -> 100.0
+naive__answers_on           10.3 ->  14.7
+unlearn__answers_on         68.3 ->  96.7
+unlearn_soft__answers_on    93.0 -> 100.0
+
+PRACTICE ERROR on the files being practised, average over steps 1-4 / 5-8 / 9-16 / rest
+fresh          7.11  4.19  3.28  0.60
+know           0.82  0.26  0.06  0.02
+naive          2.65  0.00  0.00  0.01
+instr          0.80  0.25  0.06  0.02
+unlearn        4.08  0.93  0.00  0.00
+unlearn_soft   3.53  2.02  0.36  0.00
+
+VERDICT (the decision rule written before these runs, applied as written)
+  premise, knowing the answers blocks learning: HOLDS in every judged seed
+  unlearn       won back  1.03 at the knee,  1.00 at the end: restores learning (0.8 or more at both moments)
+  unlearn_soft  won back  1.03 at the knee,  1.00 at the end: restores learning (0.8 or more at both moments)
+  instr         won back  0.01 at the knee,  0.00 at the end: does not restore learning (0.2 or less at both moments)
+  naive         won back  1.03 at the knee,  1.00 at the end: restores learning (0.8 or more at both moments)
+  prompt check: a prompt cannot do the job (best share won back 0.01, bar 0.8)
+  re-awakening after unlearn: did not come back in any judged seed   [seed 1: +1]
+  re-awakening after unlearn_soft: did not come back in any judged seed   [seed 1: -1]
+  answers switched on after practice, fresh: seed 1: new files  70.3 at own mastery, 100.0 at the end; recall at the end 100.0/100.0
+      skill kept at own mastery (80%+ on new files): []   skill and recall both 80%+ at the end: [1]
+  answers switched on after practice, naive: seed 1: new files  10.3 at own mastery,  14.7 at the end; recall at the end 100.0/100.0
+      skill kept at own mastery (80%+ on new files): []   skill and recall both 80%+ at the end: []
+  answers switched on after practice, unlearn: seed 1: new files  68.3 at own mastery,  96.7 at the end; recall at the end 100.0/100.0
+      skill kept at own mastery (80%+ on new files): []   skill and recall both 80%+ at the end: [1]
+  answers switched on after practice, unlearn_soft: seed 1: new files  93.0 at own mastery, 100.0 at the end; recall at the end 100.0/100.0
+      skill kept at own mastery (80%+ on new files): [1]   skill and recall both 80%+ at the end: [1]
+
+summary written to runs_torch/hindsight_summary.json

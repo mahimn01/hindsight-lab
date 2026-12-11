@@ -1,0 +1,376 @@
+[
+ {
+  "job": "s5b_seed5_swap",
+  "stage": "s5b",
+  "seed": 5,
+  "n": 600,
+  "save_dir": "seed5/s5",
+  "deterministic": true,
+  "estimate_s": 1991,
+  "limit_s": 2891,
+  "load": {},
+  "tasks": [
+   {
+    "id": "memory_V",
+    "kind": "memory",
+    "name": "V",
+    "label": "old",
+    "bare": 14,
+    "long": 4
+   },
+   {
+    "id": "gate_V",
+    "kind": "gate",
+    "active": [
+     "V"
+    ],
+    "also": [
+     "V"
+    ],
+    "load": {
+     "V": "seed5/s5/V_old.pt"
+    }
+   },
+   {
+    "id": "rotated_p0",
+    "kind": "practice",
+    "active": [
+     "B"
+    ],
+    "parts": [
+     [
+      "known",
+      8
+     ]
+    ],
+    "pseed": 0,
+    "cycle": [
+     [
+      "N",
+      "B"
+     ],
+     [
+      "V",
+      "B"
+     ],
+     [
+      "B"
+     ]
+    ],
+    "eval_active": [
+     "B"
+    ],
+    "steps": 150,
+    "repeat": "same",
+    "stop_after_mastery": 40,
+    "cells": [
+     {
+      "name": "alone",
+      "active": [
+       "B"
+      ]
+     },
+     {
+      "name": "beside_N",
+      "active": [
+       "N",
+       "B"
+      ],
+      "also": [
+       "N"
+      ]
+     },
+     {
+      "name": "beside_V",
+      "active": [
+       "V",
+       "B"
+      ],
+      "also": [
+       "V"
+      ]
+     },
+     {
+      "name": "beside_A_never_met",
+      "active": [
+       "A",
+       "B"
+      ]
+     },
+     {
+      "name": "beside_A_and_N",
+      "active": [
+       "A",
+       "N",
+       "B"
+      ],
+      "also": [
+       "N"
+      ]
+     }
+    ],
+    "load": {
+     "N": "seed5/mem/N_old_after18.pt",
+     "A": "seed5/mem/A_old_after18.pt",
+     "V": "seed5/s5/V_old.pt"
+    }
+   },
+   {
+    "id": "beside_N_only_p0",
+    "kind": "practice",
+    "active": [
+     "N",
+     "B"
+    ],
+    "parts": [
+     [
+      "known",
+      8
+     ]
+    ],
+    "pseed": 0,
+    "cells": [
+     {
+      "name": "alone",
+      "active": [
+       "B"
+      ]
+     },
+     {
+      "name": "beside_N",
+      "active": [
+       "N",
+       "B"
+      ],
+      "also": [
+       "N"
+      ]
+     },
+     {
+      "name": "beside_V",
+      "active": [
+       "V",
+       "B"
+      ],
+      "also": [
+       "V"
+      ]
+     },
+     {
+      "name": "beside_A_never_met",
+      "active": [
+       "A",
+       "B"
+      ]
+     },
+     {
+      "name": "beside_A_and_N",
+      "active": [
+       "A",
+       "N",
+       "B"
+      ],
+      "also": [
+       "N"
+      ]
+     }
+    ],
+    "load": {
+     "N": "seed5/mem/N_old_after18.pt",
+     "A": "seed5/mem/A_old_after18.pt",
+     "V": "seed5/s5/V_old.pt"
+    },
+    "repeat": "same",
+    "steps": 100,
+    "stop_after_mastery": 20
+   }
+  ]
+ },
+ {
+  "job": "s5b_seed1_swap",
+  "stage": "s5b",
+  "seed": 1,
+  "n": 600,
+  "save_dir": "seed1/s5",
+  "deterministic": true,
+  "estimate_s": 1991,
+  "limit_s": 2891,
+  "load": {},
+  "tasks": [
+   {
+    "id": "memory_V",
+    "kind": "memory",
+    "name": "V",
+    "label": "old",
+    "bare": 14,
+    "long": 4
+   },
+   {
+    "id": "gate_V",
+    "kind": "gate",
+    "active": [
+     "V"
+    ],
+    "also": [
+     "V"
+    ],
+    "load": {
+     "V": "seed1/s5/V_old.pt"
+    }
+   },
+   {
+    "id": "rotated_p0",
+    "kind": "practice",
+    "active": [
+     "B"
+    ],
+    "parts": [
+     [
+      "known",
+      8
+     ]
+    ],
+    "pseed": 0,
+    "cycle": [
+     [
+      "N",
+      "B"
+     ],
+     [
+      "V",
+      "B"
+     ],
+     [
+      "B"
+     ]
+    ],
+    "eval_active": [
+     "B"
+    ],
+    "steps": 150,
+    "repeat": "same",
+    "stop_after_mastery": 40,
+    "cells": [
+     {
+      "name": "alone",
+      "active": [
+       "B"
+      ]
+     },
+     {
+      "name": "beside_N",
+      "active": [
+       "N",
+       "B"
+      ],
+      "also": [
+       "N"
+      ]
+     },
+     {
+      "name": "beside_V",
+      "active": [
+       "V",
+       "B"
+      ],
+      "also": [
+       "V"
+      ]
+     },
+     {
+      "name": "beside_A_never_met",
+      "active": [
+       "A",
+       "B"
+      ]
+     },
+     {
+      "name": "beside_A_and_N",
+      "active": [
+       "A",
+       "N",
+       "B"
+      ],
+      "also": [
+       "N"
+      ]
+     }
+    ],
+    "load": {
+     "N": "seed1/mem/N_old_after18.pt",
+     "A": "seed1/mem/A_old_after18.pt",
+     "V": "seed1/s5/V_old.pt"
+    }
+   },
+   {
+    "id": "beside_N_only_p0",
+    "kind": "practice",
+    "active": [
+     "N",
+     "B"
+    ],
+    "parts": [
+     [
+      "known",
+      8
+     ]
+    ],
+    "pseed": 0,
+    "cells": [
+     {
+      "name": "alone",
+      "active": [
+       "B"
+      ]
+     },
+     {
+      "name": "beside_N",
+      "active": [
+       "N",
+       "B"
+      ],
+      "also": [
+       "N"
+      ]
+     },
+     {
+      "name": "beside_V",
+      "active": [
+       "V",
+       "B"
+      ],
+      "also": [
+       "V"
+      ]
+     },
+     {
+      "name": "beside_A_never_met",
+      "active": [
+       "A",
+       "B"
+      ]
+     },
+     {
+      "name": "beside_A_and_N",
+      "active": [
+       "A",
+       "N",
+       "B"
+      ],
+      "also": [
+       "N"
+      ]
+     }
+    ],
+    "load": {
+     "N": "seed1/mem/N_old_after18.pt",
+     "A": "seed1/mem/A_old_after18.pt",
+     "V": "seed1/s5/V_old.pt"
+    },
+    "repeat": "same",
+    "steps": 100,
+    "stop_after_mastery": 20
+   }
+  ]
+ }
+]

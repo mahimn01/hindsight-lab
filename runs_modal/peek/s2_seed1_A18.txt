@@ -1,0 +1,25 @@
+
+=== start 2026-12-10 23:22:38 UTC | limit 2073s ===
+[     0s] exact-repeat mode: True | CUBLAS_WORKSPACE_CONFIG=:4096:8
+[     0s] job s2_seed1_A18: 6 of 6 tasks to do | machine: NVIDIA L40S, 27.70, Not Active, Not Active, 46068 MiB
+
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]
+Loading weights:   4%|▍         | 15/398 [00:00<00:02, 146.40it/s]
+Loading weights:   8%|▊         | 30/398 [00:00<00:02, 136.16it/s]
+Loading weights:  21%|██▏       | 85/398 [00:00<00:01, 312.66it/s]
+Loading weights:  30%|██▉       | 118/398 [00:00<00:01, 187.54it/s]
+Loading weights:  36%|███▌      | 142/398 [00:00<00:01, 173.70it/s]
+Loading weights:  42%|████▏     | 166/398 [00:00<00:01, 177.28it/s]
+Loading weights:  47%|████▋     | 186/398 [00:01<00:01, 173.36it/s]
+Loading weights:  52%|█████▏    | 205/398 [00:01<00:01, 173.49it/s]
+Loading weights:  56%|█████▋    | 224/398 [00:01<00:01, 170.18it/s]
+Loading weights:  62%|██████▏   | 245/398 [00:01<00:00, 176.58it/s]
+Loading weights:  67%|██████▋   | 265/398 [00:01<00:00, 178.17it/s]
+Loading weights:  71%|███████▏  | 284/398 [00:01<00:00, 141.16it/s]
+Loading weights:  75%|███████▌  | 300/398 [00:01<00:00, 131.20it/s]
+Loading weights:  80%|███████▉  | 318/398 [00:01<00:00, 140.37it/s]
+Loading weights: 100%|██████████| 398/398 [00:01<00:00, 202.72it/s]
+[    13s] --- task gate_A18 (gate)
+[    28s] gate ['A']: practice files 0.345 clash follows memory 0.490 | recall {'wording1': 0.99, 'confidence1': 0.975, 'wording2': 0.99, 'confidence2': 0.976, 'wording3': 0.99, 'confidence3': 0.943} | reading 1.0
+[    28s] task gate_A18 took 15s; peak graphics memory 18.08 GB
+[    28s] --- task A18_knows_its_files_p0 (practice)
